@@ -1,40 +1,40 @@
-# x402 收入「刷量调整」口径 · 2026-11-28T12:01:31Z
-_基于快照 2026-11-28T12:01:31Z，来源 x402-list.com (CC BY 4.0)_
+# x402 收入「刷量调整」口径 · 2026-12-07T12:01:07Z
+_基于快照 2026-12-07T12:01:07Z，来源 x402-list.com (CC BY 4.0)_
 
-- 付费服务数: **311**
-- 毛口径 30 天成交: **$270,248**
-- 其中【买家分散 top_buyer_share<0.5】: **$37,690**（占 13.9%）
-- 其中【疑似单一买家 >=0.8】: **$230,047**（占 85.1%，不计入可信需求）
-- 中间档 0.5-0.8: $2,511
+- 付费服务数: **559**
+- 毛口径 30 天成交: **$352,264**
+- 其中【买家分散 top_buyer_share<0.5】: **$107,581**（占 30.5%）
+- 其中【疑似单一买家 >=0.8】: **$244,078**（占 69.3%，不计入可信需求）
+- 中间档 0.5-0.8: $605
 - 未报告 share: $0
 
 ## 按 top_buyer_share 分档
 | 区间 | 服务数 | 30天成交额 |
 |---|---|---|
-| 0.00-0.20 | 13 | $36,965 |
-| 0.20-0.50 | 83 | $725 |
-| 0.50-0.80 | 99 | $2,511 |
-| 0.80-1.00 | 80 | $229,974 |
-| 1.00-1.01 | 36 | $74 |
+| 0.00-0.20 | 15 | $106,981 |
+| 0.20-0.50 | 152 | $600 |
+| 0.50-0.80 | 187 | $605 |
+| 0.80-1.00 | 123 | $243,947 |
+| 1.00-1.01 | 82 | $132 |
 
 ## 单一买家最集中的（成交额大但对手方单一）
-- Laso Finance — $229,195 / 464 笔 / 103 买家 / top1 占 98.6%  [Finance]
-- YourAITools API (AgentGate, WebRead, InjectScan, DomainCheck) — $255 / 235 笔 / 15 买家 / top1 占 99.7%  [Verification]
-- StallRow — $64 / 179 笔 / 7 买家 / top1 占 95.2%  [Data]
-- Horizon Pulse — $60 / 267 笔 / 27 买家 / top1 占 96.8%  [Data]
-- Kilawatt Cloud — $44 / 524 笔 / 6 买家 / top1 占 82.5%  [Compute]
-- Is It Down API — $41 / 198 笔 / 10 买家 / top1 占 96.9%  [Data]
-- freeq x402 Gateway — $37 / 1990 笔 / 13 买家 / top1 占 90.4%  [Other]
-- a2apay Agent Query — $36 / 1276 笔 / 2 买家 / top1 占 99.9%  [AI]
+- Laso Finance — $239,435 / 444 笔 / 91 买家 / top1 占 97.6%  [Finance]
+- OneShot Agent — $2,716 / 89112 笔 / 86 买家 / top1 占 97.2%  [Other]
+- Laevitas API V2 — $586 / 733 笔 / 29 买家 / top1 占 85.4%  [Data]
+- Xynaptic — $285 / 1067 笔 / 15 买家 / top1 占 98.3%  [Data]
+- Agents Trust API Search — $258 / 26074 笔 / 55 买家 / top1 占 82.1%  [Verification]
+- API Direct — $94 / 13350 笔 / 21 买家 / top1 占 98.2%  [Data]
+- Nalvorn verification tools — $50 / 2 笔 / 2 买家 / top1 占 100.0%  [Verification]
+- BRAINIAC.software — $36 / 1347 笔 / 9 买家 / top1 占 90.8%  [Data]
 
 ## 买家最分散的（更可能是真实外部需求）
-- Cluster Protocol — $14,211 / 15532 笔 / 718 买家 / top1 占 0.8%  [AI]
-- AX1 Console — $9,921 / 496038 笔 / 4870 买家 / top1 占 5.8%  [AI]
-- X Pay — $9,690 / 64905 笔 / 348 买家 / top1 占 1.1%  [Other]
-- keyring-agent — $1,468 / 29363 笔 / 64 买家 / top1 占 2.1%  [Blockchain]
-- claw402 — $1,248 / 464716 笔 / 175 买家 / top1 占 6.4%  [Data]
-- Pocket Network — $376 / 75208 笔 / 111 买家 / top1 占 6.2%  [Blockchain]
-- Agents Trust API Search — $238 / 25412 笔 / 46 买家 / top1 占 34.0%  [Verification]
-- HubVibe — $191 / 788 笔 / 11 买家 / top1 占 49.7%  [Data]
-- LeftClaw Services — $58 / 58 笔 / 8 买家 / top1 占 43.1%  [Other]
-- GlianaAI — $55 / 714 笔 / 27 买家 / top1 占 47.7%  [AI]
+- AX1 Console — $85,123 / 4453135 笔 / 6000 买家 / top1 占 4.7%  [AI]
+- X Pay — $17,316 / 1194380 笔 / 152 买家 / top1 占 4.0%  [Other]
+- CheapTokens — $1,887 / 674 笔 / 40 买家 / top1 占 18.5%  [AI]
+- keyring-agent — $1,065 / 21305 笔 / 19451 买家 / top1 占 0.2%  [Blockchain]
+- claw402 — $760 / 218696 笔 / 140 买家 / top1 占 19.7%  [Data]
+- Pocket Network — $551 / 110133 笔 / 180 买家 / top1 占 6.8%  [Blockchain]
+- Glassnode — $129 / 2674 笔 / 57 买家 / top1 占 8.6%  [Data]
+- Apollo via Locus — $109 / 9503 笔 / 51 买家 / top1 占 34.6%  [Data]
+- Agentgates Compute — $104 / 198 笔 / 25 买家 / top1 占 13.7%  [Compute]
+- Blockchain IQ — $101 / 530 笔 / 102 买家 / top1 占 22.9%  [Data]
