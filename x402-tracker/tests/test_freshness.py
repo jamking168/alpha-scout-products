@@ -19,6 +19,7 @@ import json
 import sys
 import tempfile
 import unittest
+import unittest.mock
 from contextlib import redirect_stdout
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -164,6 +165,67 @@ class RealSnapshotRegression(unittest.TestCase):
         expected = [ln for ln in self.baseline_path.read_text(encoding="utf-8").splitlines() if ln.startswith("- ")]
         self.assertEqual(len(expected), 6)
         self.assertEqual(new_metrics, expected)
+
+
+class PaginationTests(unittest.TestCase):
+    """2026-12-11 回归：目录涨到 1,500 条后，固定 9 页会截断成 900 条且丢掉大额 listing。"""
+
+    def _fake_items(self, n, vol):
+        return [rec(f"S{i}", vol, "2026-12-10T12:00:00Z") for i in range(n)]
+
+    def _patcher(self, total, per_page=100):
+        calls = {"n": 0}
+
+        def fake_get_json(url, tries=3):
+            page = int(url.rsplit("page=", 1)[1])
+            calls["n"] += 1
+            pages_total = (total + per_page - 1) // per_page
+            start = (page - 1) * per_page
+            n = max(0, min(per_page, total - start))
+            return {"data": self._fake_items(n, 10.0),
+                    "meta": {"total": total, "last_page": pages_total, "current_page": page}}
+
+        return fake_get_json, calls
+
+    def test_auto_pages_to_last_page(self):
+        fake, calls = self._patcher(1500)
+        with unittest.mock.patch.object(trt, "get_json", fake), unittest.mock.patch.object(trt.time, "sleep", lambda *_: None):
+            recs, meta = trt.fetch_all(60)
+        self.assertEqual(len(recs), 1500)
+        self.assertEqual(meta["coverage_pct"], 100.0)
+        self.assertEqual(calls["n"], 15)
+
+    def test_old_nine_page_cap_is_flagged(self):
+        fake, _ = self._patcher(1500)
+        with unittest.mock.patch.object(trt, "get_json", fake), unittest.mock.patch.object(trt.time, "sleep", lambda *_: None):
+            recs, meta = trt.fetch_all(9)
+        self.assertEqual(len(recs), 900)
+        self.assertEqual(meta["coverage_pct"], 60.0)
+
+    def test_partial_last_page_stops(self):
+        fake, calls = self._patcher(1050)
+        with unittest.mock.patch.object(trt, "get_json", fake), unittest.mock.patch.object(trt.time, "sleep", lambda *_: None):
+            recs, meta = trt.fetch_all(60)
+        self.assertEqual(len(recs), 1050)
+        self.assertEqual(meta["coverage_pct"], 100.0)
+        self.assertEqual(calls["n"], 11)
+
+    def test_missing_meta_falls_back_to_empty_page(self):
+        def fake_get_json(url, tries=3):
+            page = int(url.rsplit("page=", 1)[1])
+            n = 100 if page <= 3 else 0
+            return {"data": self._fake_items(n, 10.0)}
+
+        with unittest.mock.patch.object(trt, "get_json", fake_get_json), unittest.mock.patch.object(trt.time, "sleep", lambda *_: None):
+            recs, meta = trt.fetch_all(60)
+        self.assertEqual(len(recs), 300)
+        self.assertNotIn("coverage_pct", meta)
+
+    def test_low_coverage_renders_warning_banner(self):
+        s = trt.summarize([rec("A", 1.0, "2026-12-10T12:00:00Z")])
+        s["api_meta"] = {"total": 1500, "fetched": 900, "coverage_pct": 60.0}
+        lines = trt.render_latest(s, None, None, None)
+        self.assertTrue(lines[0].startswith("> ⚠ 本次只抓到 60.0% 的 listing"), lines[0])
 
 
 if __name__ == "__main__":

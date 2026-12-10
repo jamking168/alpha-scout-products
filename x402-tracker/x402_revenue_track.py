@@ -48,16 +48,44 @@ def get_json(url: str, tries: int = 3) -> dict:
 
 
 def fetch_all(pages: int) -> tuple[list[dict], dict]:
+    """按 API 的 meta.total/last_page 自动翻页到最后一页；`pages` 只是防跑飞的安全上限。
+
+    2026-12-11 修（12-10 快照被这行坑过）：原来固定 `--pages 9`（=900 条），而目录已涨到 1,500 条，
+    且 API 默认排序在 12-08 前后变了 → 前 900 条不再包含 Laso/AX1/X Pay 等大额 listing，
+    12-10 快照把全市场 30 天成交低估到 $2,650（实抓当日为 $337,700，差 ~127 倍）。
+    现在翻到 data 为空或到 meta.last_page 为止，并把 total/fetched/coverage_pct 回填进 meta。
+    """
     recs: list[dict] = []
-    meta = {}
-    for p in range(1, pages + 1):
+    meta: dict = {}
+    p = 1
+    while p <= pages:
         d = get_json(f"{API}?per_page=100&page={p}")
-        meta = d.get("meta", meta)
+        meta = d.get("meta", meta) or meta
         data = d.get("data") or []
         recs.extend(data)
         if len(data) < 100:
             break
+        try:
+            last_page = int(meta.get("last_page") or meta.get("total_pages") or 0)
+        except (TypeError, ValueError):
+            last_page = 0
+        if last_page and p >= last_page:
+            break
+        p += 1
         time.sleep(1.2)
+    try:
+        raw_total = meta.get("total")
+    except AttributeError:
+        raw_total = None
+    total = None
+    if raw_total is not None:
+        try:
+            total = int(raw_total)
+        except (TypeError, ValueError):
+            total = None
+    if total:
+        meta = dict(meta, fetched=len(recs),
+                    coverage_pct=round(100.0 * len(recs) / total, 1))
     return recs, meta
 
 
@@ -201,6 +229,11 @@ def render_latest(s: dict, prev: dict | None, stale_days: int | None,
                   max_last_at: str | None) -> list[str]:
     """生成 latest.md 的行。原有 6 行指标的内容与顺序不变，只允许加警告段与括号说明。"""
     lines: list[str] = []
+    cov = (s.get("api_meta") or {}).get("coverage_pct")
+    if cov is not None and cov < 99.9:
+        lines += [f"> ⚠ 本次只抓到 {cov}% 的 listing（API total={(s.get('api_meta') or {}).get('total')}，"
+                  f"fetched={(s.get('api_meta') or {}).get('fetched')}），成交额是「下限的下限」，"
+                  f"不可与全覆盖的快照直接比趋势。", ""]
     if stale_days is not None and stale_days > STALE_THRESHOLD_DAYS and max_last_at:
         lines += [stale_banner(int(stale_days), max_last_at), ""]
     lines += [f"# x402 真实收入快照 · {s['captured_at_utc']}", "",
@@ -254,7 +287,8 @@ def run(recs: list[dict], meta: dict, out: str, stale_policy: str = "warn") -> i
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=os.path.expanduser("~/projects/alpha-scout-products/x402-tracker/data"))
-    ap.add_argument("--pages", type=int, default=9)
+    ap.add_argument("--pages", type=int, default=60,
+                    help="翻页安全上限（默认 60 页=6000 条，正常情况靠 meta.last_page 自动停）")
     ap.add_argument("--stale-policy", choices=("warn", "fail"), default="warn",
                     help="结算层停更时的策略：warn=照常 exit 0（默认）；fail=exit 3")
     a = ap.parse_args()

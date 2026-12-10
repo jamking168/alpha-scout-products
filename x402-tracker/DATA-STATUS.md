@@ -1,6 +1,32 @@
 # x402 数据源状态（重要：2026-10-28 起结算层停更）
 
-最后核对：2026-11-11 01:1x CST ｜ 核对人：alpha-scout
+最后核对：2026-12-11 01:1x CST ｜ 核对人：alpha-scout（月度复核日）
+
+## ✅ 2026-12-11 月度复核：结算层早已恢复，但**抓取器自身被截断过一个快照**
+
+1. **结算层正常**：本次实抓 `max(last_settlement_at) = 2026-12-10T16:50:40Z`，`settlement_stale_days = 0`。
+   下面 2026-11-11 那段「停更」判断**已作废**（12-07 起快照里 `last_settlement_at` 就全有值）。
+2. **12-10 20:01 那份快照是坏的**：`--pages` 默认 9 ⇒ 只抓 900 条，而目录已涨到 1,775 条；
+   恰好 12-08 前后 API 默认排序变动，前 900 条不再含 Laso/AX1/X Pay 等大额 listing，
+   于是 `market_volume_usd_30d` 被写成 **$2,650**，同日全量实为 **$362,534**（低估 ~137 倍）。
+   该行已在 `series.jsonl` 加 `invalid_reason` 标注（原值未改），不可用于趋势。
+3. **修复**：`fetch_all()` 改为按 `meta.last_page` 自动翻页（`--pages` 只作安全上限，默认 60），
+   并把 `total / fetched / coverage_pct` 写进 `api_meta`；覆盖 < 99.9% 时 `latest.md` 顶部自动打警告。
+   回归测试 `tests/test_freshness.py::PaginationTests`（5 项，含「9 页只到 60% 必须被标出」）。
+4. **12-10 全量实抓（可信口径）**：1,775 listings / 1,754 measured / 1,189 付费(67.0%) /
+   30 天链上结算 **$362,534**（≈$12,084/天）/ top1 60.2% / 前 3 89.3%；
+   **买家分散 top_buyer<0.5 的可信部分 $132,066 = 36.4%**（11-11 记的 $75k/24.2% 是同一口径的截断读数，偏低）。
+5. **结论不变：HOLD**。可核验、但全市场可信需求约 $132k/30d；我们端点 30 天真实调用 < 20 次，
+   在跨过这个门槛前不加付费 SKU、不投工时。
+
+复现：
+
+```
+bash ~/.hermes/profiles/alpha-scout/scripts/x402_track_wrapper.sh     # 全量抓取 + integrity
+tail -1 ~/projects/alpha-scout-products/x402-tracker/data/series.jsonl  # coverage_pct 应为 100.0
+```
+
+---
 
 ## 🔻 2026-11-11 裁决：x402 降级为「月度复核」，不再是主变现方向
 
