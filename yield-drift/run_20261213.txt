@@ -1,0 +1,10 @@
+快照天数: 8 2026-12-06 → 2026-12-13
+2026-12-06 pools= 91 median_apy=3.80% EFFR=3.89 premium=-0.09 pp
+2026-12-07 pools= 89 median_apy=3.80% EFFR=3.89 premium=-0.09 pp
+2026-12-08 pools= 87 median_apy=3.83% EFFR=3.89 premium=-0.06 pp
+2026-12-09 pools= 86 median_apy=3.95% EFFR=3.89 premium=0.06 pp
+2026-12-10 pools= 85 median_apy=4.16% EFFR=4.14 premium=0.02 pp
+2026-12-11 pools= 86 median_apy=4.04% EFFR=4.14 premium=-0.1 pp
+2026-12-12 pools= 85 median_apy=3.92% EFFR=4.14 premium=-0.22 pp
+2026-12-13 pools= 84 median_apy=3.94% EFFR=4.14 premium=-0.2 pp
+池级「APY 升 + TVL 降>15%」命中: 0
