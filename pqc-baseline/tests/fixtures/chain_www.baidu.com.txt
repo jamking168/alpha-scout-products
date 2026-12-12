@@ -1,0 +1,250 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            15:37:0b:45:0f:4d:c7:e3:e5:d1:45:15
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=BE, O=GlobalSign nv-sa, CN=GlobalSign RSA OV SSL CA 2018
+        Validity
+            Not Before: Jul  9 02:32:55 2026 GMT
+            Not After : Jan 24 02:32:55 2027 GMT
+        Subject: C=CN, ST=Beijing, L=Beijing, O=Beijing Baidu Netcom Science Technology Co., Ltd., CN=baidu.com
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:99:ed:2a:b1:51:4e:48:17:a2:bd:32:0c:fb:af:
+                    d3:9c:41:82:13:e0:12:88:85:6f:28:4d:e8:f9:8e:
+                    a4:bb:ea:50:31:d8:3b:f7:78:61:15:dd:68:32:1c:
+                    a1:a2:27:61:b1:cd:5b:cc:c5:49:13:e9:c9:92:45:
+                    43:9a:34:74:06:b4:e3:5e:73:7c:d4:d5:a2:7b:08:
+                    ee:76:b5:c3:1b:7d:6b:d1:66:74:7f:b2:a8:6a:48:
+                    6a:25:9e:fa:f4:06:18:58:9e:7d:5b:d8:93:b7:4a:
+                    0f:f3:69:ba:7e:b3:52:22:05:c7:30:8b:80:bc:97:
+                    72:83:c9:00:f8:1d:4a:83:70:46:7f:08:40:44:8a:
+                    cd:9c:4c:d6:45:64:c3:42:ed:e0:70:ca:1b:57:4f:
+                    4a:da:26:5e:d1:60:e9:cb:a0:7b:1b:34:e7:e9:fc:
+                    8e:d5:fc:9a:53:51:cd:5b:7e:68:73:90:15:0b:d2:
+                    d8:67:15:63:cf:1b:33:a8:12:e9:27:cf:13:90:a8:
+                    7d:8f:9b:65:28:55:6f:7d:8d:f0:90:99:26:a3:fe:
+                    71:88:a6:78:2d:37:d5:3f:9b:a0:e2:db:c9:0e:bf:
+                    fb:2a:66:3f:a7:5b:ea:7c:b9:2a:9d:53:d1:57:45:
+                    7a:d7:96:c8:7b:41:ce:bd:0a:31:03:94:93:7d:bc:
+                    56:59
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            Authority Information Access: 
+                CA Issuers - URI:http://secure.globalsign.com/cacert/gsrsaovsslca2018.crt
+                OCSP - URI:http://ocsp.globalsign.com/gsrsaovsslca2018
+            X509v3 Certificate Policies: 
+                Policy: 1.3.6.1.4.1.4146.1.20
+                  CPS: https://www.globalsign.com/repository/
+                Policy: 2.23.140.1.2.2
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl.globalsign.com/gsrsaovsslca2018.crl
+            X509v3 Subject Alternative Name: 
+                DNS:baidu.com, DNS:click.hm.baidu.com, DNS:baifubao.com, DNS:www.baidu.cn, DNS:www.baidu.com.cn, DNS:mct.y.nuomi.com, DNS:apollo.auto, DNS:dwz.cn, DNS:update.pan.baidu.com, DNS:wn.pos.baidu.com, DNS:cm.pos.baidu.com, DNS:log.hm.baidu.com, DNS:*.baidu.com, DNS:*.baifubao.com, DNS:*.baidustatic.com, DNS:*.bdstatic.com, DNS:*.bdimg.com, DNS:*.hao123.com, DNS:*.nuomi.com, DNS:*.chuanke.com, DNS:*.trustgo.com, DNS:*.bce.baidu.com, DNS:*.eyun.baidu.com, DNS:*.map.baidu.com, DNS:*.mbd.baidu.com, DNS:*.fanyi.baidu.com, DNS:*.baidubce.com, DNS:*.mipcdn.com, DNS:*.news.baidu.com, DNS:*.baidupcs.com, DNS:*.aipage.com, DNS:*.aipage.cn, DNS:*.bcehost.com, DNS:*.safe.baidu.com, DNS:*.im.baidu.com, DNS:*.baiducontent.com, DNS:*.dlnel.com, DNS:*.dlnel.org, DNS:*.dueros.baidu.com, DNS:*.su.baidu.com, DNS:*.91.com, DNS:*.hao123.baidu.com, DNS:*.apollo.auto, DNS:*.xueshu.baidu.com, DNS:*.bj.baidubce.com, DNS:*.gz.baidubce.com, DNS:*.smartapps.cn, DNS:*.bdtjrcv.com, DNS:*.hao222.com, DNS:*.haokan.com, DNS:*.pae.baidu.com, DNS:*.vd.bdstatic.com, DNS:*.cloud.baidu.com
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication, TLS Web Client Authentication
+            X509v3 Authority Key Identifier: 
+                F8:EF:7F:F2:CD:78:67:A8:DE:6F:8F:24:8D:88:F1:87:03:02:B3:EB
+            X509v3 Subject Key Identifier: 
+                FA:FB:A8:D0:F1:E1:E2:E2:A1:4D:44:60:9E:65:AD:F6:6F:16:A5:43
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 1C:9F:68:2C:E9:FA:F0:45:69:50:F8:1B:96:8A:87:DD:
+                                DB:32:10:D8:4C:E6:C8:B2:E3:82:52:4A:C4:CF:59:9F
+                    Timestamp : Jul  9 02:33:07.208 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:44:02:20:15:9B:3E:B0:28:EF:CC:CB:EC:80:A9:90:
+                                E1:B8:73:63:B4:C8:9A:B5:15:FD:86:CD:94:73:80:DF:
+                                E7:4C:7B:88:02:20:3B:38:0C:68:D2:AE:62:A5:C4:C0:
+                                32:B7:CA:6E:EC:BA:A2:77:4E:DF:39:2B:76:00:41:AC:
+                                9A:74:04:D2:37:B9
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 4C:63:DC:98:E5:9C:1D:AB:88:F6:1E:8A:3D:DE:AE:8F:
+                                AB:44:A3:37:7B:5F:9B:94:C3:FB:A1:9C:FC:C1:BE:26
+                    Timestamp : Jul  9 02:33:06.544 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:44:02:20:0D:FF:73:4F:59:32:E7:45:94:E8:2B:DA:
+                                37:DA:1D:6C:70:AA:CB:5A:B9:92:57:C3:9B:E3:B7:E6:
+                                E6:91:A4:83:02:20:0F:5E:70:78:7A:FA:00:97:A4:42:
+                                F0:F6:95:35:30:41:1C:3F:52:2D:F5:7B:16:73:56:66:
+                                FB:B7:3C:0D:9C:FD
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 60:4C:9A:AF:7A:7F:77:5F:01:D4:06:FC:92:0D:C8:99:
+                                EB:0B:1C:7D:F8:C9:52:1B:FA:FA:17:77:3B:97:8B:C9
+                    Timestamp : Jul  9 02:33:06.998 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:B7:E5:CB:D9:9D:4E:B2:2A:D9:70:A5:
+                                4C:37:9E:80:0D:07:F9:BD:17:AB:00:C4:9A:7C:7D:7C:
+                                5C:81:0B:4A:FF:02:21:00:97:0D:D3:AB:70:DA:4B:C5:
+                                B6:18:D6:17:7C:5D:D6:DB:BB:7F:78:06:84:85:E8:AB:
+                                AE:67:D2:C0:0C:E4:73:C9
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        7a:10:a3:6d:77:78:9f:37:d9:c8:2c:44:3f:35:69:91:91:3b:
+        26:da:76:7a:c3:00:d8:c6:e5:79:8d:e1:4b:83:a0:b2:2b:0f:
+        07:b9:6a:00:fb:a7:01:b1:b6:22:51:72:e6:15:01:cd:5d:55:
+        e6:45:80:af:05:a2:9f:5c:75:c7:dd:2e:5b:b9:1c:55:ba:03:
+        31:62:98:c8:b8:21:b7:0e:b9:9d:fa:c9:f3:a1:e6:a6:28:9c:
+        69:a8:7d:68:07:e1:17:a6:18:49:b1:a1:d9:48:79:20:29:08:
+        03:8b:09:42:91:c3:c1:2e:bc:c8:65:fc:dc:6e:c6:2f:ef:07:
+        9c:de:e9:b5:c4:fc:b8:f0:36:05:11:b1:9e:14:3d:66:e5:e1:
+        5f:e9:26:11:4d:b8:ee:94:90:b5:13:6b:62:69:db:bd:1c:e6:
+        b5:65:ac:a7:83:31:e7:7e:08:1f:bd:2b:dc:bf:e5:86:f3:50:
+        a0:22:99:50:72:d9:36:54:7c:e3:c3:cd:e3:c0:81:0e:f8:b9:
+        c1:f2:dd:51:0b:f1:23:a1:69:7a:0f:4c:36:23:22:78:f0:0e:
+        46:b6:63:45:94:54:17:f4:03:b4:eb:f7:16:4c:c2:c4:54:a6:
+        ba:7c:8a:fe:3a:68:86:04:d0:27:4d:54:a0:0b:a9:cc:45:17:
+        f6:a5:14:64
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            01:ee:5f:22:1d:fc:62:3b:d4:33:3a:85:57
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: OU=GlobalSign Root CA - R3, O=GlobalSign, CN=GlobalSign
+        Validity
+            Not Before: Nov 21 00:00:00 2018 GMT
+            Not After : Nov 21 00:00:00 2028 GMT
+        Subject: C=BE, O=GlobalSign nv-sa, CN=GlobalSign RSA OV SSL CA 2018
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:a7:5a:c9:d5:0c:18:21:00:23:d5:97:0f:eb:ae:
+                    dd:5c:68:6b:6b:8f:50:60:13:7a:81:cb:97:ee:8e:
+                    8a:61:94:4b:26:79:f6:04:a7:2a:fb:a4:da:56:bb:
+                    ee:a0:a4:f0:7b:8a:7f:55:1f:47:93:61:0d:6e:71:
+                    51:3a:25:24:08:2f:8c:e1:f7:89:d6:92:cf:af:b3:
+                    a7:3f:30:ed:b5:df:21:ae:fe:f5:44:17:fd:d8:63:
+                    d9:2f:d3:81:5a:6b:5f:d3:47:b0:ac:f2:ab:3b:24:
+                    79:4f:1f:c7:2e:ea:b9:15:3a:7c:18:4c:69:b3:b5:
+                    20:59:09:5e:29:c3:63:e6:2e:46:5b:aa:94:90:49:
+                    0e:b9:f0:f5:4a:a1:09:2f:7c:34:4d:d0:bc:00:c5:
+                    06:55:79:06:ce:a2:d0:10:f1:48:43:e8:b9:5a:b5:
+                    95:55:bd:31:d2:1b:3d:86:be:a1:ec:0d:12:db:2c:
+                    99:24:ad:47:c2:6f:03:e6:7a:70:b5:70:cc:cd:27:
+                    2c:a5:8c:8e:c2:18:3c:92:c9:2e:73:6f:06:10:56:
+                    93:40:aa:a3:c5:52:fb:e5:c5:05:d6:69:68:5c:06:
+                    b9:ee:51:89:e1:8a:0e:41:4d:9b:92:90:0a:89:e9:
+                    16:6b:ef:ef:75:be:7a:46:b8:e3:47:8a:1d:1c:2e:
+                    a7:4f
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature, Certificate Sign, CRL Sign
+            X509v3 Basic Constraints: critical
+                CA:TRUE, pathlen:0
+            X509v3 Subject Key Identifier: 
+                F8:EF:7F:F2:CD:78:67:A8:DE:6F:8F:24:8D:88:F1:87:03:02:B3:EB
+            X509v3 Authority Key Identifier: 
+                8F:F0:4B:7F:A8:2E:45:24:AE:4D:50:FA:63:9A:8B:DE:E2:DD:1B:BC
+            Authority Information Access: 
+                OCSP - URI:http://ocsp2.globalsign.com/rootr3
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl.globalsign.com/root-r3.crl
+            X509v3 Certificate Policies: 
+                Policy: X509v3 Any Policy
+                  CPS: https://www.globalsign.com/repository/
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        99:90:c8:2d:5f:42:8a:d4:0b:66:db:98:03:73:11:d4:88:86:
+        52:28:53:8a:fb:ad:df:fd:73:8e:3a:67:04:db:c3:53:14:70:
+        14:09:7c:c3:e0:f8:d7:1c:98:1a:a2:c4:3e:db:e9:00:e3:ca:
+        70:b2:f1:22:30:21:56:db:d3:ad:79:5e:81:58:0b:6d:14:80:
+        35:f5:6f:5d:1d:eb:9a:47:05:ff:59:8d:00:b1:40:da:90:98:
+        96:1a:ba:6c:6d:7f:8c:f5:b3:80:df:8c:64:73:36:96:79:79:
+        69:74:ea:bf:f8:9e:01:8f:a0:95:69:8d:e9:84:ba:e9:e5:d4:
+        88:38:db:78:3b:98:d0:36:7b:29:b0:d2:52:18:90:de:52:43:
+        00:ae:6a:27:c8:14:9e:86:95:ac:e1:80:31:30:7e:9a:25:bb:
+        8b:ac:04:23:a6:99:00:e8:f1:d2:26:ec:0f:7e:3b:8a:2b:92:
+        38:13:1d:8f:86:cd:86:52:47:e6:34:7c:5b:a4:02:3e:8a:61:
+        7c:22:76:53:5a:94:53:33:86:b8:92:a8:72:af:a1:f9:52:87:
+        1f:31:a5:fc:b0:81:57:2f:cd:f4:ce:dc:f6:24:cf:a7:e2:34:
+        90:68:9d:fe:aa:f1:a9:9a:12:cc:9b:c0:c6:c3:a8:a5:b0:21:
+        7e:de:48:f6
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            01:ee:5f:16:9d:ff:97:35:2b:64:65:d6:6a
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=BE, O=GlobalSign nv-sa, OU=Root CA, CN=GlobalSign Root CA
+        Validity
+            Not Before: Sep 19 00:00:00 2018 GMT
+            Not After : Jan 28 12:00:00 2028 GMT
+        Subject: OU=GlobalSign Root CA - R3, O=GlobalSign, CN=GlobalSign
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:cc:25:76:90:79:06:78:22:16:f5:c0:83:b6:84:
+                    ca:28:9e:fd:05:76:11:c5:ad:88:72:fc:46:02:43:
+                    c7:b2:8a:9d:04:5f:24:cb:2e:4b:e1:60:82:46:e1:
+                    52:ab:0c:81:47:70:6c:dd:64:d1:eb:f5:2c:a3:0f:
+                    82:3d:0c:2b:ae:97:d7:b6:14:86:10:79:bb:3b:13:
+                    80:77:8c:08:e1:49:d2:6a:62:2f:1f:5e:fa:96:68:
+                    df:89:27:95:38:9f:06:d7:3e:c9:cb:26:59:0d:73:
+                    de:b0:c8:e9:26:0e:83:15:c6:ef:5b:8b:d2:04:60:
+                    ca:49:a6:28:f6:69:3b:f6:cb:c8:28:91:e5:9d:8a:
+                    61:57:37:ac:74:14:dc:74:e0:3a:ee:72:2f:2e:9c:
+                    fb:d0:bb:bf:f5:3d:00:e1:06:33:e8:82:2b:ae:53:
+                    a6:3a:16:73:8c:dd:41:0e:20:3a:c0:b4:a7:a1:e9:
+                    b2:4f:90:2e:32:60:e9:57:cb:b9:04:92:68:68:e5:
+                    38:26:60:75:b2:9f:77:ff:91:14:ef:ae:20:49:fc:
+                    ad:40:15:48:d1:02:31:61:19:5e:b8:97:ef:ad:77:
+                    b7:64:9a:7a:bf:5f:c1:13:ef:9b:62:fb:0d:6c:e0:
+                    54:69:16:a9:03:da:6e:e9:83:93:71:76:c6:69:85:
+                    82:17
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Certificate Sign, CRL Sign
+            X509v3 Basic Constraints: critical
+                CA:TRUE
+            X509v3 Subject Key Identifier: 
+                8F:F0:4B:7F:A8:2E:45:24:AE:4D:50:FA:63:9A:8B:DE:E2:DD:1B:BC
+            X509v3 Authority Key Identifier: 
+                60:7B:66:1A:45:0D:97:CA:89:50:2F:7D:04:CD:34:A8:FF:FC:FD:4B
+            Authority Information Access: 
+                OCSP - URI:http://ocsp.globalsign.com/rootr1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl.globalsign.com/root.crl
+            X509v3 Certificate Policies: 
+                Policy: X509v3 Any Policy
+                  CPS: https://www.globalsign.com/repository/
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        23:70:e9:cf:e2:be:f5:59:ae:94:42:6f:c4:43:33:aa:cd:3f:
+        3a:b9:64:17:f2:62:06:4b:48:f1:40:88:06:17:a1:fe:ab:d1:
+        5f:3c:c6:33:f2:f3:8e:dd:1f:1d:3e:cc:1a:60:99:82:0b:ac:
+        c7:fc:7e:9a:87:2a:a5:7d:0f:a6:57:ee:ac:3b:6a:85:d6:de:
+        bd:40:63:f8:ad:a6:c8:88:b0:12:fc:f6:41:df:0f:09:97:1e:
+        38:ea:53:9f:be:05:f4:3e:ea:d3:9f:50:12:76:be:09:8b:c2:
+        0b:48:7d:1e:2e:51:f6:8d:53:d3:ab:1f:40:1b:8a:8e:ed:7d:
+        fb:4f:79:56:70:5f:0c:d3:8e:1b:b3:a7:70:0d:37:2b:97:95:
+        ab:da:e0:12:6b:1c:40:ce:c5:c7:7e:ed:c2:62:58:ec:77:ed:
+        73:22:c2:8a:f5:86:43:88:ad:ea:13:6e:fd:d8:fe:42:2f:b9:
+        7d:5e:ad:18:ef:94:90:ca:3d:27:ab:26:94:99:75:c7:cb:d3:
+        7b:f7:ca:4c:d3:af:51:21:92:5b:84:7d:2b:9f:15:3f:74:cb:
+        51:e8:9e:83:0e:16:6f:1b:e7:46:ce:23:bd:f9:e4:a2:8b:d2:
+        39:6b:aa:79:1c:91:2c:e2:61:24:2d:8e:2a:48:70:90:c4:1e:
+        c5:e8:e0:70
+

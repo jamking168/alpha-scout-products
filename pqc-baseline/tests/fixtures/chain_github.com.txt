@@ -1,0 +1,176 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            3e:1d:60:26:b4:b0:ae:a2:79:dc:a2:ef:bb:ce:d8:2b
+        Signature Algorithm: ecdsa-with-SHA256
+        Issuer: C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36
+        Validity
+            Not Before: Oct 30 00:00:00 2026 GMT
+            Not After : Jan 27 23:59:59 2027 GMT
+        Subject: CN=github.com
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:37:ca:77:89:c7:fa:fe:bc:ec:01:ff:2d:b5:01:
+                    b8:8e:68:5d:5b:03:6d:b2:f0:46:42:c1:08:36:c3:
+                    99:85:9c:ae:9c:5d:f3:ef:4e:d2:e3:c7:a4:88:23:
+                    01:0d:20:05:3a:06:cb:ae:af:e1:de:f4:c7:f8:e0:
+                    0e:8a:2c:2b:77
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Authority Key Identifier: 
+                17:99:A8:04:C1:6F:E4:2D:70:A8:0A:10:3D:03:D3:E9:1A:B8:26:63
+            X509v3 Subject Key Identifier: 
+                8C:B0:2A:1E:AE:EE:86:5D:00:01:35:B1:E5:8B:69:23:A5:3E:3C:71
+            X509v3 Key Usage: critical
+                Digital Signature
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Certificate Policies: 
+                Policy: 1.3.6.1.4.1.6449.1.2.2.7
+                  CPS: https://sectigo.com/CPS
+                Policy: 2.23.140.1.2.1
+            Authority Information Access: 
+                CA Issuers - URI:http://crt.sectigo.com/SectigoPublicServerAuthenticationCADVE36.crt
+                OCSP - URI:http://ocsp.sectigo.com
+            X509v3 Subject Alternative Name: 
+                DNS:github.com, DNS:www.github.com
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 46:A2:39:67:C6:0D:B6:46:87:C6:6F:3D:F9:99:94:76:
+                                93:A6:A6:11:20:84:57:D5:55:E7:E3:D0:A1:D9:B6:46
+                    Timestamp : Oct 30 00:21:07.488 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:44:02:20:22:10:6D:BA:4E:92:A7:64:A4:C1:E5:10:
+                                EE:08:6A:A8:D4:13:9D:46:76:70:17:F2:54:DD:7C:9A:
+                                9A:C9:E5:32:02:20:56:FA:B7:C4:9D:08:21:CC:3D:AC:
+                                96:33:FC:0E:68:84:DF:AE:0E:78:D5:E3:44:B9:E8:4B:
+                                8F:FE:10:39:81:31
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : A2:81:00:18:73:4E:17:6E:1D:47:E0:95:40:F3:81:BA:
+                                54:66:97:CD:63:A8:43:50:71:6E:B8:09:4E:DA:F1:0D
+                    Timestamp : Oct 30 00:21:07.750 2026 GMT
+                    Extensions: 00:00:05:00:32:1E:E8:F2
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:A9:1E:FB:C4:AE:D6:3A:CB:47:16:BB:
+                                32:96:D4:25:3C:7A:8E:E5:40:25:68:3E:44:50:68:1F:
+                                57:E4:B2:1E:78:02:21:00:93:75:72:2B:55:A3:45:97:
+                                0A:B6:8D:5A:14:E9:EA:B7:2D:30:ED:80:16:C1:07:C0:
+                                12:EA:92:87:B8:81:7D:E0
+    Signature Algorithm: ecdsa-with-SHA256
+    Signature Value:
+        30:44:02:20:22:21:55:0b:45:b5:5e:5e:8d:7a:eb:02:b7:56:
+        9d:79:7a:e7:7f:9e:56:cd:4d:af:a3:e0:55:27:28:3e:86:60:
+        02:20:05:c2:b7:5a:67:95:d3:93:7c:ec:a4:48:a1:a2:15:fe:
+        1f:7b:17:29:01:38:2b:a5:28:1b:02:4f:da:9e:9a:18
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            36:e0:59:ed:88:8d:d5:7a:ed:d5:70:b6:72:7f:9b:da
+        Signature Algorithm: ecdsa-with-SHA384
+        Issuer: C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication Root E46
+        Validity
+            Not Before: Mar 22 00:00:00 2021 GMT
+            Not After : Mar 21 23:59:59 2036 GMT
+        Subject: C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:68:a1:a7:6c:05:27:05:89:63:1c:39:a7:ff:25:
+                    21:c5:ed:d3:2f:12:98:bb:2c:dc:f5:55:e8:49:a0:
+                    84:57:91:7b:dc:58:5f:6b:f4:a2:fd:13:2c:9b:04:
+                    c5:5b:74:7d:b3:b2:7a:26:96:19:16:6b:b8:76:8d:
+                    ef:93:f5:60:97
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Authority Key Identifier: 
+                D1:22:DA:4C:59:F1:4B:5F:26:38:AA:9D:D6:EE:EB:0D:C3:FB:A9:61
+            X509v3 Subject Key Identifier: 
+                17:99:A8:04:C1:6F:E4:2D:70:A8:0A:10:3D:03:D3:E9:1A:B8:26:63
+            X509v3 Key Usage: critical
+                Digital Signature, Certificate Sign, CRL Sign
+            X509v3 Basic Constraints: critical
+                CA:TRUE, pathlen:0
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication, TLS Web Client Authentication
+            X509v3 Certificate Policies: 
+                Policy: X509v3 Any Policy
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl.sectigo.com/SectigoPublicServerAuthenticationRootE46.crl
+            Authority Information Access: 
+                CA Issuers - URI:http://crt.sectigo.com/SectigoPublicServerAuthenticationRootE46.p7c
+                OCSP - URI:http://ocsp.sectigo.com
+    Signature Algorithm: ecdsa-with-SHA384
+    Signature Value:
+        30:64:02:30:5b:0a:9c:14:03:87:ae:25:fa:ff:9a:51:85:a3:
+        0c:22:4a:40:cc:47:51:41:a6:73:00:18:0c:88:c9:f6:96:d1:
+        60:8b:4c:08:8c:79:c6:ed:28:51:be:ac:21:f4:d7:a9:02:30:
+        3d:d7:5c:b0:31:38:29:d7:8b:bb:58:49:76:91:e0:74:bb:ec:
+        1c:02:b7:bf:28:32:2c:6b:a3:31:4f:71:04:90:83:69:c9:11:
+        4f:dd:d5:1c:41:34:82:9a:60:36:a7:55
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            1a:9e:af:ec:6d:e8:e1:9b:5c:19:31:41:b6:8d:90:dd
+        Signature Algorithm: ecdsa-with-SHA384
+        Issuer: C=US, ST=New Jersey, L=Jersey City, O=The USERTRUST Network, CN=USERTrust ECC Certification Authority
+        Validity
+            Not Before: Mar 22 00:00:00 2021 GMT
+            Not After : Jan 18 23:59:59 2038 GMT
+        Subject: C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication Root E46
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (384 bit)
+                pub:
+                    04:76:fa:99:a9:6e:20:ed:f9:d7:77:e3:07:3b:a8:
+                    db:3d:5f:38:e8:ab:55:a6:56:4f:d6:48:ea:ec:7f:
+                    2d:aa:c3:b2:c5:79:ec:99:61:7f:10:79:c7:02:5a:
+                    f9:04:37:f5:34:35:2b:77:ce:7f:20:8f:52:a3:00:
+                    89:ec:d5:a7:a2:6d:5b:e3:4b:92:93:a0:80:f5:01:
+                    94:dc:f0:68:07:1e:cd:ee:fe:25:52:b5:20:43:1c:
+                    1b:fe:eb:19:ce:43:a3
+                ASN1 OID: secp384r1
+                NIST CURVE: P-384
+        X509v3 extensions:
+            X509v3 Authority Key Identifier: 
+                3A:E1:09:86:D4:CF:19:C2:96:76:74:49:76:DC:E0:35:C6:63:63:9A
+            X509v3 Subject Key Identifier: 
+                D1:22:DA:4C:59:F1:4B:5F:26:38:AA:9D:D6:EE:EB:0D:C3:FB:A9:61
+            X509v3 Key Usage: critical
+                Digital Signature, Certificate Sign, CRL Sign
+            X509v3 Basic Constraints: critical
+                CA:TRUE
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication, TLS Web Client Authentication
+            X509v3 Certificate Policies: 
+                Policy: X509v3 Any Policy
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl.usertrust.com/USERTrustECCCertificationAuthority.crl
+            Authority Information Access: 
+                OCSP - URI:http://ocsp.usertrust.com
+    Signature Algorithm: ecdsa-with-SHA384
+    Signature Value:
+        30:66:02:31:00:8c:0b:20:62:b7:df:6f:5f:66:da:eb:11:24:
+        0d:ef:98:3b:bb:c2:d2:dc:23:6e:4b:fd:3c:aa:6a:18:6b:99:
+        eb:52:59:af:28:c5:b2:9f:83:16:91:1c:94:25:72:e2:7a:02:
+        31:00:b0:bd:90:d7:0f:f9:b6:2a:8d:47:03:90:64:9b:3e:d8:
+        40:e1:40:88:d0:c3:e3:d2:16:6b:6c:1d:4f:b4:77:0e:d3:83:
+        69:25:c7:fc:18:97:bf:c7:f0:07:db:2e:e2:d5
+
