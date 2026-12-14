@@ -1,0 +1,493 @@
+{
+ "mode": [
+  "block"
+ ],
+ "ts_utc": "2026-12-14T00:03:31Z",
+ "block": {
+  "block_hash": "00000000000000000000b2c4e9418a4154545195d0d4d36fe479de30f3385531",
+  "block_height": 980057,
+  "txs_sampled": 25,
+  "outputs": 54,
+  "value_btc_sampled": 7.99599341,
+  "high_exposure_value_btc": 0.00032036,
+  "high_exposure_value_share_pct": 0.004,
+  "distribution": [
+   {
+    "type": "P2WPKH",
+    "outputs": 32,
+    "value_btc": 3.85241298,
+    "value_share_pct": 48.179,
+    "exposure": "CONDITIONAL"
+   },
+   {
+    "type": "P2PKH",
+    "outputs": 2,
+    "value_btc": 3.13485285,
+    "value_share_pct": 39.205,
+    "exposure": "CONDITIONAL"
+   },
+   {
+    "type": "P2WSH",
+    "outputs": 7,
+    "value_btc": 1.00619075,
+    "value_share_pct": 12.584,
+    "exposure": "UNKNOWN"
+   },
+   {
+    "type": "P2SH",
+    "outputs": 1,
+    "value_btc": 0.00221647,
+    "value_share_pct": 0.028,
+    "exposure": "UNKNOWN"
+   },
+   {
+    "type": "P2TR",
+    "outputs": 4,
+    "value_btc": 0.00032036,
+    "value_share_pct": 0.004,
+    "exposure": "HIGH"
+   },
+   {
+    "type": "OP_RETURN",
+    "outputs": 8,
+    "value_btc": 0.0,
+    "value_share_pct": 0.0,
+    "exposure": "N/A"
+   }
+  ],
+  "rows": [
+   {
+    "txid": "28e86126138d42fe67a47cda64f76520b8ebfa25261dc703b69e0c5349ea0e41",
+    "vout": 0,
+    "type": "P2PKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 313327371,
+    "address": "1BM1sAcrfV6d4zPKytzziu4McLQDsFC2Qc"
+   },
+   {
+    "txid": "28e86126138d42fe67a47cda64f76520b8ebfa25261dc703b69e0c5349ea0e41",
+    "vout": 1,
+    "type": "OP_RETURN",
+    "exposure": "N/A",
+    "value_sat": 0,
+    "address": null
+   },
+   {
+    "txid": "28e86126138d42fe67a47cda64f76520b8ebfa25261dc703b69e0c5349ea0e41",
+    "vout": 2,
+    "type": "OP_RETURN",
+    "exposure": "N/A",
+    "value_sat": 0,
+    "address": null
+   },
+   {
+    "txid": "28e86126138d42fe67a47cda64f76520b8ebfa25261dc703b69e0c5349ea0e41",
+    "vout": 3,
+    "type": "OP_RETURN",
+    "exposure": "N/A",
+    "value_sat": 0,
+    "address": null
+   },
+   {
+    "txid": "28e86126138d42fe67a47cda64f76520b8ebfa25261dc703b69e0c5349ea0e41",
+    "vout": 4,
+    "type": "OP_RETURN",
+    "exposure": "N/A",
+    "value_sat": 0,
+    "address": null
+   },
+   {
+    "txid": "28e86126138d42fe67a47cda64f76520b8ebfa25261dc703b69e0c5349ea0e41",
+    "vout": 5,
+    "type": "OP_RETURN",
+    "exposure": "N/A",
+    "value_sat": 0,
+    "address": null
+   },
+   {
+    "txid": "201b3e2b30e02ffdbcf7194e06b97c4c790f33f769d3fc78c89e2f02544b7100",
+    "vout": 0,
+    "type": "P2PKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 157914,
+    "address": "18zGdvQAsCXPKENEWUx6uSxq6Uz8uUCd7q"
+   },
+   {
+    "txid": "201b3e2b30e02ffdbcf7194e06b97c4c790f33f769d3fc78c89e2f02544b7100",
+    "vout": 1,
+    "type": "OP_RETURN",
+    "exposure": "N/A",
+    "value_sat": 0,
+    "address": null
+   },
+   {
+    "txid": "cb38f61eb266b0577dd5c2e64592b5bbbb293387e7f42ad0d1fb8fc75c057c9a",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 50783,
+    "address": "bc1qr5wr4rjchrz5cz0pymsw2plc52hlk6mkhn836l"
+   },
+   {
+    "txid": "e864ad4a48135a7c48bc9299792873dc4e80e09d151688ae7103989de7486b3c",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 110975,
+    "address": "bc1qrt2jjyc7uwp3fjhva5qrapy6h5rn4ahwapuakw"
+   },
+   {
+    "txid": "e864ad4a48135a7c48bc9299792873dc4e80e09d151688ae7103989de7486b3c",
+    "vout": 1,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 12850182,
+    "address": "bc1qzy4d0mww7e0dkxyh47u2cz669nr9epc9fsyu24"
+   },
+   {
+    "txid": "289cc62f6eea96599fb9fafd992e57e9c7a23b26467a7d6701fa0698f3c5a071",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 88664,
+    "address": "bc1qlcm8nxwwhlslereggshf5gtzewh6696jxssyat"
+   },
+   {
+    "txid": "289cc62f6eea96599fb9fafd992e57e9c7a23b26467a7d6701fa0698f3c5a071",
+    "vout": 1,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 316275,
+    "address": "bc1qztqfdhdznpwc8pdjw26llm63l09rlll76ytf4s"
+   },
+   {
+    "txid": "f900a4c26625097cd4eb2a644ed4f1a3088d9f4e1491c8e922d6e312e4547984",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 133585,
+    "address": "bc1qcjth675gejvlyjmknhrxryvlqyqey2lsnncv2w"
+   },
+   {
+    "txid": "0bc153370d80919de30149067acb6504b6a0b9179b7e973dad7cb85cb01fba49",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 113561,
+    "address": "bc1qernest3jtjjdnhdur47klherzfd9w2qm9hga4m"
+   },
+   {
+    "txid": "553320d90550f2d2e82db74794baef461220eb3977a87bdcb238ed430ec83499",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 90256,
+    "address": "bc1qernest3jtjjdnhdur47klherzfd9w2qm9hga4m"
+   },
+   {
+    "txid": "f6a216c604480dda59b37b5d13e215f89d5b109b79638ce1dec7c9fbbf2856a5",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 40753,
+    "address": "bc1qernest3jtjjdnhdur47klherzfd9w2qm9hga4m"
+   },
+   {
+    "txid": "91ccd834529d0116398b04ea4c86001407f5fac45ac846837d0452062f7588dc",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 1733152,
+    "address": "bc1qernest3jtjjdnhdur47klherzfd9w2qm9hga4m"
+   },
+   {
+    "txid": "c8ce60e71d41462ba50770d0e4c81ce3e299afd261a6e0d8457b843d5518c377",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 710604,
+    "address": "bc1q6deuxcx7kcpa0uj6xuey56z6qacnwqruflwk5z"
+   },
+   {
+    "txid": "ff264be560ef513e1922448f48b8378bf9c7cde02cccc31574ade632d69742c7",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 13858,
+    "address": "bc1qg7fmagdxmnxpa7cezgxc6td6ywgj54fhdw7xjh"
+   },
+   {
+    "txid": "94e1c19393e0818d2c9f7a5a7bf0895bc70b77a3b57db32013200458fdad84bf",
+    "vout": 0,
+    "type": "P2SH",
+    "exposure": "UNKNOWN",
+    "value_sat": 221647,
+    "address": "38BkcP8W5BNaL7NbXdAF8ETNUvXvpXxmBe"
+   },
+   {
+    "txid": "94e1c19393e0818d2c9f7a5a7bf0895bc70b77a3b57db32013200458fdad84bf",
+    "vout": 1,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 24000,
+    "address": "bc1qfpkstg63exptvt545m0qapm835xqwtc63yhg4m"
+   },
+   {
+    "txid": "94e1c19393e0818d2c9f7a5a7bf0895bc70b77a3b57db32013200458fdad84bf",
+    "vout": 2,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 931410,
+    "address": "bc1qwver3p24rr0vadznt6wxcuhljuq3vh9nxthxp7"
+   },
+   {
+    "txid": "94e1c19393e0818d2c9f7a5a7bf0895bc70b77a3b57db32013200458fdad84bf",
+    "vout": 3,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 9093659,
+    "address": "bc1qryhgpmfv03qjhhp2dj8nw8g4ewg08jzmgy3cyx"
+   },
+   {
+    "txid": "bbb20ca46733cd71c50c07aee4a2eacbb6fa6529c165a632011ebb6a377e2ca2",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 758358,
+    "address": "bc1qf22vxn3j9jndc7hv6jnc5jz86ecpkdr8fvppt3"
+   },
+   {
+    "txid": "bbb20ca46733cd71c50c07aee4a2eacbb6fa6529c165a632011ebb6a377e2ca2",
+    "vout": 1,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 11353,
+    "address": "bc1q28265ten364tt965kece36ugcqldytjve73fnt"
+   },
+   {
+    "txid": "bbb20ca46733cd71c50c07aee4a2eacbb6fa6529c165a632011ebb6a377e2ca2",
+    "vout": 2,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 345892051,
+    "address": "bc1qryhgpmfv03qjhhp2dj8nw8g4ewg08jzmgy3cyx"
+   },
+   {
+    "txid": "bbb20ca46733cd71c50c07aee4a2eacbb6fa6529c165a632011ebb6a377e2ca2",
+    "vout": 3,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 24713,
+    "address": "bc1qwyajg8sm8mycupauer2d3xcgnqw6vdc7sunhve"
+   },
+   {
+    "txid": "bbb20ca46733cd71c50c07aee4a2eacbb6fa6529c165a632011ebb6a377e2ca2",
+    "vout": 4,
+    "type": "P2WSH",
+    "exposure": "UNKNOWN",
+    "value_sat": 539679,
+    "address": "bc1qlqcg4jae6e4ahrhkzduyugc7tq5uw7prknclrdsw20txhpsjlvasn5cpev"
+   },
+   {
+    "txid": "bbb20ca46733cd71c50c07aee4a2eacbb6fa6529c165a632011ebb6a377e2ca2",
+    "vout": 5,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 230698,
+    "address": "bc1qdgr23f207x7f6mwsmh4ravmsm544tpp9szfcjs"
+   },
+   {
+    "txid": "bbb20ca46733cd71c50c07aee4a2eacbb6fa6529c165a632011ebb6a377e2ca2",
+    "vout": 6,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 665185,
+    "address": "bc1qqjkm7unfyt833splwtvwepwugvh7ex4aa87jsr"
+   },
+   {
+    "txid": "cef4ad9dc796537544e9a589559757035a664990b243ee5e79810a54c1cbc52b",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 4095,
+    "address": "bc1qjjx7ane3l03x2p5z07xzkqq5whjjx2f5qz7uln"
+   },
+   {
+    "txid": "cef4ad9dc796537544e9a589559757035a664990b243ee5e79810a54c1cbc52b",
+    "vout": 1,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 4875036,
+    "address": "bc1qn8xqdyssqtjzryx2vxl7x36xuxr5xy408qh9wp"
+   },
+   {
+    "txid": "a20c84deee7dcf866086322585bd4102c62a40144811e21a4fcf4b3962037142",
+    "vout": 0,
+    "type": "P2WSH",
+    "exposure": "UNKNOWN",
+    "value_sat": 100008654,
+    "address": "bc1qrrcfxau9zkw9q40u3dryc5lsffp3uzpwl2wuhqszvqzzp7ctgyaq4c46sv"
+   },
+   {
+    "txid": "c71ee7bbba71945d9566954c32cfa035753f8d90f37dff2fe85431bd08197ae2",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 105863,
+    "address": "bc1qw24k8g9lnwds67qtwjpg0fk53mmjnyzyn96607"
+   },
+   {
+    "txid": "f6b5548afc93d55d049f1588a7aa68f735837751e6049bfde4238bc6509557f9",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 95137,
+    "address": "bc1q793kxs7rc7kse3knjfmdm7cmdngm6yykdaczt6"
+   },
+   {
+    "txid": "f6b5548afc93d55d049f1588a7aa68f735837751e6049bfde4238bc6509557f9",
+    "vout": 1,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 382765,
+    "address": "bc1qmtw89yc0pf8q7hwlka9cu6rqgx56c2ta73nj5p"
+   },
+   {
+    "txid": "f6b5548afc93d55d049f1588a7aa68f735837751e6049bfde4238bc6509557f9",
+    "vout": 2,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 4407375,
+    "address": "bc1q8jrsrq3yt27es3zyy8l0g24u7u8j52mm28mupy"
+   },
+   {
+    "txid": "f6b5548afc93d55d049f1588a7aa68f735837751e6049bfde4238bc6509557f9",
+    "vout": 3,
+    "type": "P2WSH",
+    "exposure": "UNKNOWN",
+    "value_sat": 68558,
+    "address": "bc1q5x9p784q6jkj4w3cw56h8vejz326yrf6u4tuksgg8kjnfkpg7l5qe8kpz6"
+   },
+   {
+    "txid": "cd95b4f22c5d5c02970c49989abac8cbc93235a204e87fd6adb0e07870352bba",
+    "vout": 0,
+    "type": "P2TR",
+    "exposure": "HIGH",
+    "value_sat": 14302,
+    "address": "bc1p9py4d9kcp8sz58p7ww4rtfqdhlgtg9sw2fp45wawfy2lvearxflqsn7q6p"
+   },
+   {
+    "txid": "cd95b4f22c5d5c02970c49989abac8cbc93235a204e87fd6adb0e07870352bba",
+    "vout": 1,
+    "type": "P2TR",
+    "exposure": "HIGH",
+    "value_sat": 1776,
+    "address": "bc1pm8nqgae695mrfrwgprf0rcyx0lyt4ammmegg029e589r8cjshtsqg8ff4p"
+   },
+   {
+    "txid": "f6c8862a92a6c890b89a2e43ba34fbc1e5a79decebf2408d6a104b70e2eb052d",
+    "vout": 0,
+    "type": "P2WSH",
+    "exposure": "UNKNOWN",
+    "value_sat": 546,
+    "address": "bc1q39dsu2v7aqdvut3020tjrm9enym7ardmc39syvghe3srkgam9yjsu3l8j3"
+   },
+   {
+    "txid": "f6c8862a92a6c890b89a2e43ba34fbc1e5a79decebf2408d6a104b70e2eb052d",
+    "vout": 1,
+    "type": "P2WSH",
+    "exposure": "UNKNOWN",
+    "value_sat": 546,
+    "address": "bc1q39dsu2v7aqdvut3020tjrm9enym7ardmc39syvghe3srkgam9yjsu3l8j3"
+   },
+   {
+    "txid": "f6c8862a92a6c890b89a2e43ba34fbc1e5a79decebf2408d6a104b70e2eb052d",
+    "vout": 2,
+    "type": "OP_RETURN",
+    "exposure": "N/A",
+    "value_sat": 0,
+    "address": null
+   },
+   {
+    "txid": "0e30b2f3e5ce2741d26c6f835b66b42c5dd3c9dab392b7d91d1bbe883e2cbce9",
+    "vout": 0,
+    "type": "P2TR",
+    "exposure": "HIGH",
+    "value_sat": 14432,
+    "address": "bc1pcakfgn68yaqk76935s3e0ca4g5c39aujh2kn7d0dhsx0cdufgagq5t63gz"
+   },
+   {
+    "txid": "0e30b2f3e5ce2741d26c6f835b66b42c5dd3c9dab392b7d91d1bbe883e2cbce9",
+    "vout": 1,
+    "type": "P2TR",
+    "exposure": "HIGH",
+    "value_sat": 1526,
+    "address": "bc1pm8nqgae695mrfrwgprf0rcyx0lyt4ammmegg029e589r8cjshtsqg8ff4p"
+   },
+   {
+    "txid": "0c49e873654116c68787defaa86a1b7ad5a57740945d22dbc7d939ec69142cd3",
+    "vout": 0,
+    "type": "P2WSH",
+    "exposure": "UNKNOWN",
+    "value_sat": 546,
+    "address": "bc1qpp2u76f3zpr6mkwymdzkwxhmrslfsjp575s9hm005cjzvrqwpdesktq7d3"
+   },
+   {
+    "txid": "0c49e873654116c68787defaa86a1b7ad5a57740945d22dbc7d939ec69142cd3",
+    "vout": 1,
+    "type": "P2WSH",
+    "exposure": "UNKNOWN",
+    "value_sat": 546,
+    "address": "bc1qpp2u76f3zpr6mkwymdzkwxhmrslfsjp575s9hm005cjzvrqwpdesktq7d3"
+   },
+   {
+    "txid": "0c49e873654116c68787defaa86a1b7ad5a57740945d22dbc7d939ec69142cd3",
+    "vout": 2,
+    "type": "OP_RETURN",
+    "exposure": "N/A",
+    "value_sat": 0,
+    "address": null
+   },
+   {
+    "txid": "d5ad2daf29ca1a663a104431cb7f2cf947329269f9fa692dcc3f9cf3ef18c887",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 830110,
+    "address": "bc1qqzl6yeaqrx9vqft0gchtvrr8g02wdkgz3vamlp"
+   },
+   {
+    "txid": "d5ad2daf29ca1a663a104431cb7f2cf947329269f9fa692dcc3f9cf3ef18c887",
+    "vout": 1,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 410000,
+    "address": "bc1qtr8qrv6sw3pe0444m3ngza73zvkmaj02zgm8t0"
+   },
+   {
+    "txid": "d8c0e251fef24d12c97db7b646f0989d72ebb0bd6340c16794316c0556f412c8",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 92099,
+    "address": "bc1q45f5d7fxc0sr6lc0g2aklzpzl4zpyphq98pqe2"
+   },
+   {
+    "txid": "39ae63fb089428ce89bbfc63d25ce67c5a8d7e00d9cf1af20fda5c9b15b826a7",
+    "vout": 0,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 77473,
+    "address": "bc1q208j5w9nsmqgykxgyeksjsrrcsgvcqe6ypd87f"
+   },
+   {
+    "txid": "39ae63fb089428ce89bbfc63d25ce67c5a8d7e00d9cf1af20fda5c9b15b826a7",
+    "vout": 1,
+    "type": "P2WPKH",
+    "exposure": "CONDITIONAL",
+    "value_sat": 77270,
+    "address": "bc1qa08vvfc49g0zuml62frxjqjanl7yu7ug6sfxdw"
+   }
+  ]
+ }
+}

@@ -83,3 +83,34 @@ python3 -m unittest discover -s tests -v      # 10 项，无需网络
 1. 对外发布动作（Show HN / 发帖）——页面已上线，但「主动推广」需用户拍板。
 2. 是否发定向冷邮件——现有证据：本线 27 封 0 回复；且单日 30 封会突破「≤5 封/日」护栏。不按 12-08 memo 的「发 30 封」执行。
 3. 批量报告（$19/次）是否上线——需要先在 14 天里看到页面 UV 与「要报告」的邮件，目前口径是只看数据不说话。
+
+# 链上侧：UTXO 公钥暴露判定（2026-12-14 新增）
+
+`btc_quantum_exposure.py`：证书层测的是「服务端证书」，这条线测的是**钱本身**——
+量子威胁对 BTC 的真实落点是「UTXO 的公钥是否已经写在链上」。P2PK / P2TR 输出在链上直接暴露公钥（HIGH）；
+P2PKH / P2WPKH 静止时只暴露 hash160（LOW），但**花过一次之后**公钥就上链了，同地址剩余余额继续暴露（用 spent 计数判）。
+数据源 blockstream.info（Esplora，免 key，只读）。
+
+## 实测（2026-12-14 00:03 UTC）
+
+- 区块 **980,057** 的前 25 笔交易，54 个输出、7.996 BTC：
+  P2WPKH 值占比 48.2%、P2PKH 39.2%、P2WSH 12.6%、P2SH 0.03%、**P2TR 0.004%**（4 个输出、0.00032 BTC）。
+  即：**Taproot 在今日采样里几乎不承载价值**——「Taproot 已普及」的叙事在这份样本里不成立（样本小，只作校准，不外推全网）。
+- 地址体检：`1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa`（已知的早期地址）57.83 BTC、83,864 笔入账、**0 笔花出** → LOW（公钥从未上链）。
+  这条很重要：**「余额大」不等于「暴露」**，判定必须看 spent 计数。
+- 已知 P2SH 地址（383 笔进出）→ CLEARED（余额 0），脚本哈希口径下不可判。
+
+## 口径纪律
+
+- 只做类型判定与计数，**不给「安全/不安全」评级**，不收地址以外的任何输入，不签名、不广播。
+- 样本量必须写在结论里（本次 25 笔/54 输出），不得外推为「全网 X%」。
+- P2SH/P2WSH 未花费前判不出内含公钥，一律 `UNKNOWN`，不写成 LOW。
+
+## 复现
+
+```
+cd ~/projects/alpha-scout-products/pqc-baseline
+python3 btc_quantum_exposure.py --block tip --txs 25 --json reports/btc_quantum_tip_<日期>.json
+python3 btc_quantum_exposure.py --addresses <addr1>,<addr2> --json reports/btc_addr_audit_<日期>.json
+python3 -m unittest discover -s tests -p "test_*.py" -v     # 23 项，无需网络
+```

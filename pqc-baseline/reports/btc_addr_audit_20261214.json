@@ -1,0 +1,41 @@
+{
+ "mode": [
+  "address"
+ ],
+ "ts_utc": "2026-12-14T00:03:41Z",
+ "addresses": [
+  {
+   "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+   "address_type": "P2PKH",
+   "note": "base58 v0 / hash160",
+   "balance_btc": 57.83068655,
+   "received_outputs": 83864,
+   "spent_outputs": 0,
+   "address_reused": true,
+   "quantum_exposure": "LOW",
+   "reason": "从未花出 → 公钥未上链；等标准即可"
+  },
+  {
+   "address": "bc1p9py4d9kcp8sz58p7ww4rtfqdhlgtg9sw2fp45wawfy2lvearxflqsn7q6p",
+   "address_type": "P2TR",
+   "note": "bech32m v1（输出键=公钥，链上已暴露）",
+   "balance_btc": 0.0,
+   "received_outputs": 1,
+   "spent_outputs": 1,
+   "address_reused": false,
+   "quantum_exposure": "CLEARED",
+   "reason": "P2TR 输出键即公钥（有余额即暴露）"
+  },
+  {
+   "address": "3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy",
+   "address_type": "P2SH",
+   "note": "base58 v5 / script hash",
+   "balance_btc": 0.0,
+   "received_outputs": 383,
+   "spent_outputs": 383,
+   "address_reused": true,
+   "quantum_exposure": "CLEARED",
+   "reason": "未花费前无法从脚本哈希判出内含公钥"
+  }
+ ]
+}
