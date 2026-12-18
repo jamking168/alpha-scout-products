@@ -1,0 +1,2001 @@
+domain,status,chain_len,ca_p256_count,offender_subject,offender_issuer,offender_not_after,leaf_key,leaf_curve,leaf_not_after,error
+18comic.vip,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 11:15:54 2027 GMT,
+1nto.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 08:13:35 2027 GMT,
+2gis.com,AFFECTED,3,1,"C=AT, O=ZeroSSL GmbH, CN=ZeroSSL ECC DV SSL CA 2","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication Root E46",Sep 23 23:59:59 2035 GMT,id-ecPublicKey,prime256v1,Feb 23 23:59:59 2027 GMT,
+3bmeteo.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  9 17:00:44 2027 GMT,
+7hyy.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  6 13:47:49 2027 GMT,
+aboutads.info,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  4 15:38:39 2027 GMT,
+action.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 27 20:44:20 2027 GMT,
+addtoany.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  7 02:28:39 2027 GMT,
+afribaba.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 05:37:12 2027 GMT,
+allaboutcookies.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 05:47:55 2027 GMT,
+ancestry.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 29 06:09:29 2027 GMT,
+animanch.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 28 17:00:48 2027 GMT,
+annunci69.it,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 27 11:28:40 2027 GMT,
+antarvasna3.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 22 05:31:20 2027 GMT,
+anybunny.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 07:47:50 2027 GMT,
+anydesk.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 23:11:37 2027 GMT,
+apkvision.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 02:37:23 2027 GMT,
+apple.com,AFFECTED,3,1,"C=US, O=Apple Inc., CN=Apple Public EV Server ECC CA 1 - G1","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert Global Root G3",Apr 10 23:59:59 2030 GMT,id-ecPublicKey,prime256v1,Feb  9 20:22:52 2027 GMT,
+arabtnt.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 01:05:56 2027 GMT,
+arabx.cam,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 05:14:04 2027 GMT,
+arabxn.sex,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 10 02:55:26 2027 GMT,
+arca.live,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 30 05:50:01 2027 GMT,
+archiveofourown.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  4 00:47:02 2027 GMT,
+arionplay.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  4 21:13:55 2027 GMT,
+asurascans.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 23:50:21 2027 GMT,
+aternos.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 22 03:03:58 2027 GMT,
+autoplius.lt,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  1 23:31:59 2027 GMT,
+auvik.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar 10 04:25:08 2027 GMT,
+ay267.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  2 16:19:32 2027 GMT,
+ayhal.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 28 22:37:49 2027 GMT,
+az24.vn,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 19 02:40:40 2027 GMT,
+aznude.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 16 02:42:53 2027 GMT,
+bbb.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 12:32:29 2027 GMT,
+bblaa.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 18 12:43:53 2027 GMT,
+beeg.porn,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 14 14:49:24 2027 GMT,
+berkeley.edu,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  9 10:02:25 2027 GMT,
+besthindiporn.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 11 16:03:43 2027 GMT,
+bet365.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 11:15:55 2027 GMT,
+betano.bet.ar,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  5 22:14:43 2027 GMT,
+betano.pe,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 31 16:04:24 2027 GMT,
+betika.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 11 15:32:36 2027 GMT,
+betking.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 06:59:21 2027 GMT,
+betpawa.cm,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 20 05:28:34 2027 GMT,
+betpawa.co.tz,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 23 19:48:57 2027 GMT,
+betpawa.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 20 11:13:59 2027 GMT,
+betpawa.ug,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  7 05:51:35 2027 GMT,
+betway.co.za,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 10:29:22 2027 GMT,
+bhojpurisex.site,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 22 07:27:28 2027 GMT,
+bidmachine.io,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 11 07:47:03 2027 GMT,
+blooket.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  2 18:21:52 2027 GMT,
+bluehost.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 19 05:43:41 2027 GMT,
+bookmark.xxx,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 04:36:19 2027 GMT,
+boyfriendtv.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 19:47:03 2027 GMT,
+bpexch.live,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  6 18:12:33 2027 GMT,
+bpexch.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 26 20:44:59 2027 GMT,
+bpexch.xyz,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 28 15:14:28 2027 GMT,
+browserleaks.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 14 05:21:29 2027 GMT,
+btloader.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 21 18:55:53 2027 GMT,
+buydomains.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 19 21:22:09 2027 GMT,
+calendly.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  2 01:39:21 2027 GMT,
+cambridge.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 04:41:39 2027 GMT,
+cardmarket.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 27 10:25:03 2027 GMT,
+casinoplus.com.ph,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 24 19:56:43 2027 GMT,
+centinel-analytica.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 21 15:12:39 2027 GMT,
+character.ai,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 10 02:05:32 2027 GMT,
+chatgpt.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 16 22:08:19 2027 GMT,
+chatgpt.site,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 19 21:27:13 2027 GMT,
+chess.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  2 05:28:54 2027 GMT,
+chordtela.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 24 05:46:04 2027 GMT,
+classlink.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  7 16:46:30 2027 GMT,
+claude.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 18 20:01:20 2027 GMT,
+clevelandclinic.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 20:45:58 2027 GMT,
+cloudflare.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  1 23:47:08 2027 GMT,
+cloudflareinsights.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 13:37:28 2027 GMT,
+cloudflarestorage.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 13:20:41 2027 GMT,
+cnet.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 25 04:40:50 2027 GMT,
+columbia.edu,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  1 22:25:59 2027 GMT,
+comix.to,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 23 13:19:33 2027 GMT,
+conectate.com.do,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 22 10:30:15 2027 GMT,
+conviva.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 15:20:58 2027 GMT,
+cookielaw.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 16 11:23:24 2027 GMT,
+crazygames.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  2 02:24:53 2027 GMT,
+creativecommons.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 27 22:57:43 2027 GMT,
+crn77.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  5 13:27:22 2027 GMT,
+crossthegame.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 11:12:00 2027 GMT,
+croxyproxy.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 21 13:34:11 2027 GMT,
+curseforge.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  2 05:18:02 2027 GMT,
+czbooks.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 14:44:52 2027 GMT,
+dagbladet.no,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 05:39:35 2027 GMT,
+datadome.co,AFFECTED,3,2,"C=US, O=Amazon, CN=Amazon ECDSA 256 M01","C=US, O=Amazon, CN=Amazon Root CA 3",Aug 23 22:31:46 2030 GMT,id-ecPublicKey,prime256v1,Mar 12 23:59:59 2027 GMT,
+deepintent.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 01:40:05 2027 GMT,
+deepl.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 18 04:37:16 2027 GMT,
+desitales2.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  9 05:36:01 2027 GMT,
+devil69porn.tv,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 28 18:00:35 2027 GMT,
+digitalocean.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 05:39:57 2027 GMT,
+digitaloceanspaces.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 18 03:17:01 2027 GMT,
+discord.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 25 06:42:35 2027 GMT,
+discord.gg,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 14 03:52:13 2027 GMT,
+discord.media,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 16 09:40:41 2027 GMT,
+discordapp.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 25 00:32:59 2027 GMT,
+doi.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 10 18:10:07 2027 GMT,
+dpbossnet.me,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 23:03:15 2027 GMT,
+dpbosssattamatka.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 11 13:28:43 2027 GMT,
+dpbossss.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 28 00:16:01 2027 GMT,
+dpbossx.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 16 18:09:07 2027 GMT,
+dropcatch.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 18:48:49 2027 GMT,
+e-hentai.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 16 00:30:09 2027 GMT,
+e621.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 26 15:16:48 2027 GMT,
+economist.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  9 06:40:36 2027 GMT,
+ecosia.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  9 14:51:38 2027 GMT,
+enlaces.edu.sv,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 18 12:30:09 2027 GMT,
+eu-1-id5-sync.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 19 16:54:21 2027 GMT,
+example.com,AFFECTED,4,1,"C=US, O=SSL Corporation, CN=Cloudflare TLS Issuing ECC CA 3","C=US, O=SSL Corporation, CN=SSL.com TLS Transit ECC CA R2",May 27 19:49:44 2035 GMT,id-ecPublicKey,prime256v1,Feb 22 23:53:08 2027 GMT,
+exhentai.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  4 06:25:29 2027 GMT,
+expireddomains.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 25 18:34:34 2027 GMT,
+f95zone.to,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  6 18:14:55 2027 GMT,
+fabguys.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 30 12:32:03 2027 GMT,
+fabswingers.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  6 11:15:39 2027 GMT,
+fandom.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 17:50:28 2027 GMT,
+fapello.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 15:04:36 2027 GMT,
+faphouse.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 16 13:58:49 2027 GMT,
+faphouse2.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  9 19:18:23 2027 GMT,
+fastdl.app,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 11 09:02:26 2027 GMT,
+fatalmodel.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 27 08:23:51 2027 GMT,
+fetlife.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  5 23:42:03 2027 GMT,
+fiverr.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 21 20:30:03 2027 GMT,
+flightradar24.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  2 00:00:46 2027 GMT,
+fontawesome.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  9 01:03:15 2027 GMT,
+forebet.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  5 21:23:36 2027 GMT,
+forter.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar 10 02:18:35 2027 GMT,
+freesexkahani.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 17 14:21:48 2027 GMT,
+fuq.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 21 06:23:53 2027 GMT,
+futbin.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 10:19:06 2027 GMT,
+gcash.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 23 06:04:56 2027 GMT,
+genius.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  5 11:48:04 2027 GMT,
+git-scm.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 17:01:02 2027 GMT,
+github.com,AFFECTED,3,1,"C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication Root E46",Mar 21 23:59:59 2036 GMT,id-ecPublicKey,prime256v1,Jan 27 23:59:59 2027 GMT,
+goal7.co,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 24 03:27:56 2027 GMT,
+godaddy.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 24 19:06:12 2027 GMT,
+goodreturns.in,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 12:00:21 2027 GMT,
+googll.store,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 11 20:06:21 2027 GMT,
+goojara.to,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  3 14:01:45 2027 GMT,
+grok.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 11 03:08:23 2027 GMT,
+haberler.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  1 02:14:18 2027 GMT,
+hai8g.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 22:48:40 2027 GMT,
+hanime1.me,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 27 16:00:32 2027 GMT,
+hcaptcha.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  9 06:38:45 2027 GMT,
+hentai.name,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 14 04:59:05 2027 GMT,
+heovl.im,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 26 11:52:56 2027 GMT,
+hollywoodbets.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 23:41:46 2027 GMT,
+hostgator.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 21 17:59:10 2027 GMT,
+hostinger.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  4 19:21:56 2027 GMT,
+hubspot.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 00:07:29 2027 GMT,
+hugedomains.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 15:36:11 2027 GMT,
+icanhazip.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  6 23:52:28 2027 GMT,
+icloud.com,AFFECTED,3,1,"C=US, O=Apple Inc., CN=Apple Public Server ECC CA 1 - G1","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert Global Root G3",Dec 11 12:00:00 2030 GMT,id-ecPublicKey,prime256v1,Feb  9 18:29:26 2027 GMT,
+idealista.it,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 28 15:16:24 2027 GMT,
+idnes.cz,AFFECTED,3,1,"C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication Root E46",Mar 21 23:59:59 2036 GMT,id-ecPublicKey,secp384r1,Feb  8 23:59:59 2027 GMT,
+ietf.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 20:37:16 2027 GMT,
+ijavhd.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 20 11:11:51 2027 GMT,
+ikea.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 19 02:03:43 2027 GMT,
+indeed.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 27 21:25:11 2027 GMT,
+index.hr,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 08:02:07 2027 GMT,
+indexww.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  6 10:33:37 2027 GMT,
+indiansexstories3.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 23:06:48 2027 GMT,
+indoav.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 10 01:49:24 2027 GMT,
+indown.io,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  2 20:48:26 2027 GMT,
+investing.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 05:36:25 2027 GMT,
+inxxx.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  3 03:24:40 2027 GMT,
+ipify.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 22 13:04:07 2027 GMT,
+iporntv.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 21 17:17:07 2027 GMT,
+isaidub.green,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 28 11:52:49 2027 GMT,
+itch.io,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 14 18:33:47 2027 GMT,
+ixl.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  8 23:06:24 2027 GMT,
+ixxx.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 20 09:14:28 2027 GMT,
+jable.tv,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 10 08:09:38 2027 GMT,
+janitorai.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 23:51:35 2027 GMT,
+javwow.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 28 20:57:37 2027 GMT,
+jimdo.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 18 14:37:07 2027 GMT,
+jquery.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 31 20:00:44 2027 GMT,
+jutarnji.hr,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 31 22:48:33 2027 GMT,
+kamareels2.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  5 05:57:05 2027 GMT,
+kasserver.com,AFFECTED,3,1,"C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication Root E46",Mar 21 23:59:59 2036 GMT,id-ecPublicKey,prime256v1,May 13 23:59:59 2027 GMT,
+kemkes.go.id,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 18 11:46:21 2027 GMT,
+khabar.bet,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  8 07:31:10 2027 GMT,
+kick.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  2 05:46:01 2027 GMT,
+kickstarter.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 03:31:05 2027 GMT,
+kir2kos.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 26 18:06:09 2027 GMT,
+kolkataff.tv,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 22 09:15:26 2027 GMT,
+kraken.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 26 20:50:45 2027 GMT,
+ladies.de,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 10:34:57 2027 GMT,
+lector-mangas.lat,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  4 22:30:51 2027 GMT,
+letsporn.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 23 12:25:50 2027 GMT,
+letterboxd.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 21:23:56 2027 GMT,
+lichess.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 19 03:21:43 2027 GMT,
+liftoff.io,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  9 17:28:19 2027 GMT,
+liteapks.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 08:47:38 2027 GMT,
+litnet.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 13 21:29:59 2027 GMT,
+loc.gov,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 02:56:09 2027 GMT,
+loobygamesonline.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 24 23:48:53 2027 GMT,
+lowes.com,AFFECTED,4,1,"C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA OV E36","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication Root E46",Mar 21 23:59:59 2036 GMT,id-ecPublicKey,prime256v1,Mar  5 23:59:59 2027 GMT,
+mangago.me,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 14 21:27:22 2027 GMT,
+manhwaweb.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 26 16:50:42 2027 GMT,
+maricopa.gov,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 16 05:39:16 2027 GMT,
+medium.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  1 21:58:15 2027 GMT,
+meteored.com.ar,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 19:38:37 2027 GMT,
+missav.ai,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 28 20:52:09 2027 GMT,
+missav.live,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 22:05:02 2027 GMT,
+missav.ws,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 28 17:24:28 2027 GMT,
+missav123.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 14 04:07:02 2027 GMT,
+mobcup.fm,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  1 16:28:07 2027 GMT,
+moengage.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  9 17:10:20 2027 GMT,
+moodle.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  2 06:26:33 2027 GMT,
+moviezda.me,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 28 14:47:22 2027 GMT,
+myinstants.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 24 09:29:51 2027 GMT,
+myreadingmanga.info,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 16:16:05 2027 GMT,
+name.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 27 00:08:00 2027 GMT,
+namecheap.com,AFFECTED,3,1,"C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA EV E36","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication Root E46",Mar 21 23:59:59 2036 GMT,id-ecPublicKey,secp384r1,Jan  9 23:59:59 2027 GMT,
+njavtv.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 18 04:23:55 2027 GMT,
+notion.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 05:39:45 2027 GMT,
+nustargame.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 20 11:24:15 2027 GMT,
+nz.ua,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 20 04:19:35 2027 GMT,
+ojogodobicho.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 12:31:12 2027 GMT,
+okxxx1.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 21 06:03:03 2027 GMT,
+onesignal.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  7 20:26:53 2027 GMT,
+onetrust.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 01:15:47 2027 GMT,
+openai.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 06:25:38 2027 GMT,
+oxylabs.io,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  3 15:28:40 2027 GMT,
+p4455.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 31 14:06:15 2027 GMT,
+pages.dev,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 14 13:24:05 2027 GMT,
+patreon.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 00:00:38 2027 GMT,
+pexels.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 03:55:52 2027 GMT,
+pixabay.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 05:38:30 2027 GMT,
+plesk.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 18 15:52:59 2027 GMT,
+plos.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  1 17:25:24 2027 GMT,
+porn300.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 24 20:06:32 2027 GMT,
+pornhat.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 14 00:45:38 2027 GMT,
+pornhat.one,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 11:26:06 2027 GMT,
+pornobrasil.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  2 02:33:45 2027 GMT,
+pornone.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 14 16:35:21 2027 GMT,
+prnewswire.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  9 02:54:34 2027 GMT,
+ptgaming.ph,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 28 23:16:31 2027 GMT,
+publi24.ro,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  3 06:07:42 2027 GMT,
+pussyspace.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 00:35:52 2027 GMT,
+pw.live,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 05:19:34 2027 GMT,
+qorno.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 18 17:47:59 2027 GMT,
+railway.app,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 27 03:10:18 2027 GMT,
+readthedocs.io,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 20 14:17:17 2027 GMT,
+redwap.sex,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 14 08:34:16 2027 GMT,
+researchgate.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 10 13:19:01 2027 GMT,
+rfc-editor.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 20 11:04:01 2027 GMT,
+richaudience.com,AFFECTED,3,2,"C=US, O=Amazon, CN=Amazon ECDSA 256 M01","C=US, O=Amazon, CN=Amazon Root CA 3",Aug 23 22:31:46 2030 GMT,id-ecPublicKey,prime256v1,Mar  4 23:59:59 2027 GMT,
+roku.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 19:37:18 2027 GMT,
+rule34.xxx,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 22 14:06:39 2027 GMT,
+sagepub.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 10:15:40 2027 GMT,
+sambad.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 11:13:46 2027 GMT,
+sarkariresult.com.cm,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 22 04:02:35 2027 GMT,
+satta-king-fast.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  1 12:27:13 2027 GMT,
+sattamatka.email,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  2 20:23:52 2027 GMT,
+sattamatkajodi.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  3 16:02:55 2027 GMT,
+savefrom.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 08:55:49 2027 GMT,
+sciencedaily.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 20:06:34 2027 GMT,
+sciencedirect.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 22 14:48:31 2027 GMT,
+seedtag.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 20:07:43 2027 GMT,
+sendbird.com,AFFECTED,3,2,"C=US, O=Amazon, CN=Amazon ECDSA 256 S21","C=US, O=Amazon, CN=Amazon Root CA 3",Jul  7 19:29:39 2029 GMT,id-ecPublicKey,prime256v1,Jun 26 04:21:39 2027 GMT,
+serviporno.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  2 03:56:57 2027 GMT,
+sex-studentki.team,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 25 17:13:50 2027 GMT,
+sexalarab.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 28 21:05:34 2027 GMT,
+sexmupxinh.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 20:49:41 2027 GMT,
+sexnyk.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 13:39:32 2027 GMT,
+sexvietdam.blog,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 21 14:27:44 2027 GMT,
+sexwabs.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 26 06:18:03 2027 GMT,
+shaalaa.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  4 20:34:48 2027 GMT,
+shahvani.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 11 11:18:24 2027 GMT,
+shopify.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  6 20:48:28 2027 GMT,
+skelbiu.lt,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  2 05:51:27 2027 GMT,
+skipthegames.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 30 06:30:34 2027 GMT,
+skokka.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 30 11:03:06 2027 GMT,
+smilewanted.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  3 15:15:18 2027 GMT,
+snaptik.app,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 19:13:53 2027 GMT,
+sondakika.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 27 13:44:06 2027 GMT,
+sotwe.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  2 10:51:18 2027 GMT,
+sozcu.com.tr,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  1 10:38:44 2027 GMT,
+sport24.gr,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 22 02:03:21 2027 GMT,
+ssstik.io,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 07:33:06 2027 GMT,
+statcounter.com,AFFECTED,4,1,"C=US, O=SSL Corporation, CN=Cloudflare TLS Issuing ECC CA 3","C=US, O=SSL Corporation, CN=SSL.com TLS Transit ECC CA R2",May 27 19:49:44 2035 GMT,id-ecPublicKey,prime256v1,Feb 22 23:30:08 2027 GMT,
+stripchat.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  2 15:42:30 2027 GMT,
+substack.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 18:33:54 2027 GMT,
+superporn.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  1 22:28:44 2027 GMT,
+supjav.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  8 04:38:12 2027 GMT,
+surfshark.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 12 01:25:07 2027 GMT,
+sxyprn.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 28 06:36:23 2027 GMT,
+syosetu.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 18 08:46:55 2027 GMT,
+tabletki.ua,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  1 23:59:42 2027 GMT,
+tamildhool.tech,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 19 11:35:30 2027 GMT,
+tamilsexzone.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 18:20:19 2027 GMT,
+tandfonline.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 09:09:50 2027 GMT,
+techcrunch.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 21:45:45 2027 GMT,
+theblowers.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  4 05:04:19 2027 GMT,
+themeforest.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 18 16:19:01 2027 GMT,
+theqoo.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 22 06:23:08 2027 GMT,
+therapservices.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 06:11:19 2027 GMT,
+threema.ch,AFFECTED,4,1,"C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA OV E36","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication Root E46",Mar 21 23:59:59 2036 GMT,id-ecPublicKey,prime256v1,Mar 18 23:59:59 2027 GMT,
+tiktokio.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 23 11:39:23 2027 GMT,
+tinyurl.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  1 06:55:59 2027 GMT,
+toyhou.se,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  9 10:20:01 2027 GMT,
+trendmicro.com,AFFECTED,4,1,"C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA OV E36","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication Root E46",Mar 21 23:59:59 2036 GMT,id-ecPublicKey,prime256v1,Apr  3 23:59:59 2027 GMT,
+triunfobet.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 14 18:48:05 2027 GMT,
+trustarc.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 11 12:06:29 2027 GMT,
+tupi.fm,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  8 14:43:44 2027 GMT,
+twkan.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  7 05:45:54 2027 GMT,
+twpornstars.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 23 16:25:09 2027 GMT,
+txnhh.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 02:17:31 2027 GMT,
+typing.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 29 22:36:30 2027 GMT,
+ultimate-guitar.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 17:52:42 2027 GMT,
+umich.edu,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 07:36:27 2027 GMT,
+unpkg.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  8 10:29:12 2027 GMT,
+upskirt.tv,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 27 20:25:55 2027 GMT,
+vimeo.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 30 14:03:19 2027 GMT,
+vnsextop1.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 21 12:40:42 2027 GMT,
+w3.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  2 05:48:26 2027 GMT,
+who.int,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 24 19:44:07 2027 GMT,
+wiley.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 15 16:29:03 2027 GMT,
+winner.bet,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 30 11:47:11 2027 GMT,
+wnacg.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 17:04:24 2027 GMT,
+wordwall.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 23 05:10:05 2027 GMT,
+workers.dev,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 28 21:22:46 2027 GMT,
+worldbank.org,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  4 06:51:35 2027 GMT,
+wpastra.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 27 21:53:45 2027 GMT,
+wpguardian.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  7 22:46:05 2027 GMT,
+wpguardian.io,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  4 09:36:26 2027 GMT,
+xhaccess.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 17 17:36:26 2027 GMT,
+xhamster46.desi,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 13 14:43:49 2027 GMT,
+xnxx-arabic.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  5 08:45:28 2027 GMT,
+xnxx.es,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 28 01:03:27 2027 GMT,
+xnxx2.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  4 18:23:29 2027 GMT,
+xorgasmo.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 24 23:22:36 2027 GMT,
+xosodaiphat.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 11 08:18:33 2027 GMT,
+xsmn.mobi,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  1 17:25:11 2027 GMT,
+xvideos-ar.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb  6 12:05:45 2027 GMT,
+xvideos.es,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  5 22:04:51 2027 GMT,
+xvideos2.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 22 17:55:58 2027 GMT,
+xvideos3.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 23 19:45:20 2027 GMT,
+xvideosbr.blog,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 29 05:44:12 2027 GMT,
+xvv1deos.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 21 17:53:04 2027 GMT,
+xxxhindi.to,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 24 23:32:54 2027 GMT,
+xxxvideo.link,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Feb 27 20:47:24 2027 GMT,
+zebawy.com,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Jan 17 21:28:06 2027 GMT,
+zedge.net,AFFECTED,3,1,"C=US, O=Google Trust Services, CN=WE1","C=US, O=Google Trust Services LLC, CN=GTS Root R4",Feb 20 14:00:00 2029 GMT,id-ecPublicKey,prime256v1,Mar  3 12:09:10 2027 GMT,
+163.com,SAFE,3,0,,,,rsaEncryption,,Apr 11 23:59:59 2027 GMT,
+1mg.com,SAFE,4,0,,,,rsaEncryption,,Apr  9 18:23:22 2027 GMT,
+24h.com.vn,SAFE,2,0,,,,rsaEncryption,,May  6 04:27:30 2027 GMT,
+2osb.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  2 20:09:09 2027 GMT,
+33across.com,SAFE,3,0,,,,rsaEncryption,,Feb  1 02:05:33 2027 GMT,
+360.cn,SAFE,3,0,,,,rsaEncryption,,Feb 20 23:59:59 2027 GMT,
+360yield.com,SAFE,3,0,,,,rsaEncryption,,Mar  9 23:59:59 2027 GMT,
+3lift.com,SAFE,3,0,,,,rsaEncryption,,Apr 26 23:59:59 2027 GMT,
+a-mo.net,SAFE,3,0,,,,rsaEncryption,,Mar 25 23:59:59 2027 GMT,
+aajtak.in,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jun  3 23:59:59 2027 GMT,
+abc.es,SAFE,2,0,,,,rsaEncryption,,Jan  2 21:56:57 2027 GMT,
+abc.net.au,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr  9 23:59:59 2027 GMT,
+abovedomains.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 20 12:34:24 2027 GMT,
+abril.com.br,SAFE,3,0,,,,rsaEncryption,,Feb  5 23:59:59 2027 GMT,
+absher.sa,SAFE,3,0,,,,rsaEncryption,,Feb 13 23:59:59 2027 GMT,
+academia.edu,SAFE,3,0,,,,rsaEncryption,,Mar 29 23:59:59 2027 GMT,
+accuweather.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jan 10 23:59:59 2027 GMT,
+acesso.gov.br,SAFE,3,0,,,,rsaEncryption,,Feb  5 07:55:27 2027 GMT,
+acm.org,SAFE,3,0,,,,rsaEncryption,,Apr 28 23:59:59 2027 GMT,
+acs.org,SAFE,4,0,,,,rsaEncryption,,Jan 31 23:59:59 2027 GMT,
+actu.fr,SAFE,3,0,,,,rsaEncryption,,Feb 24 23:59:59 2027 GMT,
+ad-contents.jp,SAFE,4,0,,,,rsaEncryption,,Jun 19 23:59:59 2027 GMT,
+ad.nl,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jun 29 23:59:59 2027 GMT,
+adblockplus.org,SAFE,4,0,,,,rsaEncryption,,Jan 27 21:27:08 2027 GMT,
+adform.net,SAFE,3,0,,,,rsaEncryption,,Feb 25 23:59:59 2027 GMT,
+adjust.com,SAFE,3,0,,,,rsaEncryption,,Feb 12 08:33:15 2027 GMT,
+admanmedia.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jan 30 23:59:59 2027 GMT,
+admin.ch,SAFE,3,0,,,,rsaEncryption,,Apr 28 13:26:59 2027 GMT,
+administracionelectronica.gob.es,SAFE,2,0,,,,rsaEncryption,,Apr 18 23:59:59 2027 GMT,
+adobe.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,May 23 23:59:59 2027 GMT,
+adobe.io,SAFE,2,0,,,,rsaEncryption,,May 28 23:59:59 2027 GMT,
+adobe.net,SAFE,2,0,,,,rsaEncryption,,May 20 23:59:59 2027 GMT,
+adriver.ru,SAFE,2,0,,,,rsaEncryption,,Apr 23 14:43:04 2027 GMT,
+adroll.com,SAFE,2,0,,,,rsaEncryption,,Feb  2 19:13:05 2027 GMT,
+adrta.com,SAFE,2,0,,,,rsaEncryption,,Feb 10 23:59:59 2027 GMT,
+adsafeprotected.com,SAFE,3,0,,,,rsaEncryption,,Jun 29 07:49:05 2027 GMT,
+adsrvr.org,SAFE,3,0,,,,rsaEncryption,,May 12 23:59:59 2027 GMT,
+adtrafficquality.google,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:38:30 2027 GMT,
+afip.gob.ar,SAFE,4,0,,,,rsaEncryption,,Jan 29 23:59:59 2027 GMT,
+afraid.org,SAFE,4,0,,,,rsaEncryption,,Jun 18 23:59:59 2027 GMT,
+afternic.com,SAFE,3,0,,,,rsaEncryption,,Dec 20 00:36:31 2026 GMT,
+aftonbladet.se,SAFE,3,0,,,,rsaEncryption,,May 21 00:21:49 2027 GMT,
+agoda.com,SAFE,3,0,,,,rsaEncryption,,Mar  8 02:02:17 2027 GMT,
+agora.io,SAFE,4,0,,,,rsaEncryption,,Jun 16 07:46:35 2027 GMT,
+ahacdn.me,SAFE,4,0,,,,rsaEncryption,,Feb 28 23:59:59 2027 GMT,
+ailawandorder.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 21 08:53:17 2027 GMT,
+airbnb.com,SAFE,3,0,,,,rsaEncryption,,Jan 28 23:59:59 2027 GMT,
+aka.ms,SAFE,4,0,,,,rsaEncryption,,Jun 17 22:09:54 2027 GMT,
+akamai.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr 20 23:59:59 2027 GMT,
+akismet.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 26 23:15:07 2027 GMT,
+algolia.net,SAFE,4,0,,,,rsaEncryption,,Feb 21 23:59:59 2027 GMT,
+alibaba.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Mar 26 02:31:34 2027 GMT,
+alidns.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Mar 26 02:31:34 2027 GMT,
+aliexpress.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jun  3 08:51:24 2027 GMT,
+alipay.com,SAFE,3,0,,,,rsaEncryption,,Mar  4 23:59:59 2027 GMT,
+alipaydns.com,SAFE,3,0,,,,rsaEncryption,,Mar  4 23:59:59 2027 GMT,
+aliyun.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 26 15:46:35 2027 GMT,
+aliyuncs.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Apr  1 09:51:30 2027 GMT,
+aljazeera.com,SAFE,2,0,,,,rsaEncryption,,May 12 23:59:59 2027 GMT,
+allegro.pl,SAFE,2,0,,,,rsaEncryption,,Feb 26 23:59:59 2027 GMT,
+allnewyonoapps.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  5 13:37:31 2027 GMT,
+alphonso.tv,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 23 19:59:05 2027 GMT,
+amap.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Mar 23 23:01:11 2027 GMT,
+amazon.ca,SAFE,3,0,,,,rsaEncryption,,May 28 23:59:59 2027 GMT,
+amazon.co.jp,SAFE,3,0,,,,rsaEncryption,,Apr  5 23:59:59 2027 GMT,
+amazon.co.uk,SAFE,3,0,,,,rsaEncryption,,Apr  5 23:59:59 2027 GMT,
+amazon.co.za,SAFE,3,0,,,,rsaEncryption,,Jun 29 23:59:59 2027 GMT,
+amazon.com,SAFE,3,0,,,,rsaEncryption,,Apr  5 23:59:59 2027 GMT,
+amazon.com.au,SAFE,3,0,,,,rsaEncryption,,Apr  5 23:59:59 2027 GMT,
+amazon.com.br,SAFE,3,0,,,,rsaEncryption,,Mar 22 23:59:59 2027 GMT,
+amazon.com.mx,SAFE,3,0,,,,rsaEncryption,,Mar 21 23:59:59 2027 GMT,
+amazon.de,SAFE,3,0,,,,rsaEncryption,,Apr  5 23:59:59 2027 GMT,
+amazon.es,SAFE,3,0,,,,rsaEncryption,,Mar  8 23:59:59 2027 GMT,
+amazon.fr,SAFE,3,0,,,,rsaEncryption,,Feb 17 23:59:59 2027 GMT,
+amazon.in,SAFE,3,0,,,,rsaEncryption,,Feb 24 23:59:59 2027 GMT,
+amazon.it,SAFE,3,0,,,,rsaEncryption,,Feb 22 23:59:59 2027 GMT,
+amazonalexa.com,SAFE,3,0,,,,rsaEncryption,,Mar  5 23:59:59 2027 GMT,
+amazonaws.com,SAFE,3,0,,,,rsaEncryption,,May 25 07:12:33 2027 GMT,
+amazontrust.com,SAFE,3,0,,,,rsaEncryption,,Feb  6 23:59:59 2027 GMT,
+amazonvideo.com,SAFE,3,0,,,,rsaEncryption,,Feb 11 23:59:59 2027 GMT,
+amd.com,SAFE,2,0,,,,rsaEncryption,,May 12 23:59:59 2027 GMT,
+ameba.jp,SAFE,2,0,,,,rsaEncryption,,Feb 16 23:59:59 2027 GMT,
+ameblo.jp,SAFE,2,0,,,,rsaEncryption,,Feb 16 23:59:59 2027 GMT,
+amemv.com,SAFE,3,0,,,,rsaEncryption,,Jan 16 23:59:59 2027 GMT,
+amocrm.ru,SAFE,4,0,,,,rsaEncryption,,Jan 14 16:28:46 2027 GMT,
+amplitude.com,SAFE,3,0,,,,rsaEncryption,,May 17 23:59:59 2027 GMT,
+ampproject.org,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:45 2027 GMT,
+amzn.to,SAFE,3,0,,,,rsaEncryption,,Feb  4 06:49:56 2027 GMT,
+an1.com,SAFE,4,0,,,,rsaEncryption,,Feb  6 23:59:59 2027 GMT,
+android.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:08 2027 GMT,
+anses.gob.ar,SAFE,3,0,,,,rsaEncryption,,Feb 18 23:52:44 2027 GMT,
+anthropic.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  1 18:24:43 2027 GMT,
+aol.com,SAFE,3,0,,,,rsaEncryption,,May 11 23:59:59 2027 GMT,
+apa.org,SAFE,3,0,,,,rsaEncryption,,Mar 12 06:12:59 2027 GMT,
+apache.org,SAFE,3,0,,,,rsaEncryption,,Mar 10 19:48:00 2027 GMT,
+aparat.com,SAFE,3,0,,,,rsaEncryption,,Dec 29 12:59:50 2026 GMT,
+apkpure.com,SAFE,3,0,,,,rsaEncryption,,May 19 23:59:59 2027 GMT,
+apnews.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 14 15:20:50 2027 GMT,
+app-ads-services.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:45 2027 GMT,
+app-analytics-services-att.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:07 2027 GMT,
+app-analytics-services.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:07 2027 GMT,
+app-measurement.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:07 2027 GMT,
+app.link,SAFE,3,0,,,,rsaEncryption,,Feb 20 23:59:59 2027 GMT,
+appcenter.ms,SAFE,4,0,,,,rsaEncryption,,Mar 16 15:11:32 2027 GMT,
+appier.net,SAFE,3,0,,,,rsaEncryption,,Mar  5 12:02:14 2027 GMT,
+applovin.com,SAFE,3,0,,,,rsaEncryption,,Feb  8 19:44:37 2027 GMT,
+appsflyer.com,SAFE,3,0,,,,rsaEncryption,,Jun 28 21:52:37 2027 GMT,
+appsflyersdk.com,SAFE,3,0,,,,rsaEncryption,,Feb 22 23:59:59 2027 GMT,
+appspot.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:33:50 2027 GMT,
+arcgis.com,SAFE,3,0,,,,rsaEncryption,,Apr  5 23:59:59 2027 GMT,
+archive.org,SAFE,4,0,,,,rsaEncryption,,Feb  9 22:02:42 2027 GMT,
+argos.co.uk,SAFE,3,0,,,,rsaEncryption,,Apr 24 23:59:59 2027 GMT,
+arstechnica.com,SAFE,3,0,,,,rsaEncryption,,Jun 11 00:16:08 2027 GMT,
+arubanetworks.com,SAFE,2,0,,,,rsaEncryption,,Mar  7 23:59:59 2027 GMT,
+arxiv.org,SAFE,2,0,,,,rsaEncryption,,Jan  2 22:07:05 2027 GMT,
+as.com,SAFE,3,0,,,,rsaEncryption,,Jan 11 01:59:38 2027 GMT,
+astrumu.io,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  5 12:13:09 2027 GMT,
+asus.com,SAFE,2,0,,,,rsaEncryption,,Jan 18 23:59:59 2027 GMT,
+atlassian.com,SAFE,3,0,,,,rsaEncryption,,Jun 20 03:45:26 2027 GMT,
+atlassian.net,SAFE,3,0,,,,rsaEncryption,,Feb  6 23:59:59 2027 GMT,
+att.com,SAFE,3,0,,,,rsaEncryption,,Mar 23 23:59:59 2027 GMT,
+att.net,SAFE,3,0,,,,rsaEncryption,,Mar 23 23:59:59 2027 GMT,
+auth0.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 11 21:11:09 2027 GMT,
+autodesk.com,SAFE,3,0,,,,rsaEncryption,,Apr 30 23:59:59 2027 GMT,
+av19t.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar 15 11:25:33 2027 GMT,
+avast.com,SAFE,3,0,,,,rsaEncryption,,Feb  3 23:59:59 2027 GMT,
+avira.com,SAFE,3,0,,,,rsaEncryption,,Jan 21 04:20:02 2027 GMT,
+avito.ru,SAFE,2,0,,,,rsaEncryption,,Jan 24 10:59:13 2027 GMT,
+avito.st,SAFE,3,0,,,,rsaEncryption,,Dec 29 14:14:32 2026 GMT,
+azure.com,SAFE,3,0,,,,rsaEncryption,,Mar 17 09:37:16 2027 GMT,
+azure.net,SAFE,3,0,,,,rsaEncryption,,Mar 18 09:38:14 2027 GMT,
+azurecontainerapps.io,SAFE,3,0,,,,rsaEncryption,,Mar 13 09:12:44 2027 GMT,
+b-cdn.net,SAFE,3,0,,,,rsaEncryption,,Jun  4 02:30:28 2027 GMT,
+baidu.com,SAFE,3,0,,,,rsaEncryption,,Jan 24 02:32:55 2027 GMT,
+bakusai.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 15 07:55:37 2027 GMT,
+bandcamp.com,SAFE,3,0,,,,rsaEncryption,,Apr 27 21:10:22 2027 GMT,
+bankofamerica.com,SAFE,3,0,,,,id-ecPublicKey,secp384r1,Jun 24 23:59:59 2027 GMT,
+battle.net,SAFE,3,0,,,,rsaEncryption,,Mar  7 23:59:59 2027 GMT,
+bazos.sk,SAFE,3,0,,,,rsaEncryption,,Mar  2 02:34:06 2027 GMT,
+bbc.co.uk,SAFE,3,0,,,,rsaEncryption,,Jan 24 05:46:23 2027 GMT,
+bbc.com,SAFE,3,0,,,,rsaEncryption,,Jan 24 05:46:23 2027 GMT,
+beboo.ru,SAFE,4,0,,,,rsaEncryption,,Feb 19 13:17:16 2027 GMT,
+beget.ru,SAFE,3,0,,,,rsaEncryption,,Jan 12 23:26:44 2027 GMT,
+behance.net,SAFE,3,0,,,,rsaEncryption,,Feb  1 23:18:41 2027 GMT,
+bestbuy.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Feb 11 23:59:59 2027 GMT,
+beyondwickedmapping.org,SAFE,3,0,,,,rsaEncryption,,Jan 16 07:40:29 2027 GMT,
+bfmtv.com,SAFE,3,0,,,,rsaEncryption,,Jun  8 01:07:38 2027 GMT,
+biblegateway.com,SAFE,3,0,,,,rsaEncryption,,Feb  7 23:59:59 2027 GMT,
+bigcommerce.com,SAFE,3,0,,,,rsaEncryption,,Feb 26 23:59:59 2027 GMT,
+bikewale.com,SAFE,3,0,,,,rsaEncryption,,Jun  6 04:55:29 2027 GMT,
+bild.de,SAFE,3,0,,,,rsaEncryption,,Jan 24 23:59:59 2027 GMT,
+bilibili.com,SAFE,3,0,,,,rsaEncryption,,Jun 12 07:26:14 2027 GMT,
+bilibili.tv,SAFE,3,0,,,,rsaEncryption,,May  3 08:29:38 2027 GMT,
+binance.com,SAFE,3,0,,,,rsaEncryption,,Jan  9 23:59:59 2027 GMT,
+bing.com,SAFE,3,0,,,,rsaEncryption,,Mar 11 08:39:17 2027 GMT,
+bingoplus.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 10 10:25:58 2027 GMT,
+biomedcentral.com,SAFE,3,0,,,,rsaEncryption,,Jan 21 20:18:03 2027 GMT,
+bit.ly,SAFE,2,0,,,,rsaEncryption,,Feb  9 23:59:59 2027 GMT,
+bitdefender.com,SAFE,3,0,,,,rsaEncryption,,May  5 23:59:59 2027 GMT,
+bitdefender.net,SAFE,3,0,,,,rsaEncryption,,May  8 23:59:59 2027 GMT,
+bitrix24.ru,SAFE,3,0,,,,rsaEncryption,,Apr 15 20:44:18 2027 GMT,
+blackberry.com,SAFE,2,0,,,,rsaEncryption,,Mar  4 23:59:59 2027 GMT,
+blizzard.com,SAFE,3,0,,,,rsaEncryption,,Mar 24 23:59:59 2027 GMT,
+blog.google,SAFE,3,0,,,,rsaEncryption,,Feb 28 08:00:54 2027 GMT,
+blogger.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:33:56 2027 GMT,
+blogspot.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:35:38 2027 GMT,
+bloomberg.com,SAFE,2,0,,,,rsaEncryption,,Jan 29 23:59:59 2027 GMT,
+bmj.com,SAFE,3,0,,,,rsaEncryption,,May 11 23:59:59 2027 GMT,
+bmw-motorrad.com.cn,SAFE,2,0,,,,rsaEncryption,,Mar  6 22:31:52 2027 GMT,
+bol.com,SAFE,3,0,,,,rsaEncryption,,Jan 27 08:59:01 2027 GMT,
+booking.com,SAFE,2,0,,,,rsaEncryption,,Apr 22 23:59:59 2027 GMT,
+bookmyshow.com,SAFE,4,0,,,,rsaEncryption,,Jun  9 23:59:59 2027 GMT,
+box.com,SAFE,2,0,,,,rsaEncryption,,Apr  9 23:59:59 2027 GMT,
+bpexch.io,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 26 15:01:25 2027 GMT,
+branch.io,SAFE,3,0,,,,rsaEncryption,,Jun  8 00:54:04 2027 GMT,
+brave.com,SAFE,3,0,,,,rsaEncryption,,Mar  6 23:59:59 2027 GMT,
+braze.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  3 06:47:31 2027 GMT,
+braze.eu,SAFE,2,0,,,,rsaEncryption,,Mar 22 20:00:19 2027 GMT,
+britannica.com,SAFE,3,0,,,,rsaEncryption,,Jun 28 08:07:52 2027 GMT,
+browser-intake-datadoghq.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jun 25 23:59:59 2027 GMT,
+bsky.app,SAFE,3,0,,,,rsaEncryption,,Jul  1 00:30:41 2027 GMT,
+bt.dk,SAFE,3,0,,,,rsaEncryption,,Mar  1 23:59:59 2027 GMT,
+bugsnag.com,SAFE,2,0,,,,rsaEncryption,,Mar 27 23:59:59 2027 GMT,
+bund.de,SAFE,3,0,,,,rsaEncryption,,Jun 17 12:53:42 2027 GMT,
+businessinsider.com,SAFE,2,0,,,,rsaEncryption,,Mar 15 19:00:24 2027 GMT,
+businesswire.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Mar 17 23:59:59 2027 GMT,
+buzzfeed.com,SAFE,3,0,,,,rsaEncryption,,Mar 21 12:08:41 2027 GMT,
+ca.gov,SAFE,3,0,,,,rsaEncryption,,Mar 10 23:59:59 2027 GMT,
+caixa.gov.br,SAFE,4,0,,,,rsaEncryption,,May  8 23:59:59 2027 GMT,
+calculator.net,SAFE,4,0,,,,rsaEncryption,,Feb 20 22:13:02 2027 GMT,
+caliente.mx,SAFE,2,0,,,,rsaEncryption,,Jan 14 16:07:06 2027 GMT,
+cam.ac.uk,SAFE,3,0,,,,rsaEncryption,,Feb 22 07:37:15 2027 GMT,
+canada.ca,SAFE,4,0,,,,rsaEncryption,,Feb 14 23:59:59 2027 GMT,
+canva.com,SAFE,3,0,,,,rsaEncryption,,Jan 29 02:13:31 2027 GMT,
+capcut.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jun  3 23:59:59 2027 GMT,
+capitalone.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jun  6 23:59:59 2027 GMT,
+cardekho.com,SAFE,3,0,,,,rsaEncryption,,Apr 14 23:59:59 2027 GMT,
+cardgames.io,SAFE,3,0,,,,rsaEncryption,,Feb 15 23:59:59 2027 GMT,
+carsensor.net,SAFE,2,0,,,,rsaEncryption,,Mar 14 23:59:59 2027 GMT,
+casalemedia.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 17 15:18:07 2027 GMT,
+cbc.ca,SAFE,2,0,,,,rsaEncryption,,Jun  9 23:59:59 2027 GMT,
+cbsnews.com,SAFE,3,0,,,,rsaEncryption,,Apr 21 23:59:59 2027 GMT,
+cdc.gov,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Mar 19 23:59:59 2027 GMT,
+cdiscount.com,SAFE,3,0,,,,rsaEncryption,,Mar  3 23:59:59 2027 GMT,
+cdnvideo.ru,SAFE,3,0,,,,rsaEncryption,,Feb 17 10:11:42 2027 GMT,
+change.org,SAFE,3,0,,,,rsaEncryption,,Mar 26 23:59:59 2027 GMT,
+charter.net,SAFE,3,0,,,,rsaEncryption,,Jun  3 08:07:53 2027 GMT,
+chaturbate.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Mar 19 23:59:59 2027 GMT,
+checkpoint.com,SAFE,2,0,,,,rsaEncryption,,Jan  2 06:44:08 2027 GMT,
+choiceadvantage.com,SAFE,2,0,,,,rsaEncryption,,May  2 23:59:59 2027 GMT,
+churnzero.net,SAFE,3,0,,,,rsaEncryption,,Feb  8 23:59:59 2027 GMT,
+cisco.com,SAFE,3,0,,,,rsaEncryption,,May 20 16:55:54 2027 GMT,
+cityheaven.net,SAFE,3,0,,,,rsaEncryption,,Jun 12 23:59:59 2027 GMT,
+clarin.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 23 06:22:29 2027 GMT,
+clarity.ms,SAFE,3,0,,,,rsaEncryption,,Feb 26 14:09:20 2027 GMT,
+claude.ai,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  6 13:43:36 2027 GMT,
+claudeusercontent.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 22 16:04:31 2027 GMT,
+clerk.com,SAFE,3,0,,,,rsaEncryption,,Feb  9 08:45:34 2027 GMT,
+clever.com,SAFE,3,0,,,,rsaEncryption,,Mar 31 23:59:59 2027 GMT,
+clevertap-prod.com,SAFE,3,0,,,,rsaEncryption,,Mar  1 23:59:59 2027 GMT,
+cloud.com,SAFE,2,0,,,,rsaEncryption,,May 21 23:59:59 2027 GMT,
+cloud.microsoft,SAFE,3,0,,,,rsaEncryption,,Mar  5 08:42:47 2027 GMT,
+cloudflare-dns.com,SAFE,3,0,,,,id-ecPublicKey,secp384r1,Jul  2 18:19:12 2027 GMT,
+cloudflare.net,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 22 02:06:12 2027 GMT,
+cloudinary.com,SAFE,4,0,,,,rsaEncryption,,May 18 19:44:17 2027 GMT,
+cloudns.net,SAFE,2,0,,,,rsaEncryption,,Apr 23 23:59:59 2027 GMT,
+cmu.edu,SAFE,2,0,,,,rsaEncryption,,Jan 18 23:59:59 2027 GMT,
+cnbc.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  5 17:34:53 2027 GMT,
+cnn.com,SAFE,3,0,,,,id-ecPublicKey,secp384r1,Mar 21 10:00:42 2027 GMT,
+cnnbrasil.com.br,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  2 19:40:31 2027 GMT,
+colliderporn.com,SAFE,3,0,,,,rsaEncryption,,Feb 11 11:10:24 2027 GMT,
+comcast.com,SAFE,3,0,,,,rsaEncryption,,Mar 26 23:59:59 2027 GMT,
+comcast.net,SAFE,3,0,,,,rsaEncryption,,Jan  8 23:59:59 2027 GMT,
+consultant.ru,SAFE,3,0,,,,rsaEncryption,,Jan 24 09:51:02 2027 GMT,
+contextweb.com,SAFE,4,0,,,,rsaEncryption,,Apr 14 23:59:59 2027 GMT,
+cookiedatabase.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  6 06:59:08 2027 GMT,
+cookpad.com,SAFE,2,0,,,,rsaEncryption,,Dec 28 11:12:47 2026 GMT,
+cootlogix.com,SAFE,3,0,,,,rsaEncryption,,Feb 11 16:13:03 2027 GMT,
+cornell.edu,SAFE,2,0,,,,rsaEncryption,,Jun 27 20:08:48 2027 GMT,
+corriere.it,SAFE,3,0,,,,rsaEncryption,,Mar 11 12:19:11 2027 GMT,
+costco.com,SAFE,2,0,,,,rsaEncryption,,Jan 10 17:12:13 2027 GMT,
+coupang.com,SAFE,3,0,,,,rsaEncryption,,Jan 19 23:59:59 2027 GMT,
+coursera.org,SAFE,3,0,,,,rsaEncryption,,Mar  8 23:59:59 2027 GMT,
+cpanel.net,SAFE,3,0,,,,rsaEncryption,,Jan 26 23:59:59 2027 GMT,
+cpmstar.com,SAFE,3,0,,,,rsaEncryption,,Feb  1 09:46:22 2027 GMT,
+craigslist.org,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jan 31 23:59:59 2027 GMT,
+crashlytics.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:38:41 2027 GMT,
+creativecdn.com,SAFE,3,0,,,,rsaEncryption,,Apr 14 23:59:59 2027 GMT,
+cricbuzz.com,SAFE,3,0,,,,rsaEncryption,,Apr  1 23:59:59 2027 GMT,
+cricinfo.com,SAFE,3,0,,,,rsaEncryption,,Jun 24 00:04:28 2027 GMT,
+criteo.com,SAFE,3,0,,,,rsaEncryption,,Mar 13 12:36:14 2027 GMT,
+crpt.ru,SAFE,3,0,,,,rsaEncryption,,Feb  4 07:52:56 2027 GMT,
+cspserver.net,SAFE,4,0,,,,rsaEncryption,,Jan 16 23:59:59 2027 GMT,
+cursor.sh,SAFE,3,0,,,,rsaEncryption,,Jan 23 09:25:25 2027 GMT,
+dafont.com,SAFE,2,0,,,,rsaEncryption,,Jun  4 23:59:59 2027 GMT,
+dailymail.co.uk,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jun 24 23:59:59 2027 GMT,
+dailymail.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr  3 23:59:59 2027 GMT,
+dailymotion.com,SAFE,3,0,,,,rsaEncryption,,Feb 27 23:59:59 2027 GMT,
+darkero.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  7 08:04:13 2027 GMT,
+datadoghq.com,SAFE,2,0,,,,rsaEncryption,,Mar 25 23:59:59 2027 GMT,
+dcinside.com,SAFE,2,0,,,,rsaEncryption,,May 28 23:59:59 2027 GMT,
+ddnss.de,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar 14 21:39:37 2027 GMT,
+debian.org,SAFE,3,0,,,,rsaEncryption,,Mar  8 00:32:04 2027 GMT,
+deepseek.com,SAFE,3,0,,,,rsaEncryption,,May 14 23:59:59 2027 GMT,
+deezer.com,SAFE,2,0,,,,rsaEncryption,,Jan 30 23:59:59 2027 GMT,
+dell.com,SAFE,3,0,,,,rsaEncryption,,Feb 27 23:59:59 2027 GMT,
+deloitte.com,SAFE,3,0,,,,rsaEncryption,,Feb 12 23:59:59 2027 GMT,
+deviantart.com,SAFE,3,0,,,,rsaEncryption,,Jun 10 11:07:51 2027 GMT,
+digicert.com,SAFE,5,0,,,,rsaEncryption,,Jan 26 23:59:59 2027 GMT,
+digikala.com,SAFE,4,0,,,,rsaEncryption,,Mar 19 10:39:25 2027 GMT,
+digitallocker.gov.in,SAFE,4,0,,,,rsaEncryption,,Jan 29 23:59:59 2027 GMT,
+diretta.it,SAFE,3,0,,,,rsaEncryption,,Feb 18 02:21:33 2027 GMT,
+discogs.com,SAFE,3,0,,,,rsaEncryption,,Feb  1 23:59:59 2027 GMT,
+disneyplus.com,SAFE,3,0,,,,rsaEncryption,,Feb  6 03:17:02 2027 GMT,
+disqus.com,SAFE,4,0,,,,rsaEncryption,,Apr 21 11:01:52 2027 GMT,
+divar.ir,SAFE,4,0,,,,rsaEncryption,,May  2 05:40:30 2027 GMT,
+dlsite.com,SAFE,3,0,,,,rsaEncryption,,Mar 25 23:59:59 2027 GMT,
+dmm.co.jp,SAFE,3,0,,,,rsaEncryption,,Mar 24 10:36:32 2027 GMT,
+dns.google,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:06 2027 GMT,
+dnsmadeeasy.com,SAFE,5,0,,,,rsaEncryption,,Jan 30 23:59:59 2027 GMT,
+docker.com,SAFE,3,0,,,,rsaEncryption,,Feb 25 08:52:05 2027 GMT,
+docker.io,SAFE,3,0,,,,rsaEncryption,,Mar  4 23:59:59 2027 GMT,
+docomo.ne.jp,SAFE,3,0,,,,rsaEncryption,,Mar 30 23:59:59 2027 GMT,
+dogdrip.net,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 14 06:11:19 2027 GMT,
+donmai.us,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  7 07:12:03 2027 GMT,
+dord.gov.in,SAFE,3,0,,,,id-ecPublicKey,secp384r1,Feb  2 10:58:27 2027 GMT,
+dotomi.com,SAFE,4,0,,,,rsaEncryption,,Mar 18 19:41:31 2027 GMT,
+doubleclick.net,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:33:59 2027 GMT,
+doubleverify.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  2 09:58:35 2027 GMT,
+douyin.com,SAFE,3,0,,,,rsaEncryption,,Jan 16 23:59:59 2027 GMT,
+dreamhost.com,SAFE,3,0,,,,rsaEncryption,,Mar  4 23:59:59 2027 GMT,
+dribbble.com,SAFE,3,0,,,,rsaEncryption,,Apr 12 23:59:59 2027 GMT,
+drom.ru,SAFE,2,0,,,,rsaEncryption,,Feb  7 05:34:59 2027 GMT,
+dropbox.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,May 22 23:59:59 2027 GMT,
+dto.jp,SAFE,3,0,,,,rsaEncryption,,May 22 14:59:30 2027 GMT,
+duckdns.org,SAFE,3,0,,,,rsaEncryption,,Jun 17 23:59:59 2027 GMT,
+duckduckgo.com,SAFE,3,0,,,,rsaEncryption,,May 19 23:59:59 2027 GMT,
+duolingo.com,SAFE,3,0,,,,rsaEncryption,,May 11 23:59:59 2027 GMT,
+dw.com,SAFE,3,0,,,,rsaEncryption,,Mar 20 23:59:59 2027 GMT,
+dynamics.com,SAFE,3,0,,,,rsaEncryption,,Mar 13 09:12:44 2027 GMT,
+dynatrace.com,SAFE,3,0,,,,rsaEncryption,,Apr 29 23:59:59 2027 GMT,
+dyndns.org,SAFE,2,0,,,,rsaEncryption,,Mar 17 23:59:59 2027 GMT,
+dyz9.top,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 25 16:32:57 2027 GMT,
+dzen.ru,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Apr 29 10:56:16 2027 GMT,
+ea.com,SAFE,3,0,,,,rsaEncryption,,Jun  9 23:59:59 2027 GMT,
+easytrader.ir,SAFE,4,0,,,,rsaEncryption,,Mar 14 05:34:05 2027 GMT,
+ebay.co.uk,SAFE,4,0,,,,rsaEncryption,,Apr 22 23:59:59 2027 GMT,
+ebay.com,SAFE,4,0,,,,rsaEncryption,,Apr 22 23:59:59 2027 GMT,
+ebay.de,SAFE,4,0,,,,rsaEncryption,,Apr 22 23:59:59 2027 GMT,
+ebay.it,SAFE,4,0,,,,rsaEncryption,,Apr 22 23:59:59 2027 GMT,
+ecnavi.jp,SAFE,3,0,,,,rsaEncryption,,Mar 31 23:59:59 2027 GMT,
+eenadu.net,SAFE,3,0,,,,rsaEncryption,,Mar 17 05:42:22 2027 GMT,
+eepurl.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jun 23 23:59:59 2027 GMT,
+eeroup.com,SAFE,3,0,,,,rsaEncryption,,May 15 23:59:59 2027 GMT,
+eff.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  1 19:44:08 2027 GMT,
+ekstrabladet.dk,SAFE,2,0,,,,rsaEncryption,,Dec 28 06:33:00 2026 GMT,
+elastic.co,SAFE,3,0,,,,rsaEncryption,,Mar 17 16:36:59 2027 GMT,
+elconfidencial.com,SAFE,3,0,,,,rsaEncryption,,Mar  1 11:55:30 2027 GMT,
+eleconomista.es,SAFE,2,0,,,,rsaEncryption,,Jan 21 23:59:59 2027 GMT,
+elespanol.com,SAFE,3,0,,,,rsaEncryption,,Apr  2 23:59:59 2027 GMT,
+elmundo.es,SAFE,4,0,,,,rsaEncryption,,Apr 14 23:59:59 2027 GMT,
+elpais.com,SAFE,3,0,,,,rsaEncryption,,Feb 10 10:15:49 2027 GMT,
+elsevier.com,SAFE,3,0,,,,rsaEncryption,,Jun 30 01:57:41 2027 GMT,
+eltiempo.es,SAFE,3,0,,,,rsaEncryption,,Apr 23 23:59:59 2027 GMT,
+emag.ro,SAFE,4,0,,,,rsaEncryption,,Feb  7 23:59:59 2027 GMT,
+emaktab.uz,SAFE,3,0,,,,rsaEncryption,,Jan 27 23:59:59 2027 GMT,
+enable-javascript.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 24 09:25:36 2027 GMT,
+epa.gov,SAFE,2,0,,,,rsaEncryption,,Apr 24 23:59:59 2027 GMT,
+epicgames.com,SAFE,3,0,,,,rsaEncryption,,Mar 29 23:59:59 2027 GMT,
+epicgames.dev,SAFE,3,0,,,,rsaEncryption,,May 10 23:59:59 2027 GMT,
+eporner.com,SAFE,3,0,,,,rsaEncryption,,May  7 13:00:14 2027 GMT,
+erome.com,SAFE,5,0,,,,id-ecPublicKey,prime256v1,Feb 17 04:21:18 2027 GMT,
+escort.club,SAFE,3,0,,,,rsaEncryption,,Jan 26 09:39:13 2027 GMT,
+eset.com,SAFE,3,0,,,,rsaEncryption,,Jan 21 20:08:56 2027 GMT,
+espn.com,SAFE,3,0,,,,rsaEncryption,,May 27 20:28:50 2027 GMT,
+etsy.com,SAFE,3,0,,,,rsaEncryption,,May  8 14:14:06 2027 GMT,
+eu.com,SAFE,3,0,,,,rsaEncryption,,Feb 19 08:04:49 2027 GMT,
+euronews.com,SAFE,3,0,,,,rsaEncryption,,May  9 23:59:59 2027 GMT,
+europa.eu,SAFE,2,0,,,,rsaEncryption,,Feb 26 08:28:09 2027 GMT,
+eventbrite.com,SAFE,3,0,,,,rsaEncryption,,May 30 02:04:56 2027 GMT,
+examinationservices.nic.in,SAFE,3,0,,,,rsaEncryption,,Feb 16 08:28:52 2027 GMT,
+excite.co.jp,SAFE,3,0,,,,rsaEncryption,,Feb 20 23:59:59 2027 GMT,
+exelator.com,SAFE,3,0,,,,rsaEncryption,,Jan 17 04:56:28 2027 GMT,
+eye4.cn,SAFE,3,0,,,,rsaEncryption,,Mar  3 23:59:59 2027 GMT,
+ezvizlife.com,SAFE,3,0,,,,rsaEncryption,,Jun  3 06:31:08 2027 GMT,
+f5.com,SAFE,4,0,,,,rsaEncryption,,May 28 23:59:59 2027 GMT,
+facebook.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Dec 25 23:59:59 2026 GMT,
+fao.org,SAFE,3,0,,,,rsaEncryption,,Jun  9 23:59:59 2027 GMT,
+fast.com,SAFE,2,0,,,,rsaEncryption,,Apr 16 23:59:59 2027 GMT,
+fastly.net,SAFE,2,0,,,,rsaEncryption,,Jan  4 01:43:47 2027 GMT,
+fawanews.sc,SAFE,7,0,,,,id-ecPublicKey,prime256v1,Mar  1 03:57:18 2027 GMT,
+fb.com,SAFE,2,0,,,,rsaEncryption,,Dec 25 23:59:59 2026 GMT,
+fb.me,SAFE,2,0,,,,rsaEncryption,,Dec 25 23:59:59 2026 GMT,
+fbcdn.net,SAFE,2,0,,,,rsaEncryption,,Dec 25 23:59:59 2026 GMT,
+fbsbx.com,SAFE,2,0,,,,rsaEncryption,,Dec 25 23:59:59 2026 GMT,
+fc2.com,SAFE,2,0,,,,rsaEncryption,,Jun 10 23:59:59 2027 GMT,
+fda.gov,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jun  5 16:27:15 2027 GMT,
+fdown.net,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 29 13:03:22 2027 GMT,
+featureassets.org,SAFE,3,0,,,,rsaEncryption,,Mar  9 02:22:50 2027 GMT,
+fedex.com,SAFE,4,0,,,,rsaEncryption,,Jan 31 23:59:59 2027 GMT,
+fedoraproject.org,SAFE,2,0,,,,rsaEncryption,,Apr 15 23:59:59 2027 GMT,
+ficbook.net,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 25 13:00:22 2027 GMT,
+figma.com,SAFE,3,0,,,,id-ecPublicKey,secp384r1,Jun 20 18:51:01 2027 GMT,
+filmweb.pl,SAFE,3,0,,,,rsaEncryption,,Feb 14 00:02:32 2027 GMT,
+finn.no,SAFE,2,0,,,,rsaEncryption,,Jan  7 17:12:16 2027 GMT,
+firefox-portal-detection.com,SAFE,3,0,,,,rsaEncryption,,Feb  5 20:08:33 2027 GMT,
+firefox.com,SAFE,3,0,,,,rsaEncryption,,Feb  5 12:23:03 2027 GMT,
+flashscore.com,SAFE,3,0,,,,rsaEncryption,,Feb 13 02:39:44 2027 GMT,
+flashscore.com.ng,SAFE,3,0,,,,rsaEncryption,,Feb 11 02:26:07 2027 GMT,
+flashscore.fr,SAFE,3,0,,,,rsaEncryption,,Jan 24 02:46:41 2027 GMT,
+flashscore.mobi,SAFE,3,0,,,,rsaEncryption,,Mar 15 02:40:16 2027 GMT,
+flashtalking.com,SAFE,1,0,,,,rsaEncryption,,Mar 17 23:59:59 2027 GMT,
+flickr.com,SAFE,3,0,,,,rsaEncryption,,May 21 15:13:12 2027 GMT,
+flipkart.com,SAFE,4,0,,,,rsaEncryption,,Jan 13 04:16:54 2027 GMT,
+flurry.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jan 20 23:59:59 2027 GMT,
+fmkorea.com,SAFE,3,0,,,,rsaEncryption,,Mar 15 01:14:44 2027 GMT,
+focus.de,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr  8 23:59:59 2027 GMT,
+football.com,SAFE,3,0,,,,rsaEncryption,,Jun 14 08:50:38 2027 GMT,
+forbes.com,SAFE,3,0,,,,rsaEncryption,,May 15 18:06:34 2027 GMT,
+force.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr  9 23:59:59 2027 GMT,
+forms.gle,SAFE,4,0,,,,rsaEncryption,,Mar 13 00:29:07 2027 GMT,
+fortune.com,SAFE,3,0,,,,rsaEncryption,,Mar  5 23:59:59 2027 GMT,
+fox.com,SAFE,3,0,,,,rsaEncryption,,Mar  6 04:51:50 2027 GMT,
+foxnews.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Feb 24 23:59:59 2027 GMT,
+fpo.xxx,SAFE,3,0,,,,rsaEncryption,,Feb  7 16:49:18 2027 GMT,
+free.fr,SAFE,3,0,,,,rsaEncryption,,Feb 28 23:59:59 2027 GMT,
+freepik.com,SAFE,3,0,,,,rsaEncryption,,Mar  4 05:09:24 2027 GMT,
+freepornvideo.sex,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 19 03:04:12 2027 GMT,
+freilassing.ru,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 26 15:47:16 2027 GMT,
+frontiersin.org,SAFE,3,0,,,,rsaEncryption,,May 14 11:34:14 2027 GMT,
+ft.com,SAFE,3,0,,,,rsaEncryption,,May 13 23:59:59 2027 GMT,
+ftc.gov,SAFE,2,0,,,,rsaEncryption,,Feb  8 23:59:59 2027 GMT,
+funpay.com,SAFE,3,0,,,,rsaEncryption,,Apr  7 23:59:59 2027 GMT,
+furaffinity.net,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  2 19:15:28 2027 GMT,
+fwmrm.net,SAFE,3,0,,,,rsaEncryption,,May 28 21:20:13 2027 GMT,
+g.co,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:08 2027 GMT,
+g.page,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:45 2027 GMT,
+gamepass.com,SAFE,3,0,,,,rsaEncryption,,Jan 19 08:47:14 2027 GMT,
+gamewith.jp,SAFE,3,0,,,,rsaEncryption,,Apr 14 23:59:59 2027 GMT,
+gandi.net,SAFE,3,0,,,,rsaEncryption,,Jun  7 23:59:59 2027 GMT,
+garmin.com,SAFE,3,0,,,,rsaEncryption,,May 20 17:14:18 2027 GMT,
+gartner.com,SAFE,3,0,,,,rsaEncryption,,Jun 21 23:59:59 2027 GMT,
+gazzetta.it,SAFE,3,0,,,,rsaEncryption,,Jan 12 12:17:53 2027 GMT,
+gdz.ru,SAFE,3,0,,,,rsaEncryption,,Feb  3 09:43:47 2027 GMT,
+geocities.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jan 27 23:59:59 2027 GMT,
+giphy.com,SAFE,3,0,,,,rsaEncryption,,Apr 13 21:05:20 2027 GMT,
+gismeteo.ru,SAFE,3,0,,,,rsaEncryption,,May 31 07:22:09 2027 GMT,
+github.io,SAFE,3,0,,,,rsaEncryption,,Feb 26 23:45:44 2027 GMT,
+gitlab.com,SAFE,3,0,,,,rsaEncryption,,May 12 23:59:59 2027 GMT,
+globalsign.com,SAFE,3,0,,,,rsaEncryption,,Mar 21 10:11:25 2027 GMT,
+globo.com,SAFE,3,0,,,,rsaEncryption,,Jan 31 05:08:35 2027 GMT,
+gmail.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:36:00 2027 GMT,
+gnu.org,SAFE,3,0,,,,rsaEncryption,,Feb  5 11:50:53 2027 GMT,
+go.com,SAFE,4,0,,,,rsaEncryption,,Mar 12 23:59:59 2027 GMT,
+gofundme.com,SAFE,3,0,,,,rsaEncryption,,Feb  8 23:59:59 2027 GMT,
+goo.gl,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:08 2027 GMT,
+goodreads.com,SAFE,3,0,,,,rsaEncryption,,Jun 18 23:59:59 2027 GMT,
+google-analytics.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:07 2027 GMT,
+google.ca,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:19 2027 GMT,
+google.cn,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:22 2027 GMT,
+google.co.in,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:24 2027 GMT,
+google.co.jp,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:25 2027 GMT,
+google.co.uk,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:28 2027 GMT,
+google.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:08 2027 GMT,
+google.com.br,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:33 2027 GMT,
+google.com.hk,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:39 2027 GMT,
+google.de,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:54 2027 GMT,
+google.es,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:56 2027 GMT,
+google.fr,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:57 2027 GMT,
+google.ru,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:46 2027 GMT,
+googleadservices.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:35:43 2027 GMT,
+googleapis.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:35:47 2027 GMT,
+googleblog.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:45 2027 GMT,
+googledomains.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:35:34 2027 GMT,
+googlesyndication.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:07 2027 GMT,
+googletagmanager.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:07 2027 GMT,
+googleusercontent.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:35:58 2027 GMT,
+googlevideo.com,SAFE,3,0,,,,rsaEncryption,,Feb 22 08:37:03 2027 GMT,
+gosuslugi.ru,SAFE,3,0,,,,rsaEncryption,,Jun 27 17:28:14 2027 GMT,
+gotinder.com,SAFE,3,0,,,,rsaEncryption,,Feb 20 23:59:59 2027 GMT,
+grammarly.com,SAFE,3,0,,,,rsaEncryption,,Jun  9 01:28:18 2027 GMT,
+granbluefantasy.jp,SAFE,3,0,,,,rsaEncryption,,Mar 30 23:59:59 2027 GMT,
+gravatar.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 10 17:11:49 2027 GMT,
+groww.in,SAFE,4,0,,,,rsaEncryption,,Mar 23 10:18:04 2027 GMT,
+gsmarena.com,SAFE,4,0,,,,rsaEncryption,,Jan  6 11:35:17 2027 GMT,
+gst.gov.in,SAFE,3,0,,,,rsaEncryption,,Jun 18 06:46:13 2027 GMT,
+gstatic.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:36:03 2027 GMT,
+gumgum.com,SAFE,3,0,,,,rsaEncryption,,Apr 28 23:59:59 2027 GMT,
+gvt1-cn.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:37:22 2027 GMT,
+happy-porn.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 11 10:58:47 2027 GMT,
+harvard.edu,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  9 03:44:24 2027 GMT,
+hbr.org,SAFE,3,0,,,,rsaEncryption,,Mar 31 23:59:59 2027 GMT,
+hdtube.porn,SAFE,3,0,,,,rsaEncryption,,Feb  2 23:23:51 2027 GMT,
+he.net,SAFE,3,0,,,,rsaEncryption,,Feb 27 23:40:11 2027 GMT,
+healthline.com,SAFE,3,0,,,,rsaEncryption,,Mar  5 23:59:59 2027 GMT,
+hetzner.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jan 29 23:59:59 2027 GMT,
+heytapmobi.com,SAFE,3,0,,,,rsaEncryption,,Feb 27 23:59:59 2027 GMT,
+hihonorcloud.com,SAFE,3,0,,,,rsaEncryption,,Feb 10 07:02:04 2027 GMT,
+hilton.com,SAFE,2,0,,,,rsaEncryption,,Mar 27 23:59:59 2027 GMT,
+hitomi.la,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  6 13:37:42 2027 GMT,
+hln.be,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Feb 17 23:59:59 2027 GMT,
+hltv.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  2 10:15:34 2027 GMT,
+hm.com,SAFE,3,0,,,,rsaEncryption,,Mar  2 12:11:34 2027 GMT,
+home.pl,SAFE,3,0,,,,rsaEncryption,,Apr  1 06:39:14 2027 GMT,
+homedepot.com,SAFE,3,0,,,,rsaEncryption,,Apr 22 23:59:59 2027 GMT,
+hostgator.com.br,SAFE,3,0,,,,rsaEncryption,,Apr 24 23:59:59 2027 GMT,
+hotjar.com,SAFE,3,0,,,,rsaEncryption,,Jun  9 15:57:53 2027 GMT,
+hotpepper.jp,SAFE,2,0,,,,rsaEncryption,,May  6 23:59:59 2027 GMT,
+hotxv.com,SAFE,4,0,,,,rsaEncryption,,Apr 20 23:59:59 2027 GMT,
+hp.com,SAFE,3,0,,,,rsaEncryption,,Apr 17 23:59:59 2027 GMT,
+huawei.com,SAFE,3,0,,,,rsaEncryption,,May 30 06:50:57 2027 GMT,
+huffingtonpost.com,SAFE,3,0,,,,rsaEncryption,,Apr  9 23:59:59 2027 GMT,
+huffpost.com,SAFE,3,0,,,,rsaEncryption,,Apr 28 16:00:44 2027 GMT,
+huggingface.co,SAFE,3,0,,,,rsaEncryption,,Feb 27 23:59:59 2027 GMT,
+hulu.com,SAFE,4,0,,,,rsaEncryption,,Jun  3 23:59:59 2027 GMT,
+iana.org,SAFE,4,0,,,,rsaEncryption,,Jun 30 23:59:59 2027 GMT,
+ibm.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr 25 23:59:59 2027 GMT,
+icloud-content.com,SAFE,3,0,,,,rsaEncryption,,Jan 16 04:01:05 2027 GMT,
+ico.org.uk,SAFE,3,0,,,,rsaEncryption,,Mar 22 23:59:59 2027 GMT,
+id.me,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Feb 26 23:59:59 2027 GMT,
+id5-sync.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 21 10:27:40 2027 GMT,
+idealista.com,SAFE,3,0,,,,rsaEncryption,,Apr  8 23:59:59 2027 GMT,
+ieee.org,SAFE,3,0,,,,rsaEncryption,,May  6 15:31:24 2027 GMT,
+ilfattoquotidiano.it,SAFE,3,0,,,,rsaEncryption,,Apr  1 23:59:59 2027 GMT,
+illuminateed.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Mar  3 07:03:07 2027 GMT,
+ilmessaggero.it,SAFE,3,0,,,,rsaEncryption,,Jun 25 23:59:59 2027 GMT,
+ilmeteo.it,SAFE,4,0,,,,rsaEncryption,,Mar 18 23:59:59 2027 GMT,
+ilovepdf.com,SAFE,3,0,,,,rsaEncryption,,Mar 27 23:59:59 2027 GMT,
+iltalehti.fi,SAFE,3,0,,,,rsaEncryption,,Jun 17 19:20:36 2027 GMT,
+imdb.com,SAFE,3,0,,,,rsaEncryption,,Feb 18 23:59:59 2027 GMT,
+imgsmail.ru,SAFE,3,0,,,,rsaEncryption,,Mar 11 08:47:39 2027 GMT,
+imgsrc.ru,SAFE,3,0,,,,rsaEncryption,,Jan 17 13:09:52 2027 GMT,
+imgur.com,SAFE,3,0,,,,rsaEncryption,,Feb 15 23:59:59 2027 GMT,
+immobiliare.it,SAFE,2,0,,,,rsaEncryption,,Apr 23 23:59:59 2027 GMT,
+ind.xxx,SAFE,3,0,,,,rsaEncryption,,Mar 13 13:11:53 2027 GMT,
+independent.co.uk,SAFE,2,0,,,,rsaEncryption,,Mar 22 20:00:18 2027 GMT,
+indiamart.com,SAFE,4,0,,,,rsaEncryption,,Mar 18 23:59:59 2027 GMT,
+indianrail.gov.in,SAFE,3,0,,,,rsaEncryption,,Jun 18 06:41:01 2027 GMT,
+indiatimes.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,May 27 23:59:59 2027 GMT,
+infobae.com,SAFE,3,0,,,,rsaEncryption,,Mar  7 02:08:35 2027 GMT,
+infocyte.com,SAFE,3,0,,,,rsaEncryption,,Mar  2 23:59:59 2027 GMT,
+inleed.net,SAFE,3,0,,,,rsaEncryption,,Feb  2 17:33:38 2027 GMT,
+inmobi.com,SAFE,4,0,,,,rsaEncryption,,Feb 24 23:59:59 2027 GMT,
+inps.it,SAFE,3,0,,,,rsaEncryption,,Jan 15 23:59:59 2027 GMT,
+instagram.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Dec 25 23:59:59 2026 GMT,
+instructure.com,SAFE,2,0,,,,rsaEncryption,,Dec 31 19:52:15 2026 GMT,
+intel.com,SAFE,3,0,,,,rsaEncryption,,Mar 17 23:59:59 2027 GMT,
+intercom.com,SAFE,3,0,,,,rsaEncryption,,Apr 28 23:59:59 2027 GMT,
+intercom.io,SAFE,3,0,,,,rsaEncryption,,Apr 28 23:59:59 2027 GMT,
+intuit.com,SAFE,2,0,,,,rsaEncryption,,May  9 23:59:59 2027 GMT,
+inven.co.kr,SAFE,4,0,,,,rsaEncryption,,Jan 10 23:59:59 2027 GMT,
+investopedia.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 10 16:20:16 2027 GMT,
+ioam.de,SAFE,3,0,,,,rsaEncryption,,Feb  2 22:35:50 2027 GMT,
+ip-api.com,SAFE,4,0,,,,rsaEncryption,,Mar  9 23:59:59 2027 GMT,
+ipinfo.io,SAFE,3,0,,,,rsaEncryption,,Mar 14 11:47:56 2027 GMT,
+irs.gov,SAFE,4,0,,,,rsaEncryption,,Jun  5 23:59:59 2027 GMT,
+iscorp.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 28 21:59:17 2027 GMT,
+iso.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 28 06:44:35 2027 GMT,
+issuu.com,SAFE,3,0,,,,rsaEncryption,,Mar 18 12:22:07 2027 GMT,
+it.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar 17 10:43:50 2027 GMT,
+ivi.ru,SAFE,2,0,,,,rsaEncryption,,Mar  6 11:49:26 2027 GMT,
+jagran.com,SAFE,3,0,,,,rsaEncryption,,Jan 14 17:11:57 2027 GMT,
+jalan.net,SAFE,2,0,,,,rsaEncryption,,Jun 24 23:59:59 2027 GMT,
+jamb.gov.ng,SAFE,2,0,,,,rsaEncryption,,Mar 12 23:59:59 2027 GMT,
+javsub.blog,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 17 20:21:12 2027 GMT,
+jd.com,SAFE,3,0,,,,rsaEncryption,,Jun 10 08:16:16 2027 GMT,
+jetbrains.com,SAFE,3,0,,,,rsaEncryption,,Jun 15 15:30:29 2027 GMT,
+jotform.com,SAFE,4,0,,,,rsaEncryption,,Feb 20 23:59:59 2027 GMT,
+joyclub.de,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 23 06:57:48 2027 GMT,
+jra.jp,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Mar 20 23:59:59 2027 GMT,
+jstor.org,SAFE,2,0,,,,rsaEncryption,,Feb  1 19:47:36 2027 GMT,
+jusbrasil.com.br,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 16 08:35:50 2027 GMT,
+justdial.com,SAFE,2,0,,,,rsaEncryption,,Feb 10 23:59:59 2027 GMT,
+jw.org,SAFE,3,0,,,,rsaEncryption,,Apr 26 23:59:59 2027 GMT,
+kahoot.it,SAFE,3,0,,,,rsaEncryption,,Feb 23 23:59:59 2027 GMT,
+kakao.com,SAFE,3,0,,,,rsaEncryption,,Mar 18 23:59:59 2027 GMT,
+kakuyomu.jp,SAFE,3,0,,,,rsaEncryption,,May 23 03:25:45 2027 GMT,
+kargo.com,SAFE,3,0,,,,rsaEncryption,,Mar  5 00:25:46 2027 GMT,
+kaspersky.com,SAFE,2,0,,,,rsaEncryption,,Feb 19 23:59:59 2027 GMT,
+kaspi.kz,SAFE,2,0,,,,rsaEncryption,,May 20 23:59:59 2027 GMT,
+keirin.jp,SAFE,3,0,,,,rsaEncryption,,Feb 28 23:59:59 2027 GMT,
+kemenag.go.id,SAFE,3,0,,,,rsaEncryption,,Feb  4 23:59:59 2027 GMT,
+kemensos.go.id,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 28 08:40:21 2027 GMT,
+kernel.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 28 14:55:23 2027 GMT,
+kicker.de,SAFE,3,0,,,,rsaEncryption,,Mar 31 23:59:59 2027 GMT,
+kingbokep.tv,SAFE,4,0,,,,rsaEncryption,,Feb 17 00:22:06 2027 GMT,
+klaviyo.com,SAFE,3,0,,,,rsaEncryption,,Feb 15 23:59:59 2027 GMT,
+kleinanzeigen.de,SAFE,2,0,,,,id-ecPublicKey,prime256v1,May 20 23:59:59 2027 GMT,
+kochava.com,SAFE,3,0,,,,rsaEncryption,,Mar  2 08:14:18 2027 GMT,
+kohls.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jun  4 23:59:59 2027 GMT,
+kontur.ru,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Mar  9 12:08:52 2027 GMT,
+kooora.com,SAFE,3,0,,,,rsaEncryption,,Apr 15 23:59:59 2027 GMT,
+kueezrtb.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 16 12:31:16 2027 GMT,
+kwai.com,SAFE,3,0,,,,rsaEncryption,,Mar 12 09:27:09 2027 GMT,
+ladepeche.fr,SAFE,3,0,,,,rsaEncryption,,Jan 26 10:38:27 2027 GMT,
+lanacion.com.ar,SAFE,3,0,,,,rsaEncryption,,Feb 24 23:59:59 2027 GMT,
+larazon.es,SAFE,2,0,,,,rsaEncryption,,Feb 26 23:59:59 2027 GMT,
+latimes.com,SAFE,3,0,,,,rsaEncryption,,Apr 14 23:59:59 2027 GMT,
+launchdarkly.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar 14 16:14:05 2027 GMT,
+launchpad.net,SAFE,3,0,,,,rsaEncryption,,Feb 21 01:43:43 2027 GMT,
+leakgallery.com,SAFE,3,0,,,,rsaEncryption,,Jan 10 19:20:38 2027 GMT,
+leboncoin.fr,SAFE,3,0,,,,rsaEncryption,,May 30 18:13:44 2027 GMT,
+lego.com,SAFE,3,0,,,,rsaEncryption,,Feb 26 23:59:59 2027 GMT,
+lemonde.fr,SAFE,3,0,,,,rsaEncryption,,Mar 15 05:57:58 2027 GMT,
+lencr.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  7 18:53:15 2027 GMT,
+lenovo.com,SAFE,2,0,,,,rsaEncryption,,Jun 23 23:59:59 2027 GMT,
+lequipe.fr,SAFE,3,0,,,,rsaEncryption,,Feb  3 23:59:59 2027 GMT,
+leroymerlin.es,SAFE,3,0,,,,rsaEncryption,,Mar 19 17:46:32 2027 GMT,
+leroymerlin.fr,SAFE,2,0,,,,rsaEncryption,,Mar 20 10:03:34 2027 GMT,
+letras.mus.br,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  4 22:06:10 2027 GMT,
+letsencrypt.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  7 18:53:15 2027 GMT,
+lg.com,SAFE,3,0,,,,rsaEncryption,,May 21 23:59:59 2027 GMT,
+lge.com,SAFE,3,0,,,,rsaEncryption,,Jun 29 00:22:35 2027 GMT,
+librus.pl,SAFE,2,0,,,,rsaEncryption,,Jan 29 23:59:59 2027 GMT,
+life360.com,SAFE,3,0,,,,rsaEncryption,,Jun  3 05:44:52 2027 GMT,
+lijit.com,SAFE,3,0,,,,rsaEncryption,,May 12 23:59:59 2027 GMT,
+line.me,SAFE,3,0,,,,rsaEncryption,,Mar  1 01:06:31 2027 GMT,
+linkedin.com,SAFE,3,0,,,,rsaEncryption,,Apr 22 23:59:59 2027 GMT,
+linktr.ee,SAFE,3,0,,,,rsaEncryption,,Jan 26 00:43:27 2027 GMT,
+linode.com,SAFE,3,0,,,,rsaEncryption,,Jan 25 17:22:29 2027 GMT,
+listcrawler.eu,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 25 16:16:27 2027 GMT,
+live-video.net,SAFE,3,0,,,,rsaEncryption,,Feb 28 20:42:42 2027 GMT,
+live.com,SAFE,3,0,,,,rsaEncryption,,Feb 26 21:43:42 2027 GMT,
+livehindustan.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,May 14 23:59:59 2027 GMT,
+livescore.com,SAFE,3,0,,,,rsaEncryption,,Feb 10 11:40:32 2027 GMT,
+livescore.cz,SAFE,3,0,,,,rsaEncryption,,Feb 17 02:43:54 2027 GMT,
+lnkd.in,SAFE,3,0,,,,rsaEncryption,,May 30 23:59:59 2027 GMT,
+login.gov,SAFE,3,0,,,,rsaEncryption,,Feb  1 10:21:13 2027 GMT,
+lookmovie2.to,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  9 06:57:39 2027 GMT,
+loteriadehoy.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 22 07:07:16 2027 GMT,
+luticlip.com,SAFE,3,0,,,,rsaEncryption,,Jan 27 19:42:56 2027 GMT,
+luugy.com,SAFE,3,0,,,,rsaEncryption,,Jan 27 05:06:11 2027 GMT,
+luxuretv.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 31 13:32:06 2027 GMT,
+lwsdns.com,SAFE,3,0,,,,rsaEncryption,,Mar 14 03:30:39 2027 GMT,
+madrasati.sa,SAFE,1,0,,,,rsaEncryption,,Apr  4 23:59:59 2027 GMT,
+magnific.com,SAFE,3,0,,,,rsaEncryption,,Feb  8 10:02:04 2027 GMT,
+mail.ru,SAFE,3,0,,,,rsaEncryption,,Mar 10 09:24:34 2027 GMT,
+mailchi.mp,SAFE,3,0,,,,rsaEncryption,,Jan 27 13:34:05 2027 GMT,
+mailchimp.com,SAFE,2,0,,,,rsaEncryption,,Jan 16 23:59:59 2027 GMT,
+makemytrip.com,SAFE,3,0,,,,rsaEncryption,,May  7 23:59:59 2027 GMT,
+mangabuff.ru,SAFE,3,0,,,,rsaEncryption,,Jan 27 15:04:51 2027 GMT,
+manutouch.com.cn,SAFE,3,0,,,,rsaEncryption,,Apr 11 06:26:10 2027 GMT,
+mapbox.com,SAFE,3,0,,,,rsaEncryption,,Jun 12 22:11:37 2027 GMT,
+marca.com,SAFE,4,0,,,,rsaEncryption,,Apr 14 23:59:59 2027 GMT,
+marketwatch.com,SAFE,3,0,,,,rsaEncryption,,Feb 22 23:59:59 2027 GMT,
+markmonitor.com,SAFE,2,0,,,,rsaEncryption,,Jun  9 23:59:59 2027 GMT,
+marktplaats.nl,SAFE,3,0,,,,rsaEncryption,,Feb 15 23:59:59 2027 GMT,
+marriott.com,SAFE,3,0,,,,rsaEncryption,,Feb  5 23:59:59 2027 GMT,
+max.com,SAFE,3,0,,,,rsaEncryption,,Apr 28 23:59:59 2027 GMT,
+max.ru,SAFE,3,0,,,,rsaEncryption,,Feb  7 11:10:56 2027 GMT,
+maynoe.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 17 01:09:15 2027 GMT,
+mayoclinic.org,SAFE,4,0,,,,rsaEncryption,,Jun 25 23:59:59 2027 GMT,
+mbga.jp,SAFE,3,0,,,,rsaEncryption,,Jun 22 00:01:16 2027 GMT,
+mcafee.com,SAFE,4,0,,,,rsaEncryption,,Apr 23 23:59:59 2027 GMT,
+mckinsey.com,SAFE,3,0,,,,rsaEncryption,,Apr 29 23:59:59 2027 GMT,
+mdpi.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,May  3 23:59:59 2027 GMT,
+me.com,SAFE,3,0,,,,rsaEncryption,,Feb  3 05:01:03 2027 GMT,
+meb.gov.tr,SAFE,4,0,,,,rsaEncryption,,May  1 12:19:01 2027 GMT,
+mechacomic.jp,SAFE,3,0,,,,rsaEncryption,,May 15 23:59:59 2027 GMT,
+medallia.com,SAFE,3,0,,,,rsaEncryption,,May  2 23:59:59 2027 GMT,
+media.net,SAFE,2,0,,,,rsaEncryption,,Feb 28 23:59:59 2027 GMT,
+mediaexpert.pl,SAFE,4,0,,,,rsaEncryption,,Feb  6 10:38:21 2027 GMT,
+mediafire.com,SAFE,4,0,,,,rsaEncryption,,Feb 10 23:59:59 2027 GMT,
+mediatek.com,SAFE,3,0,,,,rsaEncryption,,Mar 30 02:19:11 2027 GMT,
+meesho.com,SAFE,3,0,,,,rsaEncryption,,Mar  6 13:23:06 2027 GMT,
+meethue.com,SAFE,3,0,,,,rsaEncryption,,Feb  8 08:48:21 2027 GMT,
+mega.co.nz,SAFE,3,0,,,,rsaEncryption,,Jun  4 23:59:59 2027 GMT,
+megafon.ru,SAFE,3,0,,,,rsaEncryption,,Mar  6 13:58:01 2027 GMT,
+meraki.com,SAFE,3,0,,,,rsaEncryption,,Mar 14 23:59:59 2027 GMT,
+mercadolibre.com,SAFE,3,0,,,,rsaEncryption,,Mar 24 23:59:59 2027 GMT,
+mercadolibre.com.ar,SAFE,3,0,,,,rsaEncryption,,Mar 22 23:59:59 2027 GMT,
+mercadolibre.com.mx,SAFE,3,0,,,,rsaEncryption,,Apr  2 23:59:59 2027 GMT,
+mercadolivre.com.br,SAFE,3,0,,,,rsaEncryption,,Mar 22 23:59:59 2027 GMT,
+merriam-webster.com,SAFE,3,0,,,,rsaEncryption,,Jun  2 08:53:29 2027 GMT,
+meta.com,SAFE,2,0,,,,rsaEncryption,,Dec 25 23:59:59 2026 GMT,
+mhverifier.ru,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Dec 31 10:25:09 2026 GMT,
+mi.com,SAFE,3,0,,,,rsaEncryption,,Apr 19 23:59:59 2027 GMT,
+microsoft.com,SAFE,4,0,,,,rsaEncryption,,Mar 17 09:37:14 2027 GMT,
+mikrotik.com,SAFE,2,0,,,,rsaEncryption,,Feb  5 23:59:59 2027 GMT,
+mileroticos.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 25 06:37:40 2027 GMT,
+milfporn.tv,SAFE,3,0,,,,rsaEncryption,,Jan 29 09:50:02 2027 GMT,
+minhngoc.net.vn,SAFE,3,0,,,,rsaEncryption,,Jan 29 05:45:08 2027 GMT,
+mit.edu,SAFE,2,0,,,,rsaEncryption,,Apr  1 23:59:59 2027 GMT,
+miui.com,SAFE,4,0,,,,rsaEncryption,,Jun 17 23:59:59 2027 GMT,
+mixpanel.com,SAFE,3,0,,,,rsaEncryption,,Jan 26 16:36:29 2027 GMT,
+mobile.de,SAFE,3,0,,,,rsaEncryption,,Apr 21 23:59:59 2027 GMT,
+mobiledokan.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar 17 03:27:39 2027 GMT,
+moe.gov.om,SAFE,2,0,,,,rsaEncryption,,Feb 12 23:59:59 2027 GMT,
+mogujie.com,SAFE,2,0,,,,rsaEncryption,,Mar 10 23:59:59 2027 GMT,
+moloco.com,SAFE,3,0,,,,rsaEncryption,,Jan  3 01:12:50 2027 GMT,
+momon-ga.com,SAFE,3,0,,,,rsaEncryption,,Mar 15 04:18:44 2027 GMT,
+moneycontrol.com,SAFE,3,0,,,,rsaEncryption,,Jan  4 05:33:33 2027 GMT,
+mongodb.com,SAFE,3,0,,,,rsaEncryption,,Jan  3 05:16:50 2027 GMT,
+mozilla.com,SAFE,3,0,,,,rsaEncryption,,Feb 12 13:50:27 2027 GMT,
+mozilla.org,SAFE,3,0,,,,rsaEncryption,,Feb  3 11:25:18 2027 GMT,
+mparticle.com,SAFE,3,0,,,,rsaEncryption,,Jan 25 22:50:55 2027 GMT,
+msn.com,SAFE,3,0,,,,rsaEncryption,,Mar  9 00:33:19 2027 GMT,
+mts.ru,SAFE,2,0,,,,rsaEncryption,,May  3 10:42:42 2027 GMT,
+mundodeportivo.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar  5 08:11:06 2027 GMT,
+musicdel.ir,SAFE,3,0,,,,rsaEncryption,,Mar  3 22:03:45 2027 GMT,
+myfritz.net,SAFE,2,0,,,,rsaEncryption,,Jul  1 23:59:59 2027 GMT,
+myntra.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jun 11 12:46:17 2027 GMT,
+myshopify.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  1 14:54:56 2027 GMT,
+myspace.com,SAFE,3,0,,,,rsaEncryption,,Mar  5 08:25:59 2027 GMT,
+mysql.com,SAFE,3,0,,,,rsaEncryption,,Jun  6 23:59:59 2027 GMT,
+mzstatic.com,SAFE,3,0,,,,rsaEncryption,,Feb 25 11:01:02 2027 GMT,
+n-tv.de,SAFE,3,0,,,,rsaEncryption,,Apr 12 23:59:59 2027 GMT,
+namu.wiki,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 28 20:44:42 2027 GMT,
+nasa.gov,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 13 21:26:27 2027 GMT,
+nationalgeographic.com,SAFE,3,0,,,,rsaEncryption,,Mar 25 23:59:59 2027 GMT,
+nature.com,SAFE,3,0,,,,rsaEncryption,,Jan 21 20:03:06 2027 GMT,
+naukri.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Mar  4 23:59:59 2027 GMT,
+naver.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 18 00:19:29 2027 GMT,
+navitime.co.jp,SAFE,3,0,,,,rsaEncryption,,May 12 23:59:59 2027 GMT,
+nbcnews.com,SAFE,3,0,,,,rsaEncryption,,Mar 31 23:59:59 2027 GMT,
+ndtv.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr 15 23:59:59 2027 GMT,
+nesine.com,SAFE,4,0,,,,rsaEncryption,,Feb 22 13:00:53 2027 GMT,
+netangels.ru,SAFE,3,0,,,,rsaEncryption,,Feb 16 20:00:56 2027 GMT,
+netcraze.io,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Jan 14 06:31:21 2027 GMT,
+netease.com,SAFE,3,0,,,,rsaEncryption,,Jun 24 23:59:59 2027 GMT,
+netflix.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Feb 18 21:41:48 2027 GMT,
+netflix.net,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 23 09:54:18 2027 GMT,
+netgear.com,SAFE,3,0,,,,rsaEncryption,,May  3 23:59:59 2027 GMT,
+netkeiba.com,SAFE,3,0,,,,rsaEncryption,,Feb 25 23:59:59 2027 GMT,
+netlify.app,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Mar 19 23:59:59 2027 GMT,
+networkadvertising.org,SAFE,3,0,,,,rsaEncryption,,May 24 06:41:22 2027 GMT,
+newrelic.com,SAFE,2,0,,,,rsaEncryption,,Feb  8 23:59:59 2027 GMT,
+newsweek.com,SAFE,2,0,,,,rsaEncryption,,Jan  3 11:41:50 2027 GMT,
+newtoki1.org,SAFE,3,0,,,,rsaEncryption,,Jun  6 23:59:59 2027 GMT,
+newyorker.com,SAFE,3,0,,,,rsaEncryption,,Jun  3 23:32:42 2027 GMT,
+nexusmods.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 14 05:47:31 2027 GMT,
+ngenix.net,SAFE,3,0,,,,rsaEncryption,,May  2 16:57:12 2027 GMT,
+nginx.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 26 12:07:53 2027 GMT,
+nginx.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 13 12:15:38 2027 GMT,
+nic.ru,SAFE,3,0,,,,rsaEncryption,,Jan  6 14:12:04 2027 GMT,
+nih.gov,SAFE,4,0,,,,rsaEncryption,,Feb 15 15:47:15 2027 GMT,
+nike.com,SAFE,3,0,,,,rsaEncryption,,Apr  4 23:59:59 2027 GMT,
+nikkansports.com,SAFE,3,0,,,,rsaEncryption,,May  5 23:59:59 2027 GMT,
+nikkei.com,SAFE,3,0,,,,rsaEncryption,,Apr  9 23:59:59 2027 GMT,
+nikomu.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 30 08:18:59 2027 GMT,
+ninisite.com,SAFE,3,0,,,,rsaEncryption,,May 22 08:51:34 2027 GMT,
+nintendo.com,SAFE,3,0,,,,rsaEncryption,,Jun 16 23:59:59 2027 GMT,
+nist.gov,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 11 20:10:25 2027 GMT,
+nlnetlabs.nl,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 12 14:38:08 2027 GMT,
+no-ip.com,SAFE,3,0,,,,rsaEncryption,,Mar 10 23:59:59 2027 GMT,
+noaa.gov,SAFE,4,0,,,,rsaEncryption,,Feb 28 18:18:55 2027 GMT,
+noodlemagazine.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  2 23:18:20 2027 GMT,
+note.com,SAFE,3,0,,,,rsaEncryption,,May 23 02:21:39 2027 GMT,
+novinky.cz,SAFE,3,0,,,,rsaEncryption,,Feb 10 06:04:53 2027 GMT,
+npr.org,SAFE,3,0,,,,rsaEncryption,,Mar  1 23:59:59 2027 GMT,
+nps.gov,SAFE,3,0,,,,rsaEncryption,,Mar  7 23:59:59 2027 GMT,
+ns1p.net,SAFE,2,0,,,,rsaEncryption,,Jun 24 23:59:59 2027 GMT,
+nsone.net,SAFE,3,0,,,,rsaEncryption,,Jan 20 23:59:59 2027 GMT,
+ntp.org,SAFE,3,0,,,,rsaEncryption,,Mar  6 05:02:07 2027 GMT,
+nu.nl,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Feb 20 23:59:59 2027 GMT,
+nvidia.com,SAFE,3,0,,,,rsaEncryption,,Jul  3 14:19:07 2027 GMT,
+nypost.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 12 22:45:04 2027 GMT,
+nytimes.com,SAFE,2,0,,,,rsaEncryption,,Mar 19 23:59:59 2027 GMT,
+odoo.com,SAFE,3,0,,,,rsaEncryption,,Mar  9 09:37:13 2027 GMT,
+oecd.org,SAFE,2,0,,,,rsaEncryption,,May 19 23:59:59 2027 GMT,
+office.com,SAFE,3,0,,,,rsaEncryption,,Mar  8 12:03:06 2027 GMT,
+office365.com,SAFE,3,0,,,,rsaEncryption,,Mar  8 17:04:21 2027 GMT,
+okcdn.ru,SAFE,3,0,,,,rsaEncryption,,Feb  7 21:06:10 2027 GMT,
+okdiario.com,SAFE,3,0,,,,rsaEncryption,,Apr  4 15:38:41 2027 GMT,
+okta.com,SAFE,3,0,,,,rsaEncryption,,Apr 19 23:59:59 2027 GMT,
+olx.com.br,SAFE,3,0,,,,rsaEncryption,,Feb 17 23:59:59 2027 GMT,
+olx.pl,SAFE,3,0,,,,rsaEncryption,,Mar  1 23:59:59 2027 GMT,
+one.com,SAFE,3,0,,,,rsaEncryption,,Feb 26 07:47:14 2027 GMT,
+one.one,SAFE,3,0,,,,rsaEncryption,,Jan 10 08:23:11 2027 GMT,
+onelink.me,SAFE,3,0,,,,rsaEncryption,,Feb  3 23:59:59 2027 GMT,
+onet.pl,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr  4 23:59:59 2027 GMT,
+onetag-sys.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jan 22 23:59:59 2027 GMT,
+onlyfans.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 10 18:24:58 2027 GMT,
+onrender.com,SAFE,3,0,,,,rsaEncryption,,Jan 20 17:23:53 2027 GMT,
+opendns.com,SAFE,3,0,,,,rsaEncryption,,Mar 15 21:08:57 2027 GMT,
+openstreetmap.org,SAFE,3,0,,,,rsaEncryption,,Feb 28 18:43:51 2027 GMT,
+openx.net,SAFE,3,0,,,,rsaEncryption,,Feb  1 23:59:59 2027 GMT,
+opera.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb  6 23:59:59 2027 GMT,
+optimizely.com,SAFE,3,0,,,,rsaEncryption,,Jan 21 14:57:51 2027 GMT,
+oracle.com,SAFE,3,0,,,,rsaEncryption,,Jun  6 23:59:59 2027 GMT,
+oraclecloud.com,SAFE,3,0,,,,rsaEncryption,,Jun  6 23:59:59 2027 GMT,
+orcid.org,SAFE,3,0,,,,rsaEncryption,,Jun 23 23:59:59 2027 GMT,
+osym.gov.tr,SAFE,2,0,,,,rsaEncryption,,Mar  7 09:22:01 2027 GMT,
+otomoto.pl,SAFE,3,0,,,,rsaEncryption,,Mar 26 23:59:59 2027 GMT,
+otto.de,SAFE,3,0,,,,rsaEncryption,,Mar 15 23:59:59 2027 GMT,
+ouest-france.fr,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr 29 23:59:59 2027 GMT,
+oup.com,SAFE,3,0,,,,rsaEncryption,,Feb  8 23:59:59 2027 GMT,
+outbrain.com,SAFE,3,0,,,,rsaEncryption,,Feb  2 23:23:53 2027 GMT,
+outlook.com,SAFE,2,0,,,,rsaEncryption,,Apr 29 23:59:59 2027 GMT,
+overwolf.com,SAFE,3,0,,,,rsaEncryption,,Feb  6 23:59:59 2027 GMT,
+ovh.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 26 09:18:02 2027 GMT,
+ovh.net,SAFE,3,0,,,,rsaEncryption,,Feb  9 12:03:14 2027 GMT,
+ovhcloud.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 28 09:17:55 2027 GMT,
+ox.ac.uk,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  7 11:47:40 2027 GMT,
+ozon.ru,SAFE,4,0,,,,rsaEncryption,,May 10 10:31:05 2027 GMT,
+ozone.ru,SAFE,4,0,,,,rsaEncryption,,May 10 10:31:05 2027 GMT,
+packzy.com,SAFE,3,0,,,,rsaEncryption,,Apr  2 23:59:59 2027 GMT,
+palmplaystore.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jan 23 23:59:59 2027 GMT,
+paloaltonetworks.com,SAFE,3,0,,,,rsaEncryption,,May 26 23:59:59 2027 GMT,
+pandora.com,SAFE,2,0,,,,rsaEncryption,,Apr  1 23:59:59 2027 GMT,
+paramountplus.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  5 04:38:16 2027 GMT,
+parivahan.gov.in,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar 15 10:37:57 2027 GMT,
+parklogic.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  3 02:29:12 2027 GMT,
+paypal.com,SAFE,2,0,,,,rsaEncryption,,Apr 10 23:59:59 2027 GMT,
+pbs.org,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Feb 26 08:54:17 2027 GMT,
+peacocktv.com,SAFE,2,0,,,,rsaEncryption,,Feb 14 23:59:59 2027 GMT,
+pendo.io,SAFE,3,0,,,,rsaEncryption,,Feb  4 00:50:45 2027 GMT,
+people.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 10 16:53:34 2027 GMT,
+perplexity.ai,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 11 14:08:59 2027 GMT,
+pewresearch.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  8 23:09:29 2027 GMT,
+php.net,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 17 03:36:31 2027 GMT,
+piccoma.com,SAFE,3,0,,,,rsaEncryption,,Apr 17 06:23:59 2027 GMT,
+pikabu.ru,SAFE,3,0,,,,rsaEncryption,,Jan 11 01:59:30 2027 GMT,
+pimpbunny.com,SAFE,5,0,,,,id-ecPublicKey,prime256v1,Feb 17 18:12:36 2027 GMT,
+pinimg.com,SAFE,2,0,,,,rsaEncryption,,Feb 26 23:59:59 2027 GMT,
+pinterest.com,SAFE,2,0,,,,rsaEncryption,,Feb 26 23:59:59 2027 GMT,
+pixiepuff.ru,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 10 11:02:46 2027 GMT,
+pixiv.net,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Mar  1 15:01:15 2027 GMT,
+pki.goog,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:38:41 2027 GMT,
+pla3.com,SAFE,3,0,,,,rsaEncryption,,Jan 24 03:32:16 2027 GMT,
+playinboss.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 14 09:35:59 2027 GMT,
+playrix.com,SAFE,3,0,,,,rsaEncryption,,Apr 24 23:59:59 2027 GMT,
+playstation.com,SAFE,2,0,,,,rsaEncryption,,Jun 17 23:59:59 2027 GMT,
+plex.tv,SAFE,2,0,,,,rsaEncryption,,Mar 10 23:59:59 2027 GMT,
+pluto.tv,SAFE,3,0,,,,rsaEncryption,,Mar 24 23:59:59 2027 GMT,
+poki.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  1 06:25:06 2027 GMT,
+polybuzz.ai,SAFE,4,0,,,,rsaEncryption,,Apr 26 00:59:59 2027 GMT,
+porkbun.com,SAFE,3,0,,,,rsaEncryption,,Mar  7 23:59:59 2027 GMT,
+pornhub.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jan 29 23:59:59 2027 GMT,
+pornhub.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 25 14:36:35 2027 GMT,
+porno365.golf,SAFE,3,0,,,,rsaEncryption,,Jan 17 00:09:46 2027 GMT,
+porno666.fo,SAFE,3,0,,,,rsaEncryption,,Mar 11 00:46:05 2027 GMT,
+pornoborshch.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 11 10:46:55 2027 GMT,
+pornpics.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 19 19:33:49 2027 GMT,
+poste.it,SAFE,3,0,,,,rsaEncryption,,Mar 21 10:36:25 2027 GMT,
+postgresql.org,SAFE,3,0,,,,rsaEncryption,,Feb 28 02:09:19 2027 GMT,
+posthog.com,SAFE,3,0,,,,rsaEncryption,,Feb 13 03:25:57 2027 GMT,
+presage.io,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Oct  3 23:59:59 2025 GMT,
+primevideo.com,SAFE,3,0,,,,rsaEncryption,,Feb 11 23:59:59 2027 GMT,
+princeton.edu,SAFE,3,0,,,,rsaEncryption,,May 29 18:34:08 2027 GMT,
+prodregistryv2.org,SAFE,3,0,,,,rsaEncryption,,Mar  9 02:25:01 2027 GMT,
+programme-tv.net,SAFE,3,0,,,,rsaEncryption,,Jun  9 23:59:59 2027 GMT,
+prom.ua,SAFE,3,0,,,,rsaEncryption,,Feb 13 23:59:59 2027 GMT,
+promiedos.com.ar,SAFE,3,0,,,,rsaEncryption,,Mar 30 23:59:59 2027 GMT,
+property24.com,SAFE,2,0,,,,rsaEncryption,,Jan 28 23:59:59 2027 GMT,
+protothema.gr,SAFE,3,0,,,,rsaEncryption,,Jan 18 08:52:20 2027 GMT,
+psu.edu,SAFE,3,0,,,,rsaEncryption,,Jun 25 15:19:06 2027 GMT,
+psychologytoday.com,SAFE,3,0,,,,rsaEncryption,,Apr 11 23:59:59 2027 GMT,
+ptt.cc,SAFE,3,0,,,,rsaEncryption,,Jan 16 21:36:22 2027 GMT,
+publicnode.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  2 20:26:32 2027 GMT,
+pubmatic.com,SAFE,3,0,,,,rsaEncryption,,Apr  8 23:59:59 2027 GMT,
+pusher.com,SAFE,3,0,,,,rsaEncryption,,Mar  2 23:59:59 2027 GMT,
+pushy.io,SAFE,3,0,,,,rsaEncryption,,Feb 14 23:59:59 2027 GMT,
+pussyboy.net,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 26 14:10:34 2027 GMT,
+px-cloud.net,SAFE,3,0,,,,rsaEncryption,,Mar 17 07:58:26 2027 GMT,
+python.org,SAFE,2,0,,,,rsaEncryption,,Feb 14 13:03:45 2027 GMT,
+qcloud.com,SAFE,3,0,,,,rsaEncryption,,Mar 28 07:12:21 2027 GMT,
+qq.com,SAFE,3,0,,,,rsaEncryption,,May 27 23:59:59 2027 GMT,
+qualtrics.com,SAFE,2,0,,,,rsaEncryption,,Jun  4 23:59:59 2027 GMT,
+quantserve.com,SAFE,3,0,,,,rsaEncryption,,Mar 11 01:44:08 2027 GMT,
+quickconnect.to,SAFE,4,0,,,,rsaEncryption,,Feb  9 23:59:59 2027 GMT,
+quizlet.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 13 16:48:44 2027 GMT,
+quora.com,SAFE,3,0,,,,rsaEncryption,,Feb 27 06:07:47 2027 GMT,
+r2zb9by05ne1mdf3-a.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 27 11:28:38 2027 GMT,
+rackspace.com,SAFE,3,0,,,,rsaEncryption,,Apr  8 23:59:59 2027 GMT,
+rajasthan.gov.in,SAFE,4,0,,,,rsaEncryption,,Jun  4 23:59:59 2027 GMT,
+rakuten-sec.co.jp,SAFE,2,0,,,,rsaEncryption,,Apr 24 23:59:59 2027 GMT,
+rakuten.co.jp,SAFE,3,0,,,,rsaEncryption,,Apr  4 23:59:59 2027 GMT,
+rakuten.com,SAFE,2,0,,,,rsaEncryption,,Mar 13 23:59:59 2027 GMT,
+rambler.ru,SAFE,3,0,,,,rsaEncryption,,Jun  3 12:50:43 2027 GMT,
+rapid7.com,SAFE,3,0,,,,rsaEncryption,,Mar 16 23:59:59 2027 GMT,
+rat.xxx,SAFE,3,0,,,,rsaEncryption,,Apr 29 17:13:05 2027 GMT,
+rbc.ru,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Feb  1 03:45:56 2027 GMT,
+recaptcha.net,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:45 2027 GMT,
+redbus.in,SAFE,3,0,,,,rsaEncryption,,Mar 30 23:59:59 2027 GMT,
+redd.it,SAFE,2,0,,,,rsaEncryption,,Feb 17 23:59:59 2027 GMT,
+reddit.com,SAFE,2,0,,,,rsaEncryption,,Feb 16 23:59:59 2027 GMT,
+redfin.com,SAFE,3,0,,,,rsaEncryption,,Feb 12 23:59:59 2027 GMT,
+redhat.com,SAFE,2,0,,,,rsaEncryption,,Mar  6 23:59:59 2027 GMT,
+redtube.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  6 09:05:39 2027 GMT,
+reg.ru,SAFE,3,0,,,,rsaEncryption,,Jun 10 12:39:54 2027 GMT,
+registrar-servers.com,SAFE,3,0,,,,id-ecPublicKey,secp384r1,Feb 28 14:41:20 2027 GMT,
+repubblica.it,SAFE,3,0,,,,rsaEncryption,,Mar  8 23:59:59 2027 GMT,
+reuters.com,SAFE,3,0,,,,rsaEncryption,,Jun 26 23:59:59 2027 GMT,
+revenuecat.com,SAFE,3,0,,,,rsaEncryption,,Feb 12 22:09:26 2027 GMT,
+rightmove.co.uk,SAFE,2,0,,,,rsaEncryption,,Jan 12 13:46:54 2027 GMT,
+ring.com,SAFE,3,0,,,,rsaEncryption,,May 24 23:59:59 2027 GMT,
+riotgames.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jun 25 23:59:59 2027 GMT,
+roblox.com,SAFE,3,0,,,,rsaEncryption,,Apr 21 23:59:59 2027 GMT,
+rsch.jp,SAFE,2,0,,,,rsaEncryption,,Mar 11 23:59:59 2027 GMT,
+rubiconproject.com,SAFE,3,0,,,,rsaEncryption,,May  5 23:59:59 2027 GMT,
+rule34video.com,SAFE,3,0,,,,rsaEncryption,,Feb  7 06:33:07 2027 GMT,
+run.app,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:33:51 2027 GMT,
+rustore.ru,SAFE,3,0,,,,rsaEncryption,,Feb  7 14:39:07 2027 GMT,
+rutube.ru,SAFE,3,0,,,,rsaEncryption,,Dec 29 08:25:55 2026 GMT,
+safety.google,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:36:42 2027 GMT,
+sahibinden.com,SAFE,3,0,,,,rsaEncryption,,Mar  7 23:59:59 2027 GMT,
+salesforce.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr  9 23:59:59 2027 GMT,
+salesforceliveagent.com,SAFE,2,0,,,,rsaEncryption,,Apr 20 23:59:59 2027 GMT,
+salonboard.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jun 30 23:59:59 2027 GMT,
+samsung.com,SAFE,4,0,,,,rsaEncryption,,Apr 22 23:59:59 2027 GMT,
+samsungcloud.com,SAFE,4,0,,,,rsaEncryption,,Mar 24 23:59:59 2027 GMT,
+sapo.pt,SAFE,3,0,,,,rsaEncryption,,May 13 23:59:59 2027 GMT,
+sattamatkano1.me,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 28 22:02:50 2027 GMT,
+sberbank.ru,SAFE,3,0,,,,rsaEncryption,,Jul 27 10:21:46 2027 GMT,
+scorecardresearch.com,SAFE,3,0,,,,rsaEncryption,,Mar 20 23:59:59 2027 GMT,
+screenconnect.com,SAFE,3,0,,,,rsaEncryption,,Mar 20 23:59:59 2027 GMT,
+screener.in,SAFE,3,0,,,,rsaEncryption,,Mar 12 23:59:59 2027 GMT,
+scribd.com,SAFE,3,0,,,,rsaEncryption,,Jan 23 15:58:21 2027 GMT,
+sec.gov,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr 29 23:59:59 2027 GMT,
+sectigo.com,SAFE,4,0,,,,rsaEncryption,,Feb  9 23:59:59 2027 GMT,
+sedo.com,SAFE,4,0,,,,rsaEncryption,,Mar 15 23:59:59 2027 GMT,
+selectel.ru,SAFE,3,0,,,,rsaEncryption,,Feb 14 19:37:43 2027 GMT,
+sendgrid.net,SAFE,3,0,,,,rsaEncryption,,Feb  6 22:39:04 2027 GMT,
+sensic.net,SAFE,3,0,,,,rsaEncryption,,Jan 31 23:59:59 2027 GMT,
+sentry.io,SAFE,2,0,,,,rsaEncryption,,Feb 20 23:59:59 2027 GMT,
+service-now.com,SAFE,2,0,,,,rsaEncryption,,Apr 15 23:59:59 2027 GMT,
+service.gov.uk,SAFE,3,0,,,,rsaEncryption,,Jun  8 09:51:11 2027 GMT,
+sex-studentki.vodka,SAFE,3,0,,,,rsaEncryption,,Mar  2 15:23:19 2027 GMT,
+sexvid.xxx,SAFE,4,0,,,,rsaEncryption,,Mar 19 23:59:59 2027 GMT,
+sexvid1.com,SAFE,3,0,,,,rsaEncryption,,Feb 11 04:44:53 2027 GMT,
+seznam.cz,SAFE,3,0,,,,rsaEncryption,,Feb 27 11:04:10 2027 GMT,
+shalltry.com,SAFE,3,0,,,,rsaEncryption,,Apr  9 23:59:59 2027 GMT,
+share.google,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:35:20 2027 GMT,
+sharepoint.com,SAFE,3,0,,,,rsaEncryption,,May 12 14:24:19 2027 GMT,
+shein.com,SAFE,3,0,,,,rsaEncryption,,Jan 21 23:59:59 2027 GMT,
+shop.app,SAFE,3,0,,,,rsaEncryption,,Feb  5 05:07:31 2027 GMT,
+shopee.co.id,SAFE,4,0,,,,rsaEncryption,,Apr 10 03:34:55 2027 GMT,
+shopee.com.br,SAFE,4,0,,,,rsaEncryption,,Apr  8 09:10:25 2027 GMT,
+shopsy.in,SAFE,4,0,,,,rsaEncryption,,Feb 11 04:20:26 2027 GMT,
+si.edu,SAFE,5,0,,,,rsaEncryption,,Mar 10 23:59:59 2027 GMT,
+siemens.com,SAFE,3,0,,,,id-ecPublicKey,secp384r1,Jun 28 12:51:32 2027 GMT,
+simpcity.cr,SAFE,3,0,,,,rsaEncryption,,Mar 10 04:38:42 2027 GMT,
+sina.com.cn,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jun 27 23:59:59 2027 GMT,
+singular.net,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 24 20:31:51 2027 GMT,
+site.com,SAFE,2,0,,,,rsaEncryption,,Apr 21 23:59:59 2027 GMT,
+site777.jp,SAFE,2,0,,,,rsaEncryption,,Jan  7 14:59:59 2027 GMT,
+sitescout.com,SAFE,3,0,,,,rsaEncryption,,Feb  7 01:41:09 2027 GMT,
+skroutz.gr,SAFE,3,0,,,,rsaEncryption,,Feb  9 13:20:49 2027 GMT,
+skyhigh.cloud,SAFE,3,0,,,,rsaEncryption,,Jan 28 23:59:59 2027 GMT,
+skype.com,SAFE,3,0,,,,rsaEncryption,,Mar 17 09:37:18 2027 GMT,
+slack.com,SAFE,3,0,,,,rsaEncryption,,Mar 10 16:43:46 2027 GMT,
+slideshare.net,SAFE,3,0,,,,rsaEncryption,,Feb  4 13:03:11 2027 GMT,
+smadex.com,SAFE,3,0,,,,rsaEncryption,,Apr  2 23:59:59 2027 GMT,
+smartadserver.com,SAFE,3,0,,,,rsaEncryption,,Feb  7 00:32:33 2027 GMT,
+smartthings.com,SAFE,3,0,,,,rsaEncryption,,May  7 23:59:59 2027 GMT,
+snapchat.com,SAFE,2,0,,,,rsaEncryption,,Apr 11 23:59:59 2027 GMT,
+snowflake.com,SAFE,2,0,,,,rsaEncryption,,May 21 23:59:59 2027 GMT,
+sofascore.com,SAFE,3,0,,,,rsaEncryption,,Feb 12 02:24:28 2027 GMT,
+sohu.com,SAFE,2,0,,,,rsaEncryption,,Jan 28 23:59:59 2027 GMT,
+sophos.com,SAFE,3,0,,,,rsaEncryption,,Feb  1 18:48:24 2027 GMT,
+soundcloud.com,SAFE,3,0,,,,rsaEncryption,,Mar 18 23:59:59 2027 GMT,
+sourceforge.net,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 27 12:48:28 2027 GMT,
+spaggiari.eu,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 27 09:03:40 2027 GMT,
+spamhaus.org,SAFE,3,0,,,,rsaEncryption,,Feb 15 12:03:23 2027 GMT,
+spankbang.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 13 15:19:04 2027 GMT,
+spectrum.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Feb  3 23:59:59 2027 GMT,
+speedtest.net,SAFE,3,0,,,,rsaEncryption,,Apr 11 14:10:03 2027 GMT,
+spiegel.de,SAFE,3,0,,,,rsaEncryption,,Jun  4 23:59:59 2027 GMT,
+split.io,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 16 20:13:02 2027 GMT,
+sportybet.com,SAFE,3,0,,,,rsaEncryption,,May 19 23:59:59 2027 GMT,
+spotify.com,SAFE,2,0,,,,rsaEncryption,,Jan 23 23:59:59 2027 GMT,
+springer.com,SAFE,3,0,,,,rsaEncryption,,Jan 21 19:18:02 2027 GMT,
+springserve.com,SAFE,3,0,,,,rsaEncryption,,May  5 23:59:59 2027 GMT,
+squarespace.com,SAFE,2,0,,,,rsaEncryption,,Mar  3 23:59:59 2027 GMT,
+ss.com,SAFE,4,0,,,,rsaEncryption,,Jan  8 23:59:59 2027 GMT,
+ssa.gov,SAFE,1,0,,,,rsaEncryption,,Jan  3 23:59:59 2027 GMT,
+sslip.io,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 21 17:40:54 2027 GMT,
+stackadapt.com,SAFE,3,0,,,,rsaEncryption,,Feb  8 04:12:40 2027 GMT,
+stackexchange.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 12 05:49:35 2027 GMT,
+stackoverflow.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 11 12:03:38 2027 GMT,
+stanford.edu,SAFE,2,0,,,,rsaEncryption,,May 29 06:04:22 2027 GMT,
+starfall.com,SAFE,4,0,,,,rsaEncryption,,Jun  8 16:43:05 2027 GMT,
+starlink.com,SAFE,3,0,,,,rsaEncryption,,Jan 29 14:21:18 2027 GMT,
+staseraintv.com,SAFE,2,0,,,,rsaEncryption,,Apr 12 23:59:59 2027 GMT,
+state.gov,SAFE,3,0,,,,rsaEncryption,,Mar 14 23:59:59 2027 GMT,
+statista.com,SAFE,3,0,,,,id-ecPublicKey,secp384r1,May 19 23:59:59 2027 GMT,
+statsigapi.net,SAFE,3,0,,,,rsaEncryption,,Mar  2 09:39:35 2027 GMT,
+statuspage.io,SAFE,3,0,,,,id-ecPublicKey,secp384r1,Jun 26 22:25:28 2027 GMT,
+stbid.ru,SAFE,3,0,,,,rsaEncryption,,Jun  5 11:51:45 2027 GMT,
+steamcommunity.com,SAFE,3,0,,,,rsaEncryption,,Mar  1 20:25:22 2027 GMT,
+steampowered.com,SAFE,3,0,,,,rsaEncryption,,Mar  1 20:25:22 2027 GMT,
+strava.com,SAFE,4,0,,,,rsaEncryption,,Mar 19 20:56:39 2027 GMT,
+strip2.co,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  4 11:13:43 2027 GMT,
+stripe.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,May  9 23:59:59 2027 GMT,
+subito.it,SAFE,2,0,,,,rsaEncryption,,Feb 27 23:59:59 2027 GMT,
+sun.com,SAFE,3,0,,,,rsaEncryption,,Jun  6 23:59:59 2027 GMT,
+supabase.co,SAFE,3,0,,,,rsaEncryption,,Feb 17 18:06:35 2027 GMT,
+supercell.com,SAFE,3,0,,,,rsaEncryption,,Jun 20 03:18:39 2027 GMT,
+superhosting.bg,SAFE,5,0,,,,rsaEncryption,,Jun  4 23:59:59 2027 GMT,
+suruga-ya.jp,SAFE,3,0,,,,rsaEncryption,,Jun 10 03:17:18 2027 GMT,
+surveymonkey.com,SAFE,3,0,,,,rsaEncryption,,Apr 13 23:59:59 2027 GMT,
+suumo.jp,SAFE,2,0,,,,rsaEncryption,,Mar 26 23:59:59 2027 GMT,
+synology.com,SAFE,3,0,,,,rsaEncryption,,Mar 30 23:59:59 2027 GMT,
+syosetu.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar  8 03:56:17 2027 GMT,
+t-bank-app.ru,SAFE,3,0,,,,rsaEncryption,,Apr 14 14:22:56 2027 GMT,
+t-mobile.com,SAFE,2,0,,,,rsaEncryption,,Feb 17 23:59:59 2027 GMT,
+t-online.de,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar 14 12:02:18 2027 GMT,
+t.co,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  2 09:15:53 2027 GMT,
+t.me,SAFE,4,0,,,,rsaEncryption,,May  8 19:25:34 2027 GMT,
+tabelog.com,SAFE,3,0,,,,rsaEncryption,,May 30 23:59:59 2027 GMT,
+taboola.com,SAFE,3,0,,,,rsaEncryption,,Jun 30 23:59:59 2027 GMT,
+tabor.ru,SAFE,3,0,,,,rsaEncryption,,Jun  4 20:40:50 2027 GMT,
+tailscale.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar  8 14:36:39 2027 GMT,
+taktube.net,SAFE,3,0,,,,rsaEncryption,,Jan 27 19:27:43 2027 GMT,
+taobao.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,May 14 04:11:24 2027 GMT,
+tapad.com,SAFE,3,0,,,,rsaEncryption,,Feb 15 00:59:59 2027 GMT,
+tappx.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  4 07:02:37 2027 GMT,
+target.com,SAFE,3,0,,,,rsaEncryption,,Mar 11 12:56:33 2027 GMT,
+tbank.ru,SAFE,3,0,,,,rsaEncryption,,Aug 24 11:38:26 2027 GMT,
+tbs.co.jp,SAFE,2,0,,,,rsaEncryption,,Jan 16 23:59:59 2027 GMT,
+teads.tv,SAFE,3,0,,,,rsaEncryption,,Mar 31 23:59:59 2027 GMT,
+teamviewer.com,SAFE,4,0,,,,rsaEncryption,,Apr 18 23:59:59 2027 GMT,
+ted.com,SAFE,2,0,,,,rsaEncryption,,Apr  1 23:59:59 2027 GMT,
+telecid.ru,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Dec 31 08:42:07 2026 GMT,
+telegram.me,SAFE,4,0,,,,rsaEncryption,,Apr 19 09:55:18 2027 GMT,
+telegram.org,SAFE,4,0,,,,rsaEncryption,,Mar 11 15:23:05 2027 GMT,
+telegraph.co.uk,SAFE,3,0,,,,rsaEncryption,,Apr 20 23:59:59 2027 GMT,
+telekom.net,SAFE,4,0,,,,rsaEncryption,,Jan 23 14:00:25 2027 GMT,
+telephony.goog,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 23 02:35:46 2027 GMT,
+temu.com,SAFE,4,0,,,,rsaEncryption,,Jan 29 07:22:32 2027 GMT,
+tencent.com,SAFE,3,0,,,,rsaEncryption,,Jun 14 07:18:33 2027 GMT,
+tenki.jp,SAFE,3,0,,,,rsaEncryption,,Jun 29 13:41:03 2027 GMT,
+terra.com.br,SAFE,3,0,,,,rsaEncryption,,Mar 12 23:59:59 2027 GMT,
+tesla.com,SAFE,3,0,,,,rsaEncryption,,Jan 23 19:28:45 2027 GMT,
+test-uz.ru,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  1 03:21:43 2027 GMT,
+testbook.com,SAFE,3,0,,,,rsaEncryption,,Jan 18 23:59:59 2027 GMT,
+tgju.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 23 19:45:30 2027 GMT,
+theatlantic.com,SAFE,2,0,,,,rsaEncryption,,Feb  4 17:19:02 2027 GMT,
+theconversation.com,SAFE,3,0,,,,rsaEncryption,,Mar  9 06:47:47 2027 GMT,
+theguardian.com,SAFE,3,0,,,,rsaEncryption,,Mar  5 10:24:58 2027 GMT,
+themoviedb.org,SAFE,3,0,,,,rsaEncryption,,May  4 23:59:59 2027 GMT,
+thenai.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 24 18:18:51 2027 GMT,
+theverge.com,SAFE,2,0,,,,rsaEncryption,,Jan 11 14:25:44 2027 GMT,
+thisvid.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 11 21:25:53 2027 GMT,
+threads.com,SAFE,2,0,,,,rsaEncryption,,Dec 25 23:59:59 2026 GMT,
+threads.net,SAFE,2,0,,,,rsaEncryption,,Dec 25 23:59:59 2026 GMT,
+thscore99.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  4 07:07:20 2027 GMT,
+ticketmaster.com,SAFE,3,0,,,,rsaEncryption,,Feb 27 15:16:19 2027 GMT,
+tiktok.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jun  6 23:59:59 2027 GMT,
+tiktokglobalshopv.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jun  3 23:59:59 2027 GMT,
+tiktokv.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jun  4 23:59:59 2027 GMT,
+time.com,SAFE,2,0,,,,rsaEncryption,,Dec 31 12:46:58 2026 GMT,
+timeweb.ru,SAFE,2,0,,,,rsaEncryption,,Jul  2 11:54:30 2027 GMT,
+tinkoff.ru,SAFE,3,0,,,,rsaEncryption,,Jun 22 09:42:21 2027 GMT,
+tjk.org,SAFE,3,0,,,,rsaEncryption,,May  5 23:59:59 2027 GMT,
+tnaflix.com,SAFE,3,0,,,,rsaEncryption,,Jun  5 23:59:59 2027 GMT,
+tokyomotion.net,SAFE,4,0,,,,rsaEncryption,,Jan 30 15:37:44 2027 GMT,
+torob.com,SAFE,3,0,,,,rsaEncryption,,Feb 27 07:23:09 2027 GMT,
+tp-link.com,SAFE,3,0,,,,rsaEncryption,,Jun  5 11:26:27 2027 GMT,
+tplinkcloud.com,SAFE,3,0,,,,rsaEncryption,,Apr  4 23:59:59 2027 GMT,
+tradingview.com,SAFE,3,0,,,,rsaEncryption,,May 29 07:33:01 2027 GMT,
+tradplusad.com,SAFE,3,0,,,,rsaEncryption,,Jan  4 23:59:59 2027 GMT,
+translate.goog,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:35:58 2027 GMT,
+trbcdn.net,SAFE,3,0,,,,rsaEncryption,,Feb 17 10:11:42 2027 GMT,
+trellix.com,SAFE,4,0,,,,rsaEncryption,,Jan 30 23:59:59 2027 GMT,
+trello.com,SAFE,3,0,,,,rsaEncryption,,Jun 20 03:43:18 2027 GMT,
+tremorhub.com,SAFE,3,0,,,,rsaEncryption,,Mar  3 23:59:59 2027 GMT,
+trendyol.com,SAFE,3,0,,,,rsaEncryption,,Apr 10 08:43:33 2027 GMT,
+trilltrill.jp,SAFE,3,0,,,,rsaEncryption,,Mar 24 23:59:59 2027 GMT,
+tripadvisor.com,SAFE,3,0,,,,rsaEncryption,,Mar  4 23:59:59 2027 GMT,
+triplinkintl.com,SAFE,4,0,,,,rsaEncryption,,Feb 27 23:59:59 2027 GMT,
+trueconf.net,SAFE,3,0,,,,rsaEncryption,,Mar  9 12:23:47 2027 GMT,
+trustpilot.com,SAFE,3,0,,,,rsaEncryption,,Apr 16 23:59:59 2027 GMT,
+tube8.fr,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 25 15:52:37 2027 GMT,
+tumblr.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 10 17:18:43 2027 GMT,
+turbo.az,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 28 16:49:57 2027 GMT,
+turkiye.gov.tr,SAFE,3,0,,,,rsaEncryption,,Mar 14 13:44:32 2027 GMT,
+tvoe-porno.click,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 14 18:19:07 2027 GMT,
+twc.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Apr  3 12:39:21 2027 GMT,
+twilio.com,SAFE,3,0,,,,rsaEncryption,,Jun 14 04:01:20 2027 GMT,
+twitch.tv,SAFE,3,0,,,,rsaEncryption,,Apr 12 19:50:18 2027 GMT,
+twitter.com,SAFE,3,0,,,,rsaEncryption,,Feb 11 03:17:59 2027 GMT,
+typeform.com,SAFE,3,0,,,,rsaEncryption,,Mar  1 23:59:59 2027 GMT,
+uber.com,SAFE,2,0,,,,rsaEncryption,,Feb 16 23:59:59 2027 GMT,
+ubi.com,SAFE,3,0,,,,rsaEncryption,,Feb 26 23:59:59 2027 GMT,
+ubuntu.com,SAFE,3,0,,,,rsaEncryption,,Mar  1 03:49:31 2027 GMT,
+uchi.ru,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 11 09:16:57 2027 GMT,
+uchicago.edu,SAFE,2,0,,,,rsaEncryption,,Jun 25 14:18:50 2027 GMT,
+uci.edu,SAFE,3,0,,,,rsaEncryption,,Jun 30 23:12:34 2027 GMT,
+ucla.edu,SAFE,3,0,,,,rsaEncryption,,Feb  1 23:59:59 2027 GMT,
+ucsd.edu,SAFE,5,0,,,,rsaEncryption,,Apr 11 23:59:59 2027 GMT,
+ueiwsp.com,SAFE,4,0,,,,rsaEncryption,,Jun 17 04:30:16 2027 GMT,
+ui.com,SAFE,3,0,,,,rsaEncryption,,Feb 10 23:59:59 2027 GMT,
+uk.com,SAFE,3,0,,,,rsaEncryption,,Feb 19 08:04:58 2027 GMT,
+ukdevilz.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 28 23:14:43 2027 GMT,
+ultradns.com,SAFE,6,0,,,,rsaEncryption,,Feb  2 23:59:59 2027 GMT,
+umn.edu,SAFE,1,0,,,,rsaEncryption,,Jan  7 23:59:59 2027 GMT,
+un.org,SAFE,3,0,,,,rsaEncryption,,Mar 22 17:41:36 2027 GMT,
+unesco.org,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar  2 06:05:49 2027 GMT,
+unity3d.com,SAFE,2,0,,,,rsaEncryption,,May 26 23:59:59 2027 GMT,
+unruly.co,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 20 02:23:49 2027 GMT,
+unrulymedia.com,SAFE,3,0,,,,rsaEncryption,,Mar  4 23:59:59 2027 GMT,
+unsplash.com,SAFE,3,0,,,,rsaEncryption,,Jun 12 17:06:16 2027 GMT,
+uol.com.br,SAFE,2,0,,,,rsaEncryption,,Mar  9 23:59:59 2027 GMT,
+upenn.edu,SAFE,3,0,,,,rsaEncryption,,Mar  6 18:30:46 2027 GMT,
+ups.com,SAFE,2,0,,,,rsaEncryption,,May  8 23:59:59 2027 GMT,
+us.com,SAFE,3,0,,,,rsaEncryption,,Feb 19 08:05:10 2027 GMT,
+usatoday.com,SAFE,3,0,,,,rsaEncryption,,Mar  1 14:44:49 2027 GMT,
+userapi.com,SAFE,3,0,,,,rsaEncryption,,Feb  7 10:17:56 2027 GMT,
+usercentrics.eu,SAFE,3,0,,,,rsaEncryption,,Feb 22 23:19:44 2027 GMT,
+usercontent.goog,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:35:58 2027 GMT,
+usnews.com,SAFE,3,0,,,,rsaEncryption,,Mar 17 01:30:14 2027 GMT,
+usps.com,SAFE,4,0,,,,rsaEncryption,,Mar 25 23:59:59 2027 GMT,
+utexas.edu,SAFE,3,0,,,,rsaEncryption,,Feb 28 16:52:23 2027 GMT,
+utorrent.com,SAFE,3,0,,,,rsaEncryption,,Jun 13 03:20:59 2027 GMT,
+va.gov,SAFE,3,0,,,,rsaEncryption,,Jan 18 23:59:59 2027 GMT,
+vercel-dns.com,SAFE,3,0,,,,rsaEncryption,,Feb  6 12:50:49 2027 GMT,
+vercel.app,SAFE,3,0,,,,rsaEncryption,,Jan 27 13:39:48 2027 GMT,
+verisign.com,SAFE,3,0,,,,rsaEncryption,,Jun 24 19:51:30 2027 GMT,
+vg.no,SAFE,3,0,,,,rsaEncryption,,Apr 27 23:59:59 2027 GMT,
+viber.com,SAFE,3,0,,,,rsaEncryption,,Jun 24 06:25:45 2027 GMT,
+videoxx.com,SAFE,3,0,,,,rsaEncryption,,Jan 11 16:12:24 2027 GMT,
+vietjack.com,SAFE,4,0,,,,rsaEncryption,,Jun  6 23:59:59 2027 GMT,
+vinted.fr,SAFE,3,0,,,,rsaEncryption,,Feb 19 07:01:59 2027 GMT,
+viralan.space,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 18 20:32:55 2027 GMT,
+viralkand.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  4 20:54:33 2027 GMT,
+visualstudio.com,SAFE,3,0,,,,rsaEncryption,,Mar  7 16:16:47 2027 GMT,
+vivo.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jan 27 23:59:59 2027 GMT,
+vivo.com.cn,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jun  9 23:59:59 2027 GMT,
+vivoglobal.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Apr 25 23:59:59 2027 GMT,
+vk.com,SAFE,3,0,,,,rsaEncryption,,Apr  1 12:52:06 2027 GMT,
+vk.ru,SAFE,3,0,,,,rsaEncryption,,May 13 05:59:59 2027 GMT,
+vkontakte.ru,SAFE,3,0,,,,rsaEncryption,,Feb  7 11:10:53 2027 GMT,
+vkuserphoto.ru,SAFE,3,0,,,,rsaEncryption,,Feb  7 10:17:56 2027 GMT,
+vmware.com,SAFE,2,0,,,,rsaEncryption,,Jun 26 23:59:59 2027 GMT,
+vnexpress.net,SAFE,4,0,,,,rsaEncryption,,Feb 25 09:39:21 2027 GMT,
+vungle.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 22 14:06:04 2027 GMT,
+w3schools.com,SAFE,3,0,,,,rsaEncryption,,Feb 28 23:59:59 2027 GMT,
+wa.me,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Dec 25 23:59:59 2026 GMT,
+walmart.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Jun 29 02:06:34 2027 GMT,
+warnerbros.com,SAFE,3,0,,,,rsaEncryption,,May 11 10:04:04 2027 GMT,
+washington.edu,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  4 22:59:03 2027 GMT,
+washingtonpost.com,SAFE,3,0,,,,rsaEncryption,,Mar 29 23:59:59 2027 GMT,
+wattpad.com,SAFE,3,0,,,,rsaEncryption,,Feb  6 23:59:59 2027 GMT,
+wayground.com,SAFE,3,0,,,,rsaEncryption,,Mar 22 23:59:59 2027 GMT,
+waze.com,SAFE,3,0,,,,rsaEncryption,,Jan 22 14:15:11 2027 GMT,
+wb.ru,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  5 12:51:50 2027 GMT,
+weather.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jun 23 23:59:59 2027 GMT,
+weathernews.jp,SAFE,2,0,,,,rsaEncryption,,Feb 26 23:59:59 2027 GMT,
+webempresa.eu,SAFE,4,0,,,,rsaEncryption,,Jun  3 23:59:59 2027 GMT,
+webex.com,SAFE,3,0,,,,rsaEncryption,,Jun  7 06:11:55 2027 GMT,
+webmd.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  6 09:07:48 2027 GMT,
+weebly.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  4 19:56:25 2027 GMT,
+weforum.org,SAFE,3,0,,,,rsaEncryption,,May 11 23:59:59 2027 GMT,
+weibo.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,May 28 23:59:59 2027 GMT,
+welt.de,SAFE,3,0,,,,rsaEncryption,,Mar  2 23:59:59 2027 GMT,
+whatsapp.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Dec 25 23:59:59 2026 GMT,
+whatsapp.net,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Dec 25 23:59:59 2026 GMT,
+whitehouse.gov,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  6 17:03:40 2027 GMT,
+wikimedia.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  3 18:11:15 2027 GMT,
+wikipedia.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  3 18:11:15 2027 GMT,
+wiktionary.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  3 18:11:15 2027 GMT,
+wildberries.ru,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar  1 06:40:40 2027 GMT,
+windows.com,SAFE,3,0,,,,rsaEncryption,,Mar 13 09:12:44 2027 GMT,
+windows.net,SAFE,3,0,,,,rsaEncryption,,Mar  5 08:42:50 2027 GMT,
+wired.com,SAFE,3,0,,,,rsaEncryption,,Jun  3 23:32:42 2027 GMT,
+wisc.edu,SAFE,3,0,,,,rsaEncryption,,Jan 31 06:38:15 2027 GMT,
+wise.com,SAFE,2,0,,,,rsaEncryption,,May 14 23:59:59 2027 GMT,
+withgoogle.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:33:50 2027 GMT,
+wix.com,SAFE,3,0,,,,rsaEncryption,,Feb 24 11:04:59 2027 GMT,
+wonporn.com,SAFE,3,0,,,,rsaEncryption,,Mar  8 23:59:59 2027 GMT,
+wordpress.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 10 17:11:12 2027 GMT,
+wordpress.org,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar  5 15:35:11 2027 GMT,
+workdaysuv.com,SAFE,3,0,,,,rsaEncryption,,Apr 12 23:59:59 2027 GMT,
+wp.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 10 17:11:42 2027 GMT,
+wp.pl,SAFE,2,0,,,,rsaEncryption,,Mar 17 23:59:59 2027 GMT,
+wps.cn,SAFE,3,0,,,,rsaEncryption,,Mar 26 23:59:59 2027 GMT,
+wps.com,SAFE,3,0,,,,rsaEncryption,,Apr  1 23:59:59 2027 GMT,
+wsj.com,SAFE,3,0,,,,rsaEncryption,,May 21 23:59:59 2027 GMT,
+www.gov.br,SAFE,4,0,,,,rsaEncryption,,Jan 17 13:46:23 2027 GMT,
+www.gov.uk,SAFE,3,0,,,,rsaEncryption,,Jun  8 09:51:10 2027 GMT,
+www.nhs.uk,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Jan 27 23:59:59 2027 GMT,
+wyzecam.com,SAFE,3,0,,,,rsaEncryption,,Apr  3 23:59:59 2027 GMT,
+x.com,SAFE,3,0,,,,rsaEncryption,,Feb 11 03:18:03 2027 GMT,
+xboxlive.com,SAFE,3,0,,,,rsaEncryption,,Jan 19 08:47:14 2027 GMT,
+xerox.com,SAFE,3,0,,,,rsaEncryption,,Apr 16 23:59:59 2027 GMT,
+xfinity.com,SAFE,3,0,,,,rsaEncryption,,Apr 21 23:59:59 2027 GMT,
+xham.live,SAFE,3,0,,,,rsaEncryption,,Feb  1 00:11:02 2027 GMT,
+xhamster.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 17 17:16:30 2027 GMT,
+xhamster.desi,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  6 03:07:56 2027 GMT,
+xhamster1.desi,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 12 14:34:09 2027 GMT,
+xhamster19.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  7 14:00:36 2027 GMT,
+xhamster2.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  3 11:56:34 2027 GMT,
+xhfanclub.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 22 04:48:48 2027 GMT,
+xhfuck.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 16 15:28:55 2027 GMT,
+xhname.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 22 13:33:53 2027 GMT,
+xhopen.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  3 09:01:29 2027 GMT,
+xhsocial.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 22 13:33:55 2027 GMT,
+xhspot.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  1 11:06:33 2027 GMT,
+xhstream.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 16 15:28:59 2027 GMT,
+xiaohongshu.com,SAFE,3,0,,,,rsaEncryption,,Feb 19 23:59:59 2027 GMT,
+xiaomi.com,SAFE,4,0,,,,rsaEncryption,,Jun 17 23:59:59 2027 GMT,
+xiaomi.net,SAFE,3,0,,,,rsaEncryption,,Apr  9 23:59:59 2027 GMT,
+xing.com,SAFE,3,0,,,,rsaEncryption,,Apr 21 23:59:59 2027 GMT,
+xn--12c1ezaww.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 11 08:37:35 2027 GMT,
+xn--18-3qi3cza3b2a2dxc4b9a.com,SAFE,4,0,,,,id-ecPublicKey,secp384r1,Mar 12 22:26:38 2027 GMT,
+xn--42cf7cgd7gxbd4m7c.cc,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  9 06:04:03 2027 GMT,
+xn--l3ca4b6dsc1b.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb  9 16:53:19 2027 GMT,
+xnxx.com,SAFE,3,0,,,,rsaEncryption,,May 28 23:59:59 2027 GMT,
+xnxx.health,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 19 14:17:12 2027 GMT,
+xnxx.tv,SAFE,3,0,,,,rsaEncryption,,Mar  2 04:53:55 2027 GMT,
+xnxxvideos.me,SAFE,3,0,,,,rsaEncryption,,Jan 11 16:13:11 2027 GMT,
+xpaja.net,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 17 02:57:50 2027 GMT,
+xvideos.com,SAFE,3,0,,,,rsaEncryption,,Jan 27 23:59:59 2027 GMT,
+xxxbp.tv,SAFE,5,0,,,,id-ecPublicKey,prime256v1,Feb 17 05:05:41 2027 GMT,
+xxxbule.com,SAFE,5,0,,,,id-ecPublicKey,prime256v1,Feb 17 11:17:07 2027 GMT,
+xxxpostpic.org,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Feb 25 16:33:30 2027 GMT,
+ya.ru,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Apr  4 20:59:59 2027 GMT,
+yahoo.co.jp,SAFE,2,0,,,,rsaEncryption,,Feb 21 14:59:00 2027 GMT,
+yahoo.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Mar 10 23:59:59 2027 GMT,
+yale.edu,SAFE,2,0,,,,rsaEncryption,,Jan 10 22:27:57 2027 GMT,
+yandex.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Apr  4 20:59:59 2027 GMT,
+yandex.com.tr,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Apr  4 20:59:59 2027 GMT,
+yandex.net,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Apr  4 20:59:59 2027 GMT,
+yandex.ru,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Apr 29 11:53:08 2027 GMT,
+yastatic.net,SAFE,3,0,,,,rsaEncryption,,Mar 29 20:59:59 2027 GMT,
+yasyadong04.tv,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 16 13:57:12 2027 GMT,
+yelp.com,SAFE,3,0,,,,rsaEncryption,,Jun 16 23:59:59 2027 GMT,
+yieldmo.com,SAFE,3,0,,,,rsaEncryption,,Mar  9 13:50:26 2027 GMT,
+yimg.com,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Mar  3 23:59:59 2027 GMT,
+ynet.co.il,SAFE,2,0,,,,id-ecPublicKey,prime256v1,Mar 19 23:59:59 2027 GMT,
+yotpo.com,SAFE,3,0,,,,rsaEncryption,,Jun 26 10:26:26 2027 GMT,
+youjizz.com,SAFE,3,0,,,,rsaEncryption,,Jun 25 12:06:30 2027 GMT,
+youku.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 20 02:51:05 2027 GMT,
+youporn.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Mar 17 10:23:52 2027 GMT,
+your-server.de,SAFE,2,0,,,,rsaEncryption,,Apr 21 23:59:59 2027 GMT,
+youronlinechoices.com,SAFE,3,0,,,,rsaEncryption,,Jan 31 15:39:59 2027 GMT,
+youtu.be,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:08 2027 GMT,
+youtube-nocookie.com,SAFE,3,0,,,,rsaEncryption,,Feb 22 08:34:08 2027 GMT,
+youtube.com,SAFE,3,0,,,,id-ecPublicKey,prime256v1,Feb 22 08:34:08 2027 GMT,
+ys7.com,SAFE,4,0,,,,rsaEncryption,,Apr  4 05:36:34 2027 GMT,
+zalando.de,SAFE,3,0,,,,rsaEncryption,,Apr  8 23:59:59 2027 GMT,
+zbporn.tv,SAFE,3,0,,,,rsaEncryption,,Feb 25 13:48:12 2027 GMT,
+zdnet.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 31 07:21:18 2027 GMT,
+zearn.org,SAFE,3,0,,,,rsaEncryption,,May 13 21:49:34 2027 GMT,
+zendesk.com,SAFE,4,0,,,,id-ecPublicKey,prime256v1,Jan 22 13:59:53 2027 GMT,
+zhihu.com,SAFE,3,0,,,,rsaEncryption,,Jun  3 23:59:59 2027 GMT,
+zillow.com,SAFE,3,0,,,,rsaEncryption,,Jun  3 01:07:58 2027 GMT,
+zoho.com,SAFE,3,0,,,,rsaEncryption,,Apr 16 23:59:59 2027 GMT,
+zoom.com,SAFE,3,0,,,,rsaEncryption,,Apr 22 23:59:59 2027 GMT,
+zoom.us,SAFE,3,0,,,,rsaEncryption,,May 31 23:59:59 2027 GMT,
+zozo.jp,SAFE,2,0,,,,id-ecPublicKey,prime256v1,May 13 23:59:59 2027 GMT,
+1rx.io,ERROR,0,0,,,,,,,connect:errno=2
+2mdn.net,ERROR,0,0,,,,,,,connect:errno=2
+360safe.com,ERROR,0,0,,,,,,,TIMEOUT
+3gppnetwork.org,ERROR,0,0,,,,,,,connect:errno=2
+9ffyu1g9c.com,ERROR,0,0,,,,,,,connect:errno=2
+a-msedge.net,ERROR,0,0,,,,,,,connect:errno=2
+a2z.com,ERROR,0,0,,,,,,,connect:errno=2
+aaplimg.com,ERROR,0,0,,,,,,,connect:errno=2
+acsechocaptiveportal.com,ERROR,0,0,,,,,,,TIMEOUT
+ad-tech.ru,ERROR,0,0,,,,,,,write:errno=104
+adaether.com,ERROR,0,0,,,,,,,connect:errno=2
+adgrx.com,ERROR,0,0,,,,,,,connect:errno=2
+adguard-vpn.online,ERROR,0,0,,,,,,,connect:errno=2
+adnxs.com,ERROR,0,0,,,,,,,connect:errno=2
+adobedc.net,ERROR,0,0,,,,,,,connect:errno=2
+adobedtm.com,ERROR,0,0,,,,,,,connect:errno=2
+afafb.com,ERROR,0,0,,,,,,,connect:errno=2
+agkn.com,ERROR,0,0,,,,,,,connect:errno=2
+aiv-delivery.net,ERROR,0,0,,,,,,,connect:errno=2
+akadns.net,ERROR,0,0,,,,,,,connect:errno=2
+akahost.net,ERROR,0,0,,,,,,,connect:errno=2
+akam.net,ERROR,0,0,,,,,,,connect:errno=2
+akamai.net,ERROR,0,0,,,,,,,connect:errno=2
+akamaiedge.net,ERROR,0,0,,,,,,,connect:errno=2
+akamaihd.net,ERROR,0,0,,,,,,,connect:errno=2
+akamaitech.net,ERROR,0,0,,,,,,,connect:errno=2
+akamaitechnologies.com,ERROR,0,0,,,,,,,connect:errno=2
+akamaized.net,ERROR,0,0,,,,,,,connect:errno=2
+alibabadns.com,ERROR,0,0,,,,,,,connect:errno=2
+alicdn.com,ERROR,0,0,,,,,,,TIMEOUT
+alikunlun.com,ERROR,0,0,,,,,,,TIMEOUT
+aliyuncsslbintl.com,ERROR,0,0,,,,,,,connect:errno=2
+allawnos.com,ERROR,0,0,,,,,,,connect:errno=2
+allstate.com,ERROR,0,0,,,,,,,TIMEOUT
+amagi.tv,ERROR,0,0,,,,,,,TIMEOUT
+amazon-adsystem.com,ERROR,0,0,,,,,,,TIMEOUT
+amazon.dev,ERROR,0,0,,,,,,,connect:errno=2
+anwap.media,ERROR,0,0,,,,,,,connect:errno=2
+ap4r.com,ERROR,0,0,,,,,,,connect:errno=2
+apdcdn.com,ERROR,0,0,,,,,,,connect:errno=2
+api.aws,ERROR,0,0,,,,,,,connect:errno=2
+apigee.net,ERROR,0,0,,,,,,,connect:errno=2
+apple-cloudkit.com,ERROR,0,0,,,,,,,TIMEOUT
+apple-dns.net,ERROR,0,0,,,,,,,connect:errno=2
+archive.is,ERROR,0,0,,,,,,,TIMEOUT
+archive.ph,ERROR,0,0,,,,,,,TIMEOUT
+attn.tv,ERROR,0,0,,,,,,,TIMEOUT
+auth0edge.com,ERROR,0,0,,,,,,,connect:errno=2
+avcdn.net,ERROR,0,0,,,,,,,connect:errno=2
+avsxappcaptiveportal.com,ERROR,0,0,,,,,,,TIMEOUT
+aws.dev,ERROR,0,0,,,,,,,connect:errno=2
+awsglobalaccelerator.com,ERROR,0,0,,,,,,,connect:errno=2
+awswaf.com,ERROR,0,0,,,,,,,connect:errno=2
+ax-msedge.net,ERROR,0,0,,,,,,,connect:errno=2
+azure-api.net,ERROR,0,0,,,,,,,connect:errno=2
+azure-devices.net,ERROR,0,0,,,,,,,connect:errno=2
+azure-dns.com,ERROR,0,0,,,,,,,connect:errno=2
+azureedge.net,ERROR,0,0,,,,,,,connect:errno=2
+azurefd.net,ERROR,0,0,,,,,,,connect:errno=2
+azurewebsites.net,ERROR,0,0,,,,,,,connect:errno=2
+b-msedge.net,ERROR,0,0,,,,,,,connect:errno=2
+bamgrid.com,ERROR,0,0,,,,,,,connect:errno=2
+bdydns.com,ERROR,0,0,,,,,,,connect:errno=2
+beian.gov.cn,ERROR,0,0,,,,,,,connect:errno=2
+bidr.io,ERROR,0,0,,,,,,,connect:errno=2
+bidswitch.net,ERROR,0,0,,,,,,,connect:errno=2
+bihar.gov.in,ERROR,0,0,,,,,,,connect:errno=2
+bkpay888.com,ERROR,0,0,,,,,,,connect:errno=2
+bodis.com,ERROR,0,0,,,,,,,TIMEOUT
+bpcl.in,ERROR,0,0,,,,,,,connect:errno=2
+bplslb.com,ERROR,0,0,,,,,,,connect:errno=2
+bunnyinfra.net,ERROR,0,0,,,,,,,connect:errno=2
+bx-msedge.net,ERROR,0,0,,,,,,,connect:errno=2
+bytedns1.com,ERROR,0,0,,,,,,,connect:errno=2
+bytedns3.com,ERROR,0,0,,,,,,,connect:errno=2
+bytefcdn-oversea.com,ERROR,0,0,,,,,,,connect:errno=2
+bytefcdn-ttpeu.com,ERROR,0,0,,,,,,,connect:errno=2
+bytefcdn-ttpus.com,ERROR,0,0,,,,,,,connect:errno=2
+bytefcdn.com,ERROR,0,0,,,,,,,connect:errno=2
+byteglb.com,ERROR,0,0,,,,,,,connect:errno=2
+byteoversea.com,ERROR,0,0,,,,,,,connect:errno=2
+byteoversea.net,ERROR,0,0,,,,,,,connect:errno=2
+canvas-user-content.com,ERROR,0,0,,,,,,,connect:errno=2
+capcutapi.com,ERROR,0,0,,,,,,,connect:errno=2
+cdn-apple.com,ERROR,0,0,,,,,,,connect:errno=2
+cdn-vk.ru,ERROR,0,0,,,,,,,connect:errno=2
+cdn20.com,ERROR,0,0,,,,,,,connect:errno=2
+cdn77.org,ERROR,0,0,,,,,,,connect:errno=2
+cdnbuild.net,ERROR,0,0,,,,,,,connect:errno=2
+cdngslb.com,ERROR,0,0,,,,,,,TIMEOUT
+cdnhwc1.com,ERROR,0,0,,,,,,,connect:errno=2
+cdnhwc2.com,ERROR,0,0,,,,,,,connect:errno=2
+cdninstagram.com,ERROR,0,0,,,,,,,connect:errno=2
+chinamobile.com,ERROR,0,0,,,,,,,TIMEOUT
+cloudfront.net,ERROR,0,0,,,,,,,connect:errno=2
+cloudfunctions.net,ERROR,0,0,,,,,,,connect:errno=2
+cloudsink.net,ERROR,0,0,,,,,,,connect:errno=2
+cmediahub.ru,ERROR,0,0,,,,,,,connect:errno=2
+cmoa.jp,ERROR,0,0,,,,,,,connect:errno=2
+com.be,ERROR,0,0,,,,,,,connect:errno=2
+company-target.com,ERROR,0,0,,,,,,,40974C2205780000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/re
+contentsquare.net,ERROR,0,0,,,,,,,connect:errno=2
+core.microsoft,ERROR,0,0,,,,,,,connect:errno=2
+crcdn.pro,ERROR,0,0,,,,,,,connect:errno=2
+criteo.net,ERROR,0,0,,,,,,,connect:errno=2
+crwdcntrl.net,ERROR,0,0,,,,,,,TIMEOUT
+ctdns.cn,ERROR,0,0,,,,,,,connect:errno=2
+ctecdn.cn,ERROR,0,0,,,,,,,connect:errno=2
+dashnxdomain.net,ERROR,0,0,,,,,,,connect:errno=2
+dbankcloud.cn,ERROR,0,0,,,,,,,connect:errno=2
+dbankcloud.com,ERROR,0,0,,,,,,,connect:errno=2
+dbankcloud.ru,ERROR,0,0,,,,,,,connect:errno=2
+ddns.net,ERROR,0,0,,,,,,,TIMEOUT
+demdex.net,ERROR,0,0,,,,,,,connect:errno=2
+digicertdns.com,ERROR,0,0,,,,,,,connect:errno=2
+discomax.com,ERROR,0,0,,,,,,,connect:errno=2
+dns-parking.com,ERROR,0,0,,,,,,,connect:errno=2
+dnse0.com,ERROR,0,0,,,,,,,connect:errno=2
+dnse1.com,ERROR,0,0,,,,,,,connect:errno=2
+dnse2.com,ERROR,0,0,,,,,,,connect:errno=2
+dnse3.com,ERROR,0,0,,,,,,,connect:errno=2
+dnsowl.com,ERROR,0,0,,,,,,,connect:errno=2
+dnspod.net,ERROR,0,0,,,,,,,TIMEOUT
+domaincontrol.com,ERROR,0,0,,,,,,,4047FA1DC57C0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../ssl/recor
+dotaplabs.net,ERROR,0,0,,,,,,,connect:errno=2
+douyincdn.com,ERROR,0,0,,,,,,,connect:errno=2
+douyinliving.com,ERROR,0,0,,,,,,,connect:errno=2
+downloadpage.xyz,ERROR,0,0,,,,,,,connect:errno=2
+dropbox-dns.com,ERROR,0,0,,,,,,,connect:errno=2
+dual-s-msedge.net,ERROR,0,0,,,,,,,connect:errno=2
+dv.tech,ERROR,0,0,,,,,,,40C7C4C89B7C0000:error:0A000126:SSL routines:ssl3_read_n:unexpected eof while reading:../ssl/record/
+dyingbirds.com,ERROR,0,0,,,,,,,connect:errno=2
+e2ro.com,ERROR,0,0,,,,,,,connect:errno=2
+easebar.com,ERROR,0,0,,,,,,,connect:errno=2
+edgcdn.net,ERROR,0,0,,,,,,,connect:errno=2
+edgecdn.ru,ERROR,0,0,,,,,,,409713F836700000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../ssl/recor
+edgekey.net,ERROR,0,0,,,,,,,connect:errno=2
+edgesuite.net,ERROR,0,0,,,,,,,connect:errno=2
+education.ne.jp,ERROR,0,0,,,,,,,connect:errno=2
+elasticbeanstalk.com,ERROR,0,0,,,,,,,TIMEOUT
+enacdn.net,ERROR,0,0,,,,,,,connect:errno=2
+epfindia.gov.in,ERROR,0,0,,,,,,,TIMEOUT
+eroterest.net,ERROR,0,0,,,,,,,connect:errno=2
+everesttech.net,ERROR,0,0,,,,,,,TIMEOUT
+evo-games.com,ERROR,0,0,,,,,,,connect:errno=2
+ewaybillgst.gov.in,ERROR,0,0,,,,,,,TIMEOUT
+exp-tas.com,ERROR,0,0,,,,,,,connect:errno=2
+ezviz7.com,ERROR,0,0,,,,,,,connect:errno=2
+facebook.net,ERROR,0,0,,,,,,,connect:errno=2
+fanfiction.net,ERROR,0,0,,,,,,,TIMEOUT
+fastly-edge.com,ERROR,0,0,,,,,,,connect:errno=2
+filesdl.top,ERROR,0,0,,,,,,,connect:errno=2
+firebaseio.com,ERROR,0,0,,,,,,,connect:errno=2
+firetvcaptiveportal.com,ERROR,0,0,,,,,,,TIMEOUT
+footprintdns.com,ERROR,0,0,,,,,,,connect:errno=2
+fortinet.net,ERROR,0,0,,,,,,,TIMEOUT
+funinexch.com,ERROR,0,0,,,,,,,connect:errno=2
+gandi-ns.fr,ERROR,0,0,,,,,,,connect:errno=2
+gcdn.co,ERROR,0,0,,,,,,,40171FC3EF730000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../ssl/recor
+geobasket.ru,ERROR,0,0,,,,,,,connect:errno=2
+ggpht.com,ERROR,0,0,,,,,,,connect:errno=2
+githubusercontent.com,ERROR,0,0,,,,,,,connect:errno=2
+go-mpulse.net,ERROR,0,0,,,,,,,connect:errno=2
+googletagservices.com,ERROR,0,0,,,,,,,connect:errno=2
+googlezip.net,ERROR,0,0,,,,,,,connect:errno=2
+goskope.com,ERROR,0,0,,,,,,,connect:errno=2
+gpcloudservice.com,ERROR,0,0,,,,,,,connect:errno=2
+grammarly.io,ERROR,0,0,,,,,,,connect:errno=2
+gree-apps.net,ERROR,0,0,,,,,,,connect:errno=2
+gree-pf.net,ERROR,0,0,,,,,,,connect:errno=2
+gshifen.com,ERROR,0,0,,,,,,,connect:errno=2
+gtld-servers.net,ERROR,0,0,,,,,,,connect:errno=2
+gtm-a2b2.com,ERROR,0,0,,,,,,,TIMEOUT
+gvt1.com,ERROR,0,0,,,,,,,connect:errno=2
+gvt2.com,ERROR,0,0,,,,,,,connect:errno=2
+gwfb.net,ERROR,0,0,,,,,,,connect:errno=2
+h264.io,ERROR,0,0,,,,,,,connect:errno=2
+hdhub4u.cl,ERROR,0,0,,,,,,,connect:errno=2
+health.mil,ERROR,0,0,,,,,,,TIMEOUT
+herokuapp.com,ERROR,0,0,,,,,,,4037371000700000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../ssl/record/r
+herokudns.com,ERROR,0,0,,,,,,,connect:errno=2
+heytapdl.com,ERROR,0,0,,,,,,,connect:errno=2
+heytapmobile.com,ERROR,0,0,,,,,,,connect:errno=2
+hichina.com,ERROR,0,0,,,,,,,connect:errno=2
+hicloud.com,ERROR,0,0,,,,,,,connect:errno=2
+hicloudcam.com,ERROR,0,0,,,,,,,connect:errno=2
+hostedemail.com,ERROR,0,0,,,,,,,connect:errno=2
+houseofshipping.pk,ERROR,0,0,,,,,,,connect:errno=2
+hstgr.net,ERROR,0,0,,,,,,,40579E6BA57F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../ssl/recor
+i18n-pglstatp.com,ERROR,0,0,,,,,,,connect:errno=2
+ibyteimg.com,ERROR,0,0,,,,,,,connect:errno=2
+igodigital.com,ERROR,0,0,,,,,,,connect:errno=2
+iiko.it,ERROR,0,0,,,,,,,connect:errno=2
+imagefap.com,ERROR,0,0,,,,,,,TIMEOUT
+imcmdb.net,ERROR,0,0,,,,,,,TIMEOUT
+immedia-semi.com,ERROR,0,0,,,,,,,connect:errno=2
+impervadns.net,ERROR,0,0,,,,,,,connect:errno=2
+imrworldwide.com,ERROR,0,0,,,,,,,connect:errno=2
+inbake.com,ERROR,0,0,,,,,,,TIMEOUT
+incapdns.net,ERROR,0,0,,,,,,,connect:errno=2
+inkuai.com,ERROR,0,0,,,,,,,connect:errno=2
+inner-active.mobi,ERROR,0,0,,,,,,,TIMEOUT
+instamatch99.com,ERROR,0,0,,,,,,,connect:errno=2
+ipredictive.com,ERROR,0,0,,,,,,,connect:errno=2
+ipv4only.arpa,ERROR,0,0,,,,,,,TIMEOUT
+isappcloud.com,ERROR,0,0,,,,,,,connect:errno=2
+jamfcloud.com,ERROR,0,0,,,,,,,connect:errno=2
+jomodns.com,ERROR,0,0,,,,,,,connect:errno=2
+jra.go.jp,ERROR,0,0,,,,,,,connect:errno=2
+jsdelivr.net,ERROR,0,0,,,,,,,TIMEOUT
+jwplyr.com,ERROR,0,0,,,,,,,connect:errno=2
+kaspersky-labs.com,ERROR,0,0,,,,,,,40F771B84D7A0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../ssl/recor
+keenetic.io,ERROR,0,0,,,,,,,connect:errno=2
+kinnser.net,ERROR,0,0,,,,,,,TIMEOUT
+konami.net,ERROR,0,0,,,,,,,connect:errno=2
+ks-cdn.com,ERROR,0,0,,,,,,,connect:errno=2
+kslawin.com,ERROR,0,0,,,,,,,connect:errno=2
+ksyuncdn.com,ERROR,0,0,,,,,,,connect:errno=2
+kunluncan.com,ERROR,0,0,,,,,,,TIMEOUT
+kwai-pro.com,ERROR,0,0,,,,,,,connect:errno=2
+kwai.net,ERROR,0,0,,,,,,,TIMEOUT
+kwaipros.com,ERROR,0,0,,,,,,,connect:errno=2
+kwcdn.com,ERROR,0,0,,,,,,,connect:errno=2
+lausd.net,ERROR,0,0,,,,,,,TIMEOUT
+leiniao.com,ERROR,0,0,,,,,,,TIMEOUT
+lgtvcommon.com,ERROR,0,0,,,,,,,connect:errno=2
+liadm.com,ERROR,0,0,,,,,,,connect:errno=2
+libp2p.direct,ERROR,0,0,,,,,,,connect:errno=2
+licdn.com,ERROR,0,0,,,,,,,connect:errno=2
+linenshorts.ru,ERROR,0,0,,,,,,,connect:errno=2
+list-manage.com,ERROR,0,0,,,,,,,TIMEOUT
+litix.io,ERROR,0,0,,,,,,,connect:errno=2
+live.net,ERROR,0,0,,,,,,,connect:errno=2
+livejournal.com,ERROR,0,0,,,,,,,TIMEOUT
+lk21official.cc,ERROR,0,0,,,,,,,connect:errno=2
+ln-msedge.net,ERROR,0,0,,,,,,,connect:errno=2
+lsrelayaccess.com,ERROR,0,0,,,,,,,TIMEOUT
+macromedia.com,ERROR,0,0,,,,,,,TIMEOUT
+mangosip.ru,ERROR,0,0,,,,,,,TIMEOUT
+manulife-sinochem.com,ERROR,0,0,,,,,,,TIMEOUT
+marketingcloudapis.com,ERROR,0,0,,,,,,,connect:errno=2
+markt.de,ERROR,0,0,,,,,,,TIMEOUT
+mathtag.com,ERROR,0,0,,,,,,,connect:errno=2
+media-amazon.com,ERROR,0,0,,,,,,,connect:errno=2
+medu.ir,ERROR,0,0,,,,,,,TIMEOUT
+merlincdn.net,ERROR,0,0,,,,,,,40278D1BF77D0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../ssl/recor
+mi-img.com,ERROR,0,0,,,,,,,connect:errno=2
+microsoftonline.com,ERROR,0,0,,,,,,,connect:errno=2
+microsoftpersonalcontent.com,ERROR,0,0,,,,,,,connect:errno=2
+miit.gov.cn,ERROR,0,0,,,,,,,connect:errno=2
+mioffice.cn,ERROR,0,0,,,,,,,connect:errno=2
+miwifi.com,ERROR,0,0,,,,,,,TIMEOUT
+mmechocaptiveportal.com,ERROR,0,0,,,,,,,TIMEOUT
+mossturbo.com,ERROR,0,0,,,,,,,connect:errno=2
+mozilla.net,ERROR,0,0,,,,,,,connect:errno=2
+mp.gov.in,ERROR,0,0,,,,,,,TIMEOUT
+mps.gov.cn,ERROR,0,0,,,,,,,connect:errno=2
+msappproxy.net,ERROR,0,0,,,,,,,connect:errno=2
+msauth.net,ERROR,0,0,,,,,,,connect:errno=2
+msedge.net,ERROR,0,0,,,,,,,TIMEOUT
+msftauth.net,ERROR,0,0,,,,,,,connect:errno=2
+msftconnecttest.com,ERROR,0,0,,,,,,,connect:errno=2
+msftncsi.com,ERROR,0,0,,,,,,,connect:errno=2
+msidentity.com,ERROR,0,0,,,,,,,connect:errno=2
+mtgglobals.com,ERROR,0,0,,,,,,,connect:errno=2
+mwbsys.com,ERROR,0,0,,,,,,,connect:errno=2
+my.com,ERROR,0,0,,,,,,,connect:errno=2
+my.gov.ir,ERROR,0,0,,,,,,,TIMEOUT
+mybluehost.me,ERROR,0,0,,,,,,,40D731DD96770000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/re
+myhuaweicloud.com,ERROR,0,0,,,,,,,connect:errno=2
+mynetname.net,ERROR,0,0,,,,,,,connect:errno=2
+myq-cloud.com,ERROR,0,0,,,,,,,connect:errno=2
+myqcloud.com,ERROR,0,0,,,,,,,TIMEOUT
+mythad.com,ERROR,0,0,,,,,,,connect:errno=2
+name-services.com,ERROR,0,0,,,,,,,connect:errno=2
+namebrightdns.com,ERROR,0,0,,,,,,,connect:errno=2
+namecheaphosting.com,ERROR,0,0,,,,,,,connect:errno=111
+ndcpp-os.com,ERROR,0,0,,,,,,,connect:errno=2
+nease.net,ERROR,0,0,,,,,,,TIMEOUT
+nel.goog,ERROR,0,0,,,,,,,connect:errno=2
+nextcloud.com,ERROR,0,0,,,,,,,TIMEOUT
+nexthink.cloud,ERROR,0,0,,,,,,,connect:errno=2
+nflximg.com,ERROR,0,0,,,,,,,TIMEOUT
+nflxso.net,ERROR,0,0,,,,,,,connect:errno=2
+nflxvideo.net,ERROR,0,0,,,,,,,40273C21797B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../ssl/recor
+nfse.gov.br,ERROR,0,0,,,,,,,connect:errno=2
+nintendo.net,ERROR,0,0,,,,,,,connect:errno=2
+nmrodam.com,ERROR,0,0,,,,,,,connect:errno=2
+nr-data.net,ERROR,0,0,,,,,,,connect:errno=2
+nstld.com,ERROR,0,0,,,,,,,connect:errno=2
+oddspark.com,ERROR,0,0,,,,,,,TIMEOUT
+office.net,ERROR,0,0,,,,,,,connect:errno=2
+office365.us,ERROR,0,0,,,,,,,TIMEOUT
+ok.ru,ERROR,0,0,,,,,,,TIMEOUT
+omtrdc.net,ERROR,0,0,,,,,,,connect:errno=2
+on.aws,ERROR,0,0,,,,,,,connect:errno=2
+oneme.ru,ERROR,0,0,,,,,,,connect:errno=2
+online-metrix.net,ERROR,0,0,,,,,,,connect:errno=2
+opera-api.com,ERROR,0,0,,,,,,,TIMEOUT
+opera.software,ERROR,0,0,,,,,,,TIMEOUT
+orderbox-dns.com,ERROR,0,0,,,,,,,connect:errno=2
+ovscdns.com,ERROR,0,0,,,,,,,connect:errno=2
+ovscdns.net,ERROR,0,0,,,,,,,connect:errno=2
+pangle.io,ERROR,0,0,,,,,,,connect:errno=2
+patria.org.ve,ERROR,0,0,,,,,,,TIMEOUT
+phncdn.com,ERROR,0,0,,,,,,,connect:errno=2
+platorelay.com,ERROR,0,0,,,,,,,connect:errno=2
+playfabapi.com,ERROR,0,0,,,,,,,connect:errno=2
+playstation.net,ERROR,0,0,,,,,,,connect:errno=2
+plex.direct,ERROR,0,0,,,,,,,40F763E3E1740000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../ssl/recor
+pmkisan.gov.in,ERROR,0,0,,,,,,,TIMEOUT
+privacy-mgmt.com,ERROR,0,0,,,,,,,connect:errno=2
+pv-cdn.net,ERROR,0,0,,,,,,,connect:errno=2
+pvp.net,ERROR,0,0,,,,,,,connect:errno=2
+qianxun.com,ERROR,0,0,,,,,,,TIMEOUT
+qlivecdn.com,ERROR,0,0,,,,,,,connect:errno=2
+queniuaa.com,ERROR,0,0,,,,,,,connect:errno=2
+queniuwk.cn,ERROR,0,0,,,,,,,connect:errno=0
+rackspace.net,ERROR,0,0,,,,,,,TIMEOUT
+rayjump.com,ERROR,0,0,,,,,,,TIMEOUT
+rbxcdn.com,ERROR,0,0,,,,,,,connect:errno=2
+resolver.arpa,ERROR,0,0,,,,,,,connect:errno=2
+rfihub.com,ERROR,0,0,,,,,,,connect:errno=2
+rings.solutions,ERROR,0,0,,,,,,,connect:errno=2
+riotcdn.net,ERROR,0,0,,,,,,,connect:errno=2
+ripn.net,ERROR,0,0,,,,,,,connect:errno=2
+rlcdn.com,ERROR,0,0,,,,,,,connect:errno=2
+rncdn7.com,ERROR,0,0,,,,,,,TIMEOUT
+rocket-cdn.com,ERROR,0,0,,,,,,,connect:errno=2
+root-servers.net,ERROR,0,0,,,,,,,connect:errno=2
+rt.ru,ERROR,0,0,,,,,,,TIMEOUT
+ruliweb.com,ERROR,0,0,,,,,,,TIMEOUT
+safebrowsing.apple,ERROR,0,0,,,,,,,connect:errno=2
+samsungacr.com,ERROR,0,0,,,,,,,connect:errno=2
+samsungapps.com,ERROR,0,0,,,,,,,TIMEOUT
+samsungcloud.tv,ERROR,0,0,,,,,,,TIMEOUT
+samsungcloudsolution.com,ERROR,0,0,,,,,,,connect:errno=2
+samsungcloudsolution.net,ERROR,0,0,,,,,,,connect:errno=2
+samsungosp.com,ERROR,0,0,,,,,,,connect:errno=2
+samsungqbe.com,ERROR,0,0,,,,,,,connect:errno=2
+sc-cdn.net,ERROR,0,0,,,,,,,connect:errno=2
+sc-gw.com,ERROR,0,0,,,,,,,connect:errno=2
+scdn.co,ERROR,0,0,,,,,,,connect:errno=2
+search-start.org,ERROR,0,0,,,,,,,connect:errno=2
+sentinelone.net,ERROR,0,0,,,,,,,TIMEOUT
+sfdc.net,ERROR,0,0,,,,,,,connect:errno=2
+sfmc-marketing.com,ERROR,0,0,,,,,,,connect:errno=2
+sfx.ms,ERROR,0,0,,,,,,,connect:errno=2
+share-dns.com,ERROR,0,0,,,,,,,connect:errno=2
+shiabank.com,ERROR,0,0,,,,,,,4037D46120770000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../ssl/recor
+shifen.com,ERROR,0,0,,,,,,,TIMEOUT
+shopeemobile.com,ERROR,0,0,,,,,,,TIMEOUT
+shopifysvc.com,ERROR,0,0,,,,,,,connect:errno=2
+simontokx.asia,ERROR,0,0,,,,,,,connect:errno=2
+sinoptik.ua,ERROR,0,0,,,,,,,TIMEOUT
+sl-reverse.com,ERROR,0,0,,,,,,,connect:errno=2
+smaato.net,ERROR,0,0,,,,,,,connect:errno=2
+spaceweb.pro,ERROR,0,0,,,,,,,connect:errno=111
+spo-msedge.net,ERROR,0,0,,,,,,,connect:errno=2
+spotifycdn.com,ERROR,0,0,,,,,,,connect:errno=2
+spov-msedge.net,ERROR,0,0,,,,,,,connect:errno=2
+squarespacedns.com,ERROR,0,0,,,,,,,connect:errno=2
+ssl-images-amazon.com,ERROR,0,0,,,,,,,connect:errno=2
+static.microsoft,ERROR,0,0,,,,,,,connect:errno=2
+steamserver.net,ERROR,0,0,,,,,,,connect:errno=2
+steamstatic.com,ERROR,0,0,,,,,,,connect:errno=2
+supertms.com,ERROR,0,0,,,,,,,connect:errno=2
+susercontent.com,ERROR,0,0,,,,,,,connect:errno=2
+sussybaka.store,ERROR,0,0,,,,,,,connect:errno=101
+svc.ms,ERROR,0,0,,,,,,,connect:errno=2
+t-msedge.net,ERROR,0,0,,,,,,,connect:errno=2
+t-s1-msedge.net,ERROR,0,0,,,,,,,connect:errno=2
+tbcache.com,ERROR,0,0,,,,,,,TIMEOUT
+tdnsstic1.cn,ERROR,0,0,,,,,,,connect:errno=2
+tencent-cloud.net,ERROR,0,0,,,,,,,TIMEOUT
+tiktokcdn-eu.com,ERROR,0,0,,,,,,,connect:errno=2
+tiktokcdn-us.com,ERROR,0,0,,,,,,,connect:errno=2
+tiktokcdn.com,ERROR,0,0,,,,,,,connect:errno=2
+tiktokpangle.us,ERROR,0,0,,,,,,,connect:errno=2
+tiktokrow-cdn.com,ERROR,0,0,,,,,,,connect:errno=2
+tiktokv.eu,ERROR,0,0,,,,,,,connect:errno=2
+tiktokv.us,ERROR,0,0,,,,,,,connect:errno=2
+tiktokw.us,ERROR,0,0,,,,,,,connect:errno=2
+tjsp.jus.br,ERROR,0,0,,,,,,,TIMEOUT
+tm-azurefd.net,ERROR,0,0,,,,,,,connect:errno=2
+topgirl.co,ERROR,0,0,,,,,,,connect:errno=2
+tplinknbu.com,ERROR,0,0,,,,,,,connect:errno=2
+trafficmanager.net,ERROR,0,0,,,,,,,connect:errno=2
+transsion-os.com,ERROR,0,0,,,,,,,connect:errno=2
+ttdns2.com,ERROR,0,0,,,,,,,connect:errno=2
+ttvnw.net,ERROR,0,0,,,,,,,connect:errno=2
+tubi.io,ERROR,0,0,,,,,,,connect:errno=2
+turn.com,ERROR,0,0,,,,,,,connect:errno=2
+twimg.com,ERROR,0,0,,,,,,,connect:errno=2
+typekit.net,ERROR,0,0,,,,,,,TIMEOUT
+ui-dns.com,ERROR,0,0,,,,,,,connect:errno=2
+uidai.gov.in,ERROR,0,0,,,,,,,405716531A7C0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/re
+up.gov.in,ERROR,0,0,,,,,,,TIMEOUT
+usda.gov,ERROR,0,0,,,,,,,TIMEOUT
+usercontent.microsoft,ERROR,0,0,,,,,,,connect:errno=2
+usgovcloudapi.net,ERROR,0,0,,,,,,,connect:errno=2
+usgovtrafficmanager.net,ERROR,0,0,,,,,,,connect:errno=2
+usgs.gov,ERROR,0,0,,,,,,,connect:errno=2
+varzesh3.com,ERROR,0,0,,,,,,,connect:errno=2
+vecdnlb.com,ERROR,0,0,,,,,,,connect:errno=2
+vedcdnlb.com,ERROR,0,0,,,,,,,connect:errno=2
+vedsalb.com,ERROR,0,0,,,,,,,connect:errno=2
+vercel-dns-013.com,ERROR,0,0,,,,,,,connect:errno=2
+vercel-dns-016.com,ERROR,0,0,,,,,,,connect:errno=2
+vercel-dns-017.com,ERROR,0,0,,,,,,,connect:errno=2
+vercel-dns-3.com,ERROR,0,0,,,,,,,connect:errno=2
+vidaahub.com,ERROR,0,0,,,,,,,connect:errno=2
+virginm.net,ERROR,0,0,,,,,,,connect:errno=2
+visa.cn,ERROR,0,0,,,,,,,40478BA3387D0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/re
+vk-analytics.ru,ERROR,0,0,,,,,,,connect:errno=2
+vkuser.net,ERROR,0,0,,,,,,,TIMEOUT
+volcfcdndvs.com,ERROR,0,0,,,,,,,connect:errno=2
+volcgslb.com,ERROR,0,0,,,,,,,connect:errno=2
+vscode-cdn.net,ERROR,0,0,,,,,,,connect:errno=2
+vtwenty.com,ERROR,0,0,,,,,,,connect:errno=2
+w2rt6byl5nf1opmc-a.com,ERROR,0,0,,,,,,,connect:errno=2
+wac-msedge.net,ERROR,0,0,,,,,,,connect:errno=2
+wb.gov.in,ERROR,0,0,,,,,,,TIMEOUT
+wbbasket.ru,ERROR,0,0,,,,,,,connect:errno=2
+wbx2.com,ERROR,0,0,,,,,,,TIMEOUT
+wcdnga.com,ERROR,0,0,,,,,,,connect:errno=2
+webhostbox.net,ERROR,0,0,,,,,,,connect:errno=2
+webrootcloudav.com,ERROR,0,0,,,,,,,connect:errno=2
+whecloud.com,ERROR,0,0,,,,,,,connect:errno=2
+windowsupdate.com,ERROR,0,0,,,,,,,connect:errno=2
+wixsite.com,ERROR,0,0,,,,,,,connect:errno=2
+worldnic.com,ERROR,0,0,,,,,,,TIMEOUT
+wsdvs.com,ERROR,0,0,,,,,,,connect:errno=2
+wswebcdn.com,ERROR,0,0,,,,,,,connect:errno=2
+wswebpic.com,ERROR,0,0,,,,,,,connect:errno=2
+xcal.tv,ERROR,0,0,,,,,,,connect:errno=2
+xhcdn.com,ERROR,0,0,,,,,,,TIMEOUT
+xvideos-cdn.com,ERROR,0,0,,,,,,,4087FF261B770000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../ssl/recor
+xxx18hot.com,ERROR,0,0,,,,,,,connect:errno=111
+yaeby.dad,ERROR,0,0,,,,,,,connect:errno=2
+yahoodns.net,ERROR,0,0,,,,,,,connect:errno=2
+yandexcloud.net,ERROR,0,0,,,,,,,connect:errno=2
+yccdn.ru,ERROR,0,0,,,,,,,connect:errno=2
+yclients.cloud,ERROR,0,0,,,,,,,connect:errno=2
+ytimg.com,ERROR,0,0,,,,,,,connect:errno=2
+zenecn.net,ERROR,0,0,,,,,,,connect:errno=2
+zijieapi.com,ERROR,0,0,,,,,,,connect:errno=2
+zpath.net,ERROR,0,0,,,,,,,connect:errno=2
