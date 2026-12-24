@@ -112,5 +112,52 @@ P2PKH / P2WPKH 静止时只暴露 hash160（LOW），但**花过一次之后**�
 cd ~/projects/alpha-scout-products/pqc-baseline
 python3 btc_quantum_exposure.py --block tip --txs 25 --json reports/btc_quantum_tip_<日期>.json
 python3 btc_quantum_exposure.py --addresses <addr1>,<addr2> --json reports/btc_addr_audit_<日期>.json
-python3 -m unittest discover -s tests -p "test_*.py" -v     # 23 项，无需网络
+python3 -m unittest discover -s tests -p "test_*.py" -v     # 31 项，无需网络
 ```
+
+# 迁移账单侧：SHRINCS 后量子签名的「这笔钱谁付得起」（2026-12-25 新增）
+
+`shrincs_fee_check.py`：接 12-24 20:00 情报轮 GO（Delving Bitcoin 12-23 帖，作者 Faycal）。
+输入一个 BTC 地址，输出：UTXO 数 / 中位面值 / 当前费率下**每 UTXO 的迁移费** /
+「过不了 1% 预算」的个数与占比 / **整钱包一次合并扫**的总费与占总值比例。
+
+数据源 mempool.space（只读，免 key）：`/address/<a>/utxo` + `/v1/fees/recommended`。
+不收私钥、不收 xpub、不签名、不广播。
+
+## 实测（2026-12-25 02:00 CST，mempool.space 费率 fastest/halfHour/hour = 3/3/3 sat/vB）
+
+样例地址 `12c6DSiU4Rq3P4ZxziKxzrL5LmMBrzjrJX`：**230 个 UTXO / 135,275,617 sats（1.3528 BTC）**，
+中位 **4,964** sats（nearest-rank；`statistics.median` 取两中位数平均会得 4,719 —— 两个口径都写出来）。
+
+| 费率 | 每 UTXO 迁移费 | 1% 预算线 | 过不了 | 合并一次全扫 |
+|---|---|---|---|---|
+| 1 sat/vB | 1,562 sats | 156,200 sats | **218 / 230（94.8%）** | 359,260 sats（0.27%） |
+| 3 sat/vB | 4,686 sats | 468,600 sats | **223 / 230（97.0%）** | **1,077,780 sats（0.797%）** |
+
+与 12-24 memo 一致（223/230 = 97.0%、合并扫 1,077,780 sats ≈ 0.80%）。
+
+## 口径纪律（写对外文字必须带上）
+
+- 1.94 sat/vB、1% 预算、「60 天里至少 54 天付得起」**是原帖作者自选假设**，不是网络标准、不是协议参数。
+- SHRINCS 仍是研究提案（开发者目标 2027-01 才起草正式提案）→ 别写成「2027 年要换签名」。
+- 「按个算 95–97% 过不了 1% 预算」与「整钱包合并扫只花总值 0.8%」**同时成立**，只报前一句会被懂行的人当场反驳。
+- 别写成「比特币会被量子计算机攻破」；中位数付不起的前提是**一次只花一个 UTXO**。
+- 第一次把币搬进 SHRINCS 地址仍按旧签名付费（原帖明写）。
+
+## 复现
+
+```
+cd ~/projects/alpha-scout-products/pqc-baseline
+python3 shrincs_fee_check.py --address 12c6DSiU4Rq3P4ZxziKxzrL5LmMBrzjrJX --json-out reports/shrincs_check_<日期>.json
+python3 shrincs_fee_check.py --utxo-file tests/fixtures/shrincs_utxos_20261225.json --fee-rate 3   # 离线复算
+python3 -m unittest discover -s tests -p "test_*.py" -v     # 31 项（新增 8 项），无需网络
+```
+
+`tests/fixtures/shrincs_utxos_20261225.json` = 上述地址的 UTXO 只读快照（230 条），
+测试钉在快照上，不依赖会变的在线数据。四种签名体量用 `--variant` 切：
+`stateless` 1562 / `mixed_layers` 1400 / `assumed_1500B` 492 / `stateful_min` 254（vB/输入）。
+
+## 还没做的（等拍板 / 不在日终作业范围）
+
+- 挂到 `/p256` 页的一节 + `/api/p256/shrincs?address=`：要改 `revenue/web_server.py` 并重启 `backtest-landing`（cron 内被 BLOCKED）。
+- 对外内容卡（标题「量子迁移后，你的比特币 UTXO 要花多少钱」）：未写稿、未发。

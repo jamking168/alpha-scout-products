@@ -1,0 +1,32 @@
+{
+  "address": "12c6DSiU4Rq3P4ZxziKxzrL5LmMBrzjrJX",
+  "variant": "stateless",
+  "analysis": {
+    "n_utxos": 230,
+    "total_sats": 135275617,
+    "median_sats": 4964,
+    "median_sats_avg_of_two": 4719,
+    "min_sats": 1,
+    "max_sats": 100000000,
+    "fee_rate_satvb": 3.0,
+    "vbytes_per_input": 1562,
+    "cost_per_utxo_sats": 4686.0,
+    "budget_pct": 1.0,
+    "min_value_to_pass_sats": 468600,
+    "pass_count": 7,
+    "fail_count": 223,
+    "fail_pct": 97.0,
+    "sweep_cost_sats": 1077780,
+    "sweep_cost_pct_of_total": 0.797
+  },
+  "fees_recommended": {
+    "fastestFee": 3,
+    "halfHourFee": 3,
+    "hourFee": 3,
+    "economyFee": 2,
+    "minimumFee": 1
+  },
+  "fee_err": null,
+  "source": "mempool.space (read-only)",
+  "note": "SHRINCS is a research proposal; 1% budget and fee rate are author assumptions"
+}
