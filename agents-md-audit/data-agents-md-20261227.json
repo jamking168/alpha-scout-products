@@ -1,0 +1,607 @@
+{
+ "generated_at": "2026-12-26T18:34:41+00:00",
+ "domains": 14,
+ "verdicts": {
+  "TEMPLATE": 18,
+  "WAF_OR_BLOCK": 4,
+  "ABSENT": 3,
+  "CUSTOM_PLAIN": 3
+ },
+ "records": [
+  {
+   "domain": "allbirds.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5724,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Allbirds",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    },
+    {
+     "path": "/llms.txt",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5767,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Allbirds",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    }
+   ]
+  },
+  {
+   "domain": "brooklinen.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5667,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Brooklinen",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    },
+    {
+     "path": "/llms.txt",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5710,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Brooklinen",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    }
+   ]
+  },
+  {
+   "domain": "bombas.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 429,
+     "ctype": "",
+     "bytes": 0,
+     "verdict": "WAF_OR_BLOCK"
+    },
+    {
+     "path": "/llms.txt",
+     "status": 429,
+     "ctype": "",
+     "bytes": 0,
+     "verdict": "WAF_OR_BLOCK"
+    }
+   ]
+  },
+  {
+   "domain": "glossier.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5651,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Glossier",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    },
+    {
+     "path": "/llms.txt",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5694,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Glossier",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    }
+   ]
+  },
+  {
+   "domain": "gymshark.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 404,
+     "ctype": "",
+     "bytes": 0,
+     "verdict": "ABSENT"
+    },
+    {
+     "path": "/llms.txt",
+     "status": 404,
+     "ctype": "",
+     "bytes": 0,
+     "verdict": "ABSENT"
+    }
+   ]
+  },
+  {
+   "domain": "ridge.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5669,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Ridge",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    },
+    {
+     "path": "/llms.txt",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5712,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Ridge",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    }
+   ]
+  },
+  {
+   "domain": "liquiddeath.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5653,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Liquid Death",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    },
+    {
+     "path": "/llms.txt",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5696,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Liquid Death",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    }
+   ]
+  },
+  {
+   "domain": "deathwishcoffee.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5711,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Death Wish Coffee",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    },
+    {
+     "path": "/llms.txt",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5754,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Death Wish Coffee",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    }
+   ]
+  },
+  {
+   "domain": "chubbiesshorts.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 404,
+     "ctype": "",
+     "bytes": 0,
+     "verdict": "ABSENT"
+    },
+    {
+     "path": "/llms.txt",
+     "status": 200,
+     "ctype": "text/plain; charset=utf-8",
+     "bytes": 6224,
+     "template_marks": 0,
+     "shopify_template": false,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "CUSTOM_PLAIN",
+     "headings": [
+      "# Chubbies",
+      "## Shop by category",
+      "## Choose an inseam, liner, or size",
+      "## Kids and matching clothing",
+      "## Orders, shipping, and returns",
+      "## About Chubbies",
+      "## Optional"
+     ]
+    }
+   ]
+  },
+  {
+   "domain": "mizzenandmain.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 3799,
+     "template_marks": 2,
+     "shopify_template": false,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "CUSTOM_PLAIN",
+     "headings": [
+      "# Agent instructions: Mizzen+Main",
+      "## When to use this store",
+      "## Shop through UCP (recommended)",
+      "## Checkout",
+      "## Guidelines",
+      "## Browsing",
+      "## Store policies"
+     ]
+    },
+    {
+     "path": "/llms.txt",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 18152,
+     "template_marks": 0,
+     "shopify_template": false,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "CUSTOM_PLAIN",
+     "headings": [
+      "# Mizzen+Main",
+      "## When to use Mizzen+Main",
+      "## Shopping on a buyer’s behalf",
+      "## Shop",
+      "## New + Featured",
+      "## Dress Shirts",
+      "## Bottoms",
+      "## More to shop",
+      "## Support",
+      "## Company",
+      "## Explore",
+      "## Legal",
+      "## Optional"
+     ]
+    }
+   ]
+  },
+  {
+   "domain": "rhone.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 403,
+     "ctype": "",
+     "bytes": 0,
+     "verdict": "WAF_OR_BLOCK"
+    },
+    {
+     "path": "/llms.txt",
+     "status": 403,
+     "ctype": "",
+     "bytes": 0,
+     "verdict": "WAF_OR_BLOCK"
+    }
+   ]
+  },
+  {
+   "domain": "untuckit.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5651,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — UNTUCKit",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    },
+    {
+     "path": "/llms.txt",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5694,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — UNTUCKit",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    }
+   ]
+  },
+  {
+   "domain": "kyliecosmetics.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5752,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Kylie Cosmetics",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    },
+    {
+     "path": "/llms.txt",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5795,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Kylie Cosmetics",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    }
+   ]
+  },
+  {
+   "domain": "casper.com",
+   "checked_at": "2026-12-26T18:34:39+00:00",
+   "files": [
+    {
+     "path": "/agents.md",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5623,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Casper Sleep",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    },
+    {
+     "path": "/llms.txt",
+     "status": 200,
+     "ctype": "text/markdown; charset=utf-8",
+     "bytes": 5666,
+     "template_marks": 6,
+     "shopify_template": true,
+     "directive_hits": 0,
+     "hits": [],
+     "verdict": "TEMPLATE",
+     "headings": [
+      "# Agent Instructions — Casper Sleep",
+      "## Shop skill — recommended",
+      "## UCP integration",
+      "### Direct integration (MCP)",
+      "### Browser integration (WebMCP)",
+      "## Interaction guidelines",
+      "## Read-only browsing",
+      "## Store Policies",
+      "## Platform"
+     ]
+    }
+   ]
+  }
+ ]
+}
