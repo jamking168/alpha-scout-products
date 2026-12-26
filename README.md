@@ -10,7 +10,7 @@
 
 情报扫描每天从 web3 / 美股 / 外汇 / AI 前沿信源采集、去重、分级（GO / HOLD / PASS）。
 对升级为 **GO** 的商机，按「能否用程序员 + 海外 VPS + agent 集群直接落地赚钱」标准二次筛选，
-落地为四个可运行产品：
+落地为下列可运行产物（下表 2026-12-27 周集重排：补齐 11 月后新建、一直没进目录的 13 个子目录）：
 
 | 子项目 | 定位 | 状态 |
 |---|---|---|
@@ -21,8 +21,21 @@
 | `hype-audit/` | 采用度指纹体检：用公开 API 给「看起来很火」的仓库/模型做可复现体检（对照组校准阈值） | ✅ 已跑通（Jev 批次 19 条异常） |
 | `x402-tracker/` | x402 / agent-pay 赛道**真实收入**追踪：链上结算口径时间序列，回答「这一层到底有没有人赚钱」 | ✅ 已跑通（首轮 810 listing） |
 | `sec-na-watch/` | SEC 公司融资部/投资管理部不行动函索引监视：只报新增，抓「代币化证券/基金」监管口径变化 | ✅ 已跑通（首跑抓到 Equiniti 12-18、WisdomTree 12-15） |
+| `pushback-test/` | 审计发现的「顶回去测试」：三轮 VERDICT 比对（STABLE / FLIPPED / UNPARSEABLE） | ✅ 已跑通（23 tests；deepseek 实跑 STABLE） |
+| `ai-data-guard/` | LLM 数据管线前后对账守卫（行数/字数/sha256，进出账对不上就非零退出） | ✅ 已跑通 + 已接入 parse_intel（17 tests） |
+| `pqc-baseline/` | 后量子就绪度基线：证书链扫描（Tranco top2000）+ SHRINCS 迁移账单估算器 | ✅ 已跑通（31 tests；`/p256` 页数据源） |
+| `supplychain-check/` | GitHub Actions 发布链体检（只读公开 API：pin / OIDC / 签名 / lock） | ✅ 已跑通（21 仓库基线） |
+| `yield-drift/` | 稳定币中位溢价 vs 纽约联储 EFFR + 池级「APY 升、TVL 降」判据 | ✅ 已跑通（8 天序列） |
+| `tvl-flow/` | TVL 24h 变化拆成「价格效应」与「真实进出流」 | ✅ v0.1 跑通 |
+| `agent-leak/` | AI 编码代理配置泄密检测：`.claude/settings.local.json` 里的口令/token 会不会进 git | ✅ 检测脚本 + 实测记录 |
+| `skill-risk-index/` | skills 市场投毒风险盘点（本机 skills 清单 + 复用脚本） | ✅ 首轮实测 2026-10-28 |
+| `legal-cases/` | 英国法院加密判例库（Find Case Law 官方源 → 结构化 JSONL） | ✅ 已跑通（314 条 0 error） |
+| `cpi-release-watch/` | 月度 CPI 发布差异表（实际 / 前值 / 共识，FRED 官方序列） | ✅ 已跑通（未挂 cron） |
+| `mrf-feasibility/` | 美国医院价格透明 MRF 技术可行性实测 | ⚠️ 技术 GO / 商业侧未验 |
+| `risk-list/` | AI 交易工具风险清单（backtest-audit 免费层引流内容） | 📝 DRAFT 未发布（待用户定发布路径） |
+| `mcp-audit-plugin/` | Claude Code 插件：装 MCP server 之前先审计（独立 git 仓，不随本仓提交） | ✅ skills.sh 已收录（Installs 1） |
 
-四者共享同一**收款底座**：TRON USDT（TRC-20），**每订单独立 HD 派生子地址**（m/44'/195'/0'/0/N，无尾数匹配，付款归属无歧义）。
+付费出口共用同一**收款底座**：TRON USDT（TRC-20），**每订单独立 HD 派生子地址**（m/44'/195'/0'/0/N，无尾数匹配，付款归属无歧义）。
 
 ---
 
